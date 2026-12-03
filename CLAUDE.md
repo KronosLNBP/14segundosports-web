@@ -49,6 +49,13 @@ Portada: ticker con flechas → carrusel de destacadas (imagen de la nota o degr
 ## Menú por deporte
 Básquetbol, Voleibol y F. Americano abren un menú desplegable (estilo ESPN) con accesos (Portada, Resultados, Calendario, Posiciones, Estadísticas, Ligas) y las ligas agrupadas por `grupo` (México/Internacional, Femenil/Varonil). Cada sección tiene su portada en `/basquetbol/`, `/voleibol/`, `/futbol-americano/`. Para agregar una liga basta con añadirla en `data/ligas.json` con `seccion` y `grupo`.
 
+## Publicidad (Google AdSense)
+- Todo se activa desde `site.config.json` → `adsense.cliente` (ID `ca-pub-…`). Con eso se inserta el código de AdSense, la meta `google-adsense-account` y se genera `ads.txt`.
+- Bloques manuales opcionales en `adsense.bloques` (portada, nota, listado); si están vacíos se usan Anuncios automáticos desde el panel de AdSense.
+- `adsense.excluir`: rutas sin anuncios (por defecto `/picks/`, porque el contenido de apuestas tiene publicidad restringida en Google).
+- `ads.txt` solo es válido en la raíz de un dominio propio: poner `dominio` en `site.config.json` (genera `CNAME`) y apuntar el DNS a GitHub Pages.
+- Páginas legales: `/privacidad/` (incluye cookies y aviso de anuncios de terceros) y `/terminos/`. Si se agregan servicios (analítica, formularios), actualizar el aviso.
+
 ## Hosting
 GitHub Pages con GitHub Actions (`.github/workflows/pages.yml`): cada push a `main` construye y publica. Los PR solo corren la revisión del build (`build.yml`).
 En Settings → Pages → Source: "GitHub Actions". Sin dominio propio, el build usa `BASE_PATH` (/nombre-repo) automáticamente; no escribas rutas con el nombre del repo a mano, usa siempre rutas que empiecen con `/`.

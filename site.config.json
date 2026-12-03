@@ -117,15 +117,23 @@
       ]
     },
     {
-      "titulo": "Juego responsable",
+      "titulo": "Legal",
       "enlaces": [
-        {
-          "titulo": "Picks: cómo trabajamos",
-          "url": "/picks/#reglas"
-        },
         {
           "titulo": "Aviso de privacidad",
           "url": "/privacidad/"
+        },
+        {
+          "titulo": "Política de cookies",
+          "url": "/privacidad/#cookies"
+        },
+        {
+          "titulo": "Términos de uso",
+          "url": "/terminos/"
+        },
+        {
+          "titulo": "Picks: cómo trabajamos",
+          "url": "/picks/#reglas"
         }
       ]
     }
@@ -170,5 +178,19 @@
   "cta": {
     "titulo": "Trabajemos juntos",
     "url": "/servicios/#contacto"
-  }
+  },
+  "adsense": {
+    "_nota": "Monetización con Google AdSense. 1) Pega tu ID de editor en 'cliente' (formato ca-pub-0000000000000000). Con solo eso se activa el código de AdSense, la meta de verificación y ads.txt. 2) Si usas bloques manuales, pega los ID de bloque en 'bloques'. Si los dejas vacíos, usa Anuncios automáticos desde el panel de AdSense. 'excluir' = rutas sin anuncios.",
+    "cliente": "",
+    "bloques": {
+      "portada": "",
+      "nota": "",
+      "listado": ""
+    },
+    "excluir": [
+      "/picks/"
+    ]
+  },
+  "dominio": "",
+  "_nota_dominio": "Cuando el dominio apunte a GitHub Pages, escribe aquí 14segundosports.com.mx: se genera el archivo CNAME. ads.txt solo funciona en la raíz de un dominio propio."
 }
