@@ -652,3 +652,26 @@ main:has(> .trabajemos:last-child) { padding-bottom: 0; }
   .historia .mas-ico { width: 30px; height: 30px; right: 10px; bottom: 10px; }
   .uni { min-height: 0; }
 }
+
+/* ---------- Picks (tarjetas y modo demo) ---------- */
+.pick { position: relative; overflow: hidden; background: var(--panel); border: 1px solid #000; border-left: 4px solid var(--naranja); padding: 14px 16px 16px; }
+.pick header { gap: 8px; flex-wrap: wrap; }
+.pick .tipo { background: var(--panel-3); color: #fff; padding: 2px 8px; border-radius: 3px; font-size: 10px; letter-spacing: .08em; }
+.pick .res { margin-left: auto; padding-right: 54px; }
+.pick.pendiente .res { color: var(--naranja-2); }
+.pick.ganado .res { color: #4ade80; } .pick.perdido .res { color: #f87171; } .pick.push .res { color: #cbd5e1; }
+.pk-vs { display: flex; align-items: center; gap: 10px; margin: 12px 0 6px; }
+.pk-eq i { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; font: 800 14px var(--f-tit); font-style: normal; background: #111; border: 2px solid #3a3a42; color: #fff; letter-spacing: .03em; }
+.pk-at { font: 800 18px var(--f-tit); color: var(--gris); }
+.pick h3 { font-size: 18px; color: #d6d6dc; margin: 2px 0 8px; }
+.pk-pick { font: 800 28px/1 var(--f-tit); text-transform: uppercase; color: #fff; margin: 0 0 10px; }
+.pk-chips { display: flex; gap: 8px; margin: 0 0 8px; flex-wrap: wrap; }
+.pk-chips span { background: #111; border: 1px solid #3a3a42; border-radius: 999px; padding: 4px 12px; font-size: 13px; color: #cfcfd6; }
+.pk-chips b { color: var(--naranja-2); }
+.cinta-demo { position: absolute; top: 14px; right: -34px; transform: rotate(45deg); background: #facc15; color: #111; font: 800 12px var(--f-tit); letter-spacing: .2em; padding: 4px 40px; box-shadow: 0 2px 6px rgba(0,0,0,.4); }
+.aviso-demo { background: #3a3110; border: 1px solid #a16207; color: #fde68a; border-radius: var(--radio); padding: 12px 14px; margin-bottom: 10px; font-size: 14px; }
+.aviso-demo b:first-child { background: #facc15; color: #111; border-radius: 4px; padding: 1px 8px; margin-right: 8px; font-family: var(--f-tit); letter-spacing: .1em; }
+.tag-demo { background: #facc15; color: #111; font: 800 13px var(--f-tit); letter-spacing: .12em; padding: 2px 8px; border-radius: 3px; vertical-align: middle; margin-left: 8px; }
+.record.demo div { border: 1px dashed #a16207; }
+.hist .push .res { color: #cbd5e1; font-weight: 700; text-transform: uppercase; }
+.sec-h h2 .tag-demo, h2 .tag-demo { color: #111; font-size: 13px; }

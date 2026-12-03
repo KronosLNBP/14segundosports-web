@@ -1,4 +1,16 @@
 {
-  "_nota": "Reglas: solo ligas con picks:true en ligas.json (NBA, G League; NUNCA LNBP). Cada pick lo aprueba una persona. Registrar TODOS los resultados. Formato: { \"id\": \"2026-11-20-bos-lal\", \"liga\": \"nba\", \"fecha\": \"2026-11-20\", \"partido\": \"Lakers @ Celtics\", \"pick\": \"Celtics -4.5\", \"momio\": \"-110\", \"unidades\": 1, \"resultado\": \"pendiente|ganado|perdido|push\", \"analisis\": \"\" }",
-  "picks": []
+  "_nota": "MODO DEMO: 'demo': true muestra la sección como ejemplo, con la marca DEMO en todo. Para lanzar picks reales: borrar los picks de ejemplo y poner 'demo': false. Reglas: solo ligas con picks:true en ligas.json (NBA, G League; NUNCA LNBP). Cada pick lo aprueba una persona. Registrar TODOS los resultados.",
+  "demo": true,
+  "picks": [
+    { "id": "demo-1", "liga": "nba", "partido": "Lakers @ Celtics", "visita": "LAL", "local": "BOS", "tipo": "Hándicap", "pick": "Celtics -4.5", "momio": "-110", "unidades": 1, "resultado": "pendiente",
+      "analisis": "Ejemplo de análisis: aquí el editor explica en dos o tres líneas por qué eligió este pick." },
+    { "id": "demo-2", "liga": "nba", "partido": "Warriors @ Nuggets", "visita": "GSW", "local": "DEN", "tipo": "Total", "pick": "Más de 228.5 puntos", "momio": "-105", "unidades": 1, "resultado": "pendiente",
+      "analisis": "Ejemplo de análisis: ritmo de juego, bajas y tendencia reciente de ambos equipos." },
+    { "id": "demo-3", "liga": "g-league", "partido": "Osceola Magic @ Sioux Falls Skyforce", "visita": "OSC", "local": "SFS", "tipo": "Ganador", "pick": "Sioux Falls Skyforce", "momio": "-130", "unidades": 0.5, "resultado": "pendiente",
+      "analisis": "Ejemplo de análisis: un pick de menor confianza se marca con media unidad." },
+    { "id": "demo-4", "liga": "nba", "partido": "Bucks @ Knicks", "visita": "MIL", "local": "NYK", "tipo": "Ganador", "pick": "Knicks", "momio": "-130", "unidades": 1, "resultado": "ganado" },
+    { "id": "demo-5", "liga": "nba", "partido": "Suns @ Mavericks", "visita": "PHX", "local": "DAL", "tipo": "Hándicap", "pick": "Suns +3", "momio": "-110", "unidades": 1, "resultado": "perdido" },
+    { "id": "demo-6", "liga": "nba", "partido": "Heat @ 76ers", "visita": "MIA", "local": "PHI", "tipo": "Total", "pick": "Menos de 214.5 puntos", "momio": "-110", "unidades": 1, "resultado": "ganado" },
+    { "id": "demo-7", "liga": "nba", "partido": "Thunder @ Timberwolves", "visita": "OKC", "local": "MIN", "tipo": "Hándicap", "pick": "Thunder -2", "momio": "-110", "unidades": 1, "resultado": "push" }
+  ]
 }

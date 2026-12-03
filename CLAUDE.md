@@ -61,6 +61,7 @@ En Settings → Pages → Source: "GitHub Actions". Sin dominio propio, el build
 
 ## Reglas editoriales (obligatorias)
 - **Picks:** solo en ligas con `"picks": true` en `data/ligas.json` (NBA, G League). **Nunca LNBP**: Fer Vargas es directivo de la liga. El build falla si se intenta.
+- **Modo demo:** `data/picks.json` → `"demo": true` muestra la sección como ejemplo (cinta DEMO, récord "(ejemplo)"). Para lanzar picks reales: borrar los ejemplos y poner `"demo": false`.
 - Los picks **nunca se publican sin aprobación humana**. Registrar todos los resultados (ganados y perdidos); no editar resultados pasados.
 - Nada de "pick seguro", "ganancia garantizada" ni lenguaje que incite a apostar. Enlaces o patrocinios solo de casas con permiso de la SEGOB, marcados como patrocinados.
 - No copiar notas de otros medios: redactar con palabras propias y citar la fuente. No inventar declaraciones, cifras ni resultados.
