@@ -109,7 +109,7 @@ function marcador(j, compacto = false) {
   const ganaL = fin && j.local.puntos > j.visita.puntos;
   const ganaV = fin && j.visita.puntos > j.local.puntos;
   const fila = (t, gana) => `<div class="eq${gana ? ' gana' : ''}"><span class="ab">${e(t.abrev)}</span><span class="nm">${e(t.nombre)}</span><span class="pts">${t.puntos ?? ''}</span></div>`;
-  return `<article class="score${compacto ? ' compacto' : ''}" data-liga="${e(j.liga)}">
+  return `<article class="score${compacto ? ' compacto' : ''}" data-liga="${e(j.liga)}" style="--c:${l?.color || '#3a3a40'}">
     <header><span class="lg" style="--c:${l?.color}">${e(l?.nombre || '')}</span><span class="st">${estado}</span></header>
     ${fila(j.visita, ganaV)}${fila(j.local, ganaL)}
     ${!compacto && (j.fase || j.serie) ? `<footer>${e([j.fase, j.serie].filter(Boolean).join(' · '))}</footer>` : ''}
@@ -238,7 +238,7 @@ function layout({ titulo, descripcion, contenido, ruta = '/', clase = '' }) {
 <meta property="og:description" content="${e(descripcion || site.descripcion)}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="${site.url}${ruta}">
-<meta name="theme-color" content="#0b1220">
+<meta name="theme-color" content="#141416">
 <link rel="alternate" type="application/rss+xml" title="${e(site.nombre)}" href="/feed.xml">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/favicon.png" type="image/png" sizes="64x64">
@@ -252,7 +252,9 @@ function layout({ titulo, descripcion, contenido, ruta = '/', clase = '' }) {
 <a class="skip" href="#contenido">Saltar al contenido</a>
 ${ticker ? `<div class="ticker" aria-label="Marcadores">
   <a class="ticker-tit" href="/juegos/">Juegos</a>
+  <button class="tk-nav prev" aria-label="Marcadores anteriores">‹</button>
   <div class="ticker-row">${ticker}</div>
+  <button class="tk-nav next" aria-label="Más marcadores">›</button>
 </div>` : ''}
 <header class="top">
   <div class="wrap top-in">
@@ -294,67 +296,146 @@ fs.rmSync(DIST, { recursive: true, force: true });
 fs.mkdirSync(DIST, { recursive: true });
 fs.cpSync(path.join(ROOT, 'public'), DIST, { recursive: true });
 
-// Portada
+// Portada (estilo oscuro inspirado en NBA.com: carrusel, mosaico, datos grandes, galería)
+const imgsDe = (n) => [...new Set([n.imagen, ...[...(n.html || '').matchAll(/<img[^>]+src="([^"]+)"/g)].map((m) => m[1])].filter(Boolean))];
+const tipoNota = (n) => (/youtube-nocookie|class="embed"/.test(n.html) ? 'video' : imgsDe(n).length > 1 ? 'galeria' : 'nota');
+const fondoNota = (n, img) => {
+  const l = ligaById[n.liga];
+  return img ? `style="--img:url('${e(img)}')"` : `style="--c:${l?.color || '#ff6b00'}"`;
+};
 {
   const destacadas = noticias.filter((n) => n.destacado).sort((a, b) => (b.principal ? 1 : 0) - (a.principal ? 1 : 0)).slice(0, 5);
-  const principal = destacadas[0] || noticias[0];
-  const relacionadas = destacadas.slice(1, 5);
-  const titulares = noticias.filter((n) => n !== principal).slice(0, 8);
-  const tendencias = videosData.videos.filter((v) => v.tipo === 'highlight').slice(0, 4);
-  const resumenes = videosData.videos.filter((v) => v.tipo === 'resumen').slice(0, 4);
-  const tablaLnbp = posicionesData.tablas.find((t) => t.liga === 'lnbp') || posicionesData.tablas[0];
-  const recientes = juegosData.juegos.filter((j) => j.estado === 'final').sort((a, b) => b.fecha.localeCompare(a.fecha)).slice(0, 4);
-  const lideresLnbp = lideresData.categorias.filter((c) => c.liga === 'lnbp').slice(0, 3);
+  const slides = destacadas.length ? destacadas : noticias.slice(0, 3);
+  const enMosaico = [...noticias].slice(0, 8);
+  const finales = juegosData.juegos.filter((j) => j.estado === 'final').sort((a, b) => b.fecha.localeCompare(a.fecha));
+  const marcadorTop = finales.find((j) => /final/i.test(j.fase || '')) || finales[0];
+  const tablaTop = posicionesData.tablas.find((t) => t.liga === 'lnbp') || posicionesData.tablas[0];
+  const lideresTop = lideresData.categorias.filter((c) => c.liga === (lideresData.categorias[0]?.liga)).slice(0, 4);
+  const dato = fs.existsSync(path.join(ROOT, 'data/dato.json')) ? readJSON('data/dato.json') : null;
+  const conFotos = noticias.map((n) => ({ n, imgs: imgsDe(n) })).filter((x) => x.imgs.length).slice(0, 4);
+  const aFondo = videosData.videos.find((v) => v.tipo === 'a-fondo');
   const picksHoy = picksData.picks.filter((p) => p.resultado === 'pendiente').slice(0, 3);
   const rec = recordPicks();
-  const aFondo = videosData.videos.find((v) => v.tipo === 'a-fondo');
-  const negocio = noticias.filter((n) => n.categoria === 'Negocio del deporte').slice(0, 1);
+
+  const iconoTipo = { video: '▶', galeria: '▦', nota: '' };
+  const tile = (n, clase) => {
+    const img = imgsDe(n)[0];
+    const l = ligaById[n.liga];
+    const tipo = tipoNota(n);
+    const f = [l?.seccion, n.liga, tipo === 'galeria' ? 'fotos' : '', tipo === 'video' ? 'videos' : ''].filter(Boolean).join(' ');
+    return `<a class="tile ${clase}${img ? '' : ' sin-foto'}" href="${urlNota(n)}" data-f="${e(f)}" ${fondoNota(n, img)}>
+      ${img ? '' : `<span class="tile-lg">${e(l?.nombre || n.categoria || '14S')}</span>`}
+      ${iconoTipo[tipo] ? `<span class="tile-tipo" aria-hidden="true">${iconoTipo[tipo]}</span>` : ''}
+      <span class="tile-cap">${l ? `<small>${e(l.nombre)}</small>` : ''}${e(n.titulo)}</span>
+    </a>`;
+  };
+  // Patrón de 4 columnas: [grande 2x2 + 4 chicas] / [promo alta + grande 2x2 + 2 chicas]
+  const promo = aFondo ? `<a class="tile t-tall promo" href="/podcast/" data-f="videos"><span class="promo-k">Podcast</span><span class="promo-t">A<br>FONDO</span><span class="promo-s">con Fer Vargas</span><span class="btn-ghost">Ver episodios ▸</span></a>` : '';
+  const m = enMosaico;
+  const mosaico = [
+    m[0] && tile(m[0], 't-big'), ...m.slice(1, 5).map((n) => tile(n, 't-sm')),
+    promo, m[7] && tile(m[7], 't-big'), ...m.slice(5, 7).map((n) => tile(n, 't-sm')),
+  ].filter(Boolean).join('');
+
+  const ligasMosaico = [...new Set(enMosaico.map((n) => n.liga).filter(Boolean))];
+  const secciones = Object.entries(site.secciones || {});
 
   const contenido = `
+<section class="carrusel" aria-roledescription="carrusel" aria-label="Notas destacadas">
+  ${slides.map((n, i) => {
+    const img = imgsDe(n)[0];
+    const l = ligaById[n.liga];
+    return `<article class="slide${i ? '' : ' on'}" ${fondoNota(n, img)} aria-hidden="${i ? 'true' : 'false'}">
+      <div class="wrap slide-in">
+        <div class="slide-txt">
+          <p class="slide-k">${l ? `<span class="badge" style="--c:${l.color}">${e(l.nombre)}</span>` : ''}${n.categoria ? `<span>${e(n.categoria)}</span>` : ''}</p>
+          <h2><a href="${urlNota(n)}">${e(n.titulo)}</a></h2>
+          ${n.resumen ? `<p class="slide-r">${e(n.resumen)}</p>` : ''}
+          <a class="btn" href="${urlNota(n)}">Leer nota</a>
+        </div>
+      </div>
+    </article>`;
+  }).join('')}
+  ${slides.length > 1 ? `<div class="dots">${slides.map((_, i) => `<button class="dot${i ? '' : ' on'}" aria-label="Nota ${i + 1}"></button>`).join('')}</div>
+  <button class="car-nav prev" aria-label="Anterior">‹</button><button class="car-nav next" aria-label="Siguiente">›</button>` : ''}
+</section>
+
 <div class="wrap">
-  <section class="hero">
-    <div class="hero-main">${principal ? tarjetaNota(principal, true) : ''}</div>
-    <aside class="hero-side">
-      <h2 class="mini-t">Más destacadas</h2>
-      ${relacionadas.map((n) => `<a class="rel" href="${urlNota(n)}">${badge(n.liga, false)}<span>${e(n.titulo)}</span></a>`).join('')}
-      <h2 class="mini-t">Titulares</h2>
-      <ul class="titulares">${titulares.slice(0, 6).map((n) => `<li><a href="${urlNota(n)}">${e(n.titulo)}</a></li>`).join('')}</ul>
-      <a class="mas" href="/noticias/">Todas las noticias →</a>
-    </aside>
+  <section class="sec">
+    <div class="barra">
+      <h2 class="tit">Noticias</h2>
+      <div class="chips-check" data-mosaico="#mosaico">
+        <button class="chip on" data-f="*">Todas</button>
+        ${secciones.map(([id, s]) => `<button class="chip" data-f="${id}">${e(s.nombre)}</button>`).join('')}
+        <button class="chip" data-f="fotos">Fotos</button>
+        <button class="chip" data-f="videos">Videos</button>
+      </div>
+      <label class="sel"><span class="sr">Filtrar por liga</span><select data-mosaico="#mosaico"><option value="*">Todas las ligas</option>${ligasMosaico.map((id) => `<option value="${id}">${e(ligaById[id]?.nombre)}</option>`).join('')}</select></label>
+    </div>
+    <div class="mosaico" id="mosaico">${mosaico}</div>
+    <p class="mas-wrap"><a class="mas" href="/noticias/">Todas las noticias →</a></p>
   </section>
 
-  ${tendencias.length ? seccion('Tendencias', `<div class="grid4">${tendencias.map(tarjetaVideo).join('')}</div>`, '/ver/') : ''}
-
-  <div class="dos">
-    <div>
-      ${titulares.length ? seccion('Últimas noticias', `<div class="lista">${titulares.slice(0, 6).map((n) => tarjetaNota(n)).join('')}</div>`, '/noticias/') : ''}
-    </div>
-    <aside>
-      ${recientes.length ? seccion('Resultados', `<div class="scores col">${recientes.map((j) => marcador(j)).join('')}</div>`, '/juegos/') : ''}
-      ${tablaLnbp ? seccion(`Posiciones ${e(ligaById[tablaLnbp.liga]?.nombre || '')}`, tablaPosiciones(tablaLnbp, 5), '/posiciones/') : ''}
-      ${lideresLnbp.length ? seccion('Líderes', `<div class="lideres">${lideresLnbp.map(bloqueLideres).join('')}</div>`, '/estadisticas/') : ''}
-    </aside>
+  <div class="duo">
+    <section class="sec panel">
+      ${lideresTop.length ? `<div class="barra"><h2 class="tit">Líderes</h2><span class="pill">${e(lideresTop[0].categoria)}</span></div>
+        <div class="lider-top"><span class="av-xl">${e(lideresTop[0].jugadores[0].nombre.split(' ').map((x) => x[0]).join('').slice(0, 2))}</span>
+          <div><p class="lt-n">${e(lideresTop[0].jugadores[0].nombre)} / ${e(lideresTop[0].jugadores[0].equipo)}</p><p class="num-xl">${lideresTop[0].jugadores[0].valor}<span>${e(lideresTop[0].categoria)}<br>por juego</span></p></div></div>
+        <ol class="lider-lista">${lideresTop[0].jugadores.slice(1, 3).map((j, i) => `<li><b>${i + 2}</b><span>${e(j.nombre)}</span><span>${j.valor} ${e(lideresTop[0].abrev)}</span></li>`).join('')}</ol>`
+      : marcadorTop ? `<div class="barra"><h2 class="tit">Marcador destacado</h2><span class="pill">${e(ligaById[marcadorTop.liga]?.nombre || '')}</span></div>
+        <div class="marcador-xl">
+          <div class="mx-eq${marcadorTop.visita.puntos > marcadorTop.local.puntos ? ' gana' : ''}"><span class="mx-ab">${e(marcadorTop.visita.abrev)}</span><span class="mx-nm">${e(marcadorTop.visita.nombre)}</span><span class="num-xl">${marcadorTop.visita.puntos}</span></div>
+          <div class="mx-vs">FINAL</div>
+          <div class="mx-eq${marcadorTop.local.puntos > marcadorTop.visita.puntos ? ' gana' : ''}"><span class="mx-ab">${e(marcadorTop.local.abrev)}</span><span class="mx-nm">${e(marcadorTop.local.nombre)}</span><span class="num-xl">${marcadorTop.local.puntos}</span></div>
+        </div>
+        <p class="mx-pie">${e([marcadorTop.fase, marcadorTop.serie].filter(Boolean).join(' · '))} · ${fechaLarga(marcadorTop.fecha)}</p>` : ''}
+    </section>
+    <section class="sec panel">
+      ${dato ? `<div class="barra"><h2 class="tit">El dato 14</h2></div>
+        <div class="dato">
+          <div class="dato-ico">${e(dato.sigla || '14')}</div>
+          <div>
+            <p class="dato-k">${e(dato.titulo || '')}</p>
+            <p class="num-xxl">${e(dato.numero)}</p>
+            <p class="dato-e">${e(dato.etiqueta)}</p>
+            ${dato.numero2 ? `<p class="num-l">${e(dato.numero2)} <small>${e(dato.etiqueta2 || '')}</small></p>` : ''}
+            ${dato.detalle ? `<p class="dato-d">${e(dato.detalle)}</p>` : ''}
+            ${dato.url ? `<a class="mas" href="${e(dato.url)}">Leer más →</a>` : ''}
+          </div>
+        </div>` : ''}
+    </section>
   </div>
 
-  ${resumenes.length ? seccion('Resúmenes de partidos', `<div class="grid4">${resumenes.map(tarjetaVideo).join('')}</div>`, '/ver/') : ''}
-
-  <div class="dos">
-    <div>
-      ${aFondo ? seccion('Podcast 14 Segundos', embedYoutube(aFondo.youtube), '/podcast/') : ''}
-    </div>
-    <div>
-      ${picksData.picks.length ? seccion('Picks de la jornada', `
-        <div class="record"><div><b>${rec.ganado}-${rec.perdido}${rec.push ? '-' + rec.push : ''}</b><span>Récord</span></div><div><b>${rec.pct}%</b><span>Acierto</span></div><div><b>${rec.unidades >= 0 ? '+' : ''}${rec.unidades.toFixed(2)}</b><span>Unidades</span></div></div>
-        <div class="picks">${picksHoy.map(pickCard).join('') || '<p>No hay picks para hoy.</p>'}</div>
-        <p class="mayor18">+18 · Juega con responsabilidad</p>`, '/picks/') : ''}
-      ${negocio.length ? seccion('Negocio del deporte', negocio.map((n) => tarjetaNota(n)).join(''), '/noticias/') : ''}
-    </div>
+  <div class="duo">
+    <section class="sec">
+      <div class="barra"><h2 class="tit">Temas populares</h2></div>
+      <ol class="temas">${slides.slice(0, 3).map((n, i) => `<li><span class="anillo" style="--p:${[82, 68, 54][i]}"><b>${String(i + 1).padStart(2, '0')}</b></span><div><a href="${urlNota(n)}">${e(n.titulo)}</a>${n.resumen ? `<p>${e(n.resumen)}</p>` : ''}</div></li>`).join('')}</ol>
+    </section>
+    <section class="sec">
+      ${tablaTop ? `<div class="barra"><h2 class="tit">Posiciones</h2><span class="pill">${e(ligaById[tablaTop.liga]?.nombre || '')}</span></div><div class="pos-duo">${tablaPosiciones(tablaTop, 8)}</div>`
+      : `<div class="barra"><h2 class="tit">Resultados</h2><a class="mas" href="/juegos/">Ver todos →</a></div>
+        <div class="res-duo">${[finales.slice(0, 5), finales.slice(5, 10)].filter((x) => x.length).map((col, ci) => `<table class="res"><thead><tr><th class="izq">${ci === 0 ? 'Recientes' : 'Anteriores'}</th><th></th><th></th></tr></thead><tbody>${col.map((j) => `<tr><td class="izq"><span class="dotc" style="--c:${ligaById[j.liga]?.color}"></span>${e(j.visita.abrev)} @ ${e(j.local.abrev)}</td><td><b>${j.visita.puntos}-${j.local.puntos}</b></td><td class="g">${fechaCorta(j.fecha).replace(/ \d{4}$/, '')}</td></tr>`).join('')}</tbody></table>`).join('')}</div>`}
+    </section>
   </div>
 
-  <section class="sec siguenos">
-    <h2>Síguenos</h2>
-    <div class="redes grandes">${site.redes.map((r) => `<a href="${r.url}" target="_blank" rel="noopener">${e(r.red)}</a>`).join('')}</div>
-  </section>
+  ${conFotos.length ? `<section class="sec">
+    <div class="barra"><h2 class="tit">Galería</h2></div>
+    <div class="galeria">
+      <div class="gal-tabs" role="tablist">${conFotos.map((x, i) => `<button class="gal-tab${i ? '' : ' on'}" data-i="${i}"><b>${x.imgs.length}</b><span>${e(x.n.titulo)}</span></button>`).join('')}</div>
+      <div class="gal-vis">${conFotos.map((x, i) => `<div class="gal-set${i ? '' : ' on'}" data-i="${i}">${x.imgs.map((u, k) => `<img src="${e(u)}" alt="${e(x.n.titulo)}" loading="lazy" class="${k ? '' : 'on'}">`).join('')}<a class="gal-link" href="${urlNota(x.n)}">Ver nota</a></div>`).join('')}
+        <button class="gal-nav prev" aria-label="Foto anterior">‹</button><button class="gal-nav next" aria-label="Foto siguiente">›</button></div>
+      <aside class="gal-promo">
+        <img src="/img/marca/logo-14-blanco.png" alt="" width="137" height="173">
+        <p class="promo-t">SÍGUENOS</p>
+        <div class="redes">${site.redes.map((r) => `<a href="${r.url}" target="_blank" rel="noopener">${e(r.red)}</a>`).join('')}</div>
+      </aside>
+    </div>
+  </section>` : ''}
+
+  ${picksData.picks.length ? seccion('Picks de la jornada', `
+    <div class="record"><div><b>${rec.ganado}-${rec.perdido}${rec.push ? '-' + rec.push : ''}</b><span>Récord</span></div><div><b>${rec.pct}%</b><span>Acierto</span></div><div><b>${rec.unidades >= 0 ? '+' : ''}${rec.unidades.toFixed(2)}</b><span>Unidades</span></div></div>
+    <div class="picks">${picksHoy.map(pickCard).join('') || '<p>No hay picks para hoy.</p>'}</div>
+    <p class="mayor18">+18 · Juega con responsabilidad</p>`, '/picks/') : ''}
 </div>`;
   escribir('/', layout({ contenido, ruta: '/', clase: 'home' }));
 }

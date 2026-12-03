@@ -63,3 +63,77 @@ document.addEventListener('click', (ev) => {
 document.addEventListener('keydown', (ev) => {
   if (ev.key === 'Escape') document.querySelectorAll('.mm.abierto').forEach((o) => o.classList.remove('abierto'));
 });
+
+// ---------- Carrusel principal ----------
+(() => {
+  const car = document.querySelector('.carrusel');
+  if (!car) return;
+  const slides = [...car.querySelectorAll('.slide')];
+  const dots = [...car.querySelectorAll('.dot')];
+  if (slides.length < 2) return;
+  let i = 0, t;
+  const ir = (n) => {
+    i = (n + slides.length) % slides.length;
+    slides.forEach((s, k) => { s.classList.toggle('on', k === i); s.setAttribute('aria-hidden', String(k !== i)); });
+    dots.forEach((d, k) => d.classList.toggle('on', k === i));
+  };
+  const auto = () => { clearInterval(t); if (!matchMedia('(prefers-reduced-motion: reduce)').matches) t = setInterval(() => ir(i + 1), 7000); };
+  dots.forEach((d, k) => d.addEventListener('click', () => { ir(k); auto(); }));
+  car.querySelector('.car-nav.prev')?.addEventListener('click', () => { ir(i - 1); auto(); });
+  car.querySelector('.car-nav.next')?.addEventListener('click', () => { ir(i + 1); auto(); });
+  car.addEventListener('mouseenter', () => clearInterval(t));
+  car.addEventListener('mouseleave', auto);
+  let x0 = null;
+  car.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+  car.addEventListener('touchend', (e) => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) { ir(i + (dx < 0 ? 1 : -1)); auto(); } x0 = null; });
+  auto();
+})();
+
+// ---------- Filtros del mosaico (chips + selector de liga) ----------
+document.querySelectorAll('[data-mosaico]').forEach((ctrl) => {
+  const grid = document.querySelector(ctrl.dataset.mosaico);
+  if (!grid) return;
+  const aplicar = (f) => {
+    grid.querySelectorAll('.tile').forEach((t) => t.classList.toggle('oculto', f !== '*' && !(t.dataset.f || '').split(' ').includes(f)));
+  };
+  if (ctrl.tagName === 'SELECT') {
+    ctrl.addEventListener('change', () => {
+      document.querySelectorAll('.chips-check .chip').forEach((c) => c.classList.toggle('on', c.dataset.f === '*'));
+      aplicar(ctrl.value);
+    });
+  } else {
+    ctrl.addEventListener('click', (ev) => {
+      const b = ev.target.closest('.chip'); if (!b) return;
+      ctrl.querySelectorAll('.chip').forEach((c) => c.classList.toggle('on', c === b));
+      const sel = document.querySelector('select[data-mosaico]'); if (sel) sel.value = '*';
+      aplicar(b.dataset.f);
+    });
+  }
+});
+
+// ---------- Flechas del ticker ----------
+document.querySelectorAll('.ticker').forEach((tk) => {
+  const row = tk.querySelector('.ticker-row');
+  tk.querySelector('.tk-nav.prev')?.addEventListener('click', () => row.scrollBy({ left: -row.clientWidth * 0.8 }));
+  tk.querySelector('.tk-nav.next')?.addEventListener('click', () => row.scrollBy({ left: row.clientWidth * 0.8 }));
+});
+
+// ---------- Galería ----------
+document.querySelectorAll('.galeria').forEach((g) => {
+  const tabs = [...g.querySelectorAll('.gal-tab')];
+  const sets = [...g.querySelectorAll('.gal-set')];
+  let s = 0;
+  const foto = (d) => {
+    const imgs = [...sets[s].querySelectorAll('img')];
+    let k = imgs.findIndex((im) => im.classList.contains('on'));
+    k = (k + d + imgs.length) % imgs.length;
+    imgs.forEach((im, n) => im.classList.toggle('on', n === k));
+  };
+  tabs.forEach((t, n) => t.addEventListener('click', () => {
+    s = n;
+    tabs.forEach((x) => x.classList.toggle('on', x === t));
+    sets.forEach((x, m) => x.classList.toggle('on', m === n));
+  }));
+  g.querySelector('.gal-nav.prev')?.addEventListener('click', () => foto(-1));
+  g.querySelector('.gal-nav.next')?.addEventListener('click', () => foto(1));
+});

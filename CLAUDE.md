@@ -21,7 +21,8 @@ Generador estático propio, **sin dependencias**: solo Node 18+. No agregues paq
 | Picks | `data/picks.json` |
 | Videos (highlights, A Fondo, retro) | `data/videos.json` |
 | Plantillas HTML | `scripts/build.mjs` |
-| Estilos y marca | `public/assets/styles.css` (variables en `:root`) |
+| Estilos y marca | `public/assets/styles.css` (variables en `:root`; tema oscuro al final del archivo) |
+| Bloque "El dato 14" de portada | `data/dato.json` (solo datos verificados) |
 
 ## Formato de una nota
 ```markdown
@@ -41,6 +42,9 @@ Texto en Markdown. Embeds en su propia línea: {{youtube ID}}  {{tiktok URL}}
 Tablas (box score):  | Equipo | P1 | P2 | ... |  seguida de  |---|---|
 ```
 Campos extra: `fuente:` (p. ej. "Prensa Dorados" cuando es un comunicado), `wp_id:` (id de la nota en el WordPress viejo, para redirigir enlaces antiguos).
+
+## Diseño (tema oscuro, esencia NBA.com clásico)
+Portada: ticker con flechas → carrusel de destacadas (imagen de la nota o degradado del color de la liga) → mosaico de noticias con filtros (deporte, fotos, videos, liga) y bloque promo del podcast → Marcador destacado (o Líderes si hay datos) + El dato 14 → Temas populares + Posiciones (o Resultados) → Galería con fotos de las notas. El mosaico usa las 8 notas más recientes; las notas con varias fotos aparecen en la galería.
 
 ## Menú por deporte
 Básquetbol, Voleibol y F. Americano abren un menú desplegable (estilo ESPN) con accesos (Portada, Resultados, Calendario, Posiciones, Estadísticas, Ligas) y las ligas agrupadas por `grupo` (México/Internacional, Femenil/Varonil). Cada sección tiene su portada en `/basquetbol/`, `/voleibol/`, `/futbol-americano/`. Para agregar una liga basta con añadirla en `data/ligas.json` con `seccion` y `grupo`.
