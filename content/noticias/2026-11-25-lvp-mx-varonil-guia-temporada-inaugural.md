@@ -21,9 +21,9 @@ El voleibol mexicano vive un año histórico. Después de la primera temporada f
 
 - **Fase regular:** diez jornadas, con ocho partidos por equipo (en cada jornada uno descansa).
 - **Semifinales:** los cuatro mejores avanzan a series al mejor de tres partidos.
-- **Final:** el primer campeón de la historia se coronará el **20 de diciembre**.
+- **Final:** al mejor de tres, el 16, 19 y (si hace falta) 20 de diciembre.
 
-La temporada está en su recta final: la jornada 9 se jugó el 24 de noviembre y solo queda una antes de definir a los cuatro semifinalistas.
+La fase regular cierra el 5 de diciembre y las semifinales se jugarán del 8 al 13 de diciembre.
 
 ## Por qué seguirla
 
