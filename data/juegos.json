@@ -252,19 +252,19 @@
       "id": "onefa-2026-11-27-aut-bmt",
       "liga": "onefa",
       "fecha": "2026-11-27",
-      "hora": "19:00",
-      "estado": "programado",
+      "estado": "final",
       "fase": "Final · Estadio Gaspar Mass",
       "local": {
         "nombre": "Auténticos Tigres",
         "abrev": "AUT",
-        "puntos": null
+        "puntos": 14
       },
       "visita": {
         "nombre": "Borregos Monterrey",
         "abrev": "BMT",
-        "puntos": null
-      }
+        "puntos": 27
+      },
+      "serie": "Borregos campeón"
     }
   ]
 }
