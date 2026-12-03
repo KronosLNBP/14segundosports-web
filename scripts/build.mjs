@@ -26,6 +26,7 @@ const posicionesData = readJSON('data/posiciones.json');
 const lideresData = readJSON('data/lideres.json');
 const picksData = readJSON('data/picks.json');
 const videosData = readJSON('data/videos.json');
+const DEMO = !!picksData.demo; // picks en modo demostración
 
 const errores = [];
 const avisos = [];
@@ -69,6 +70,7 @@ for (const p of picksData.picks) {
 for (const [nombre, d] of Object.entries({ juegos: juegosData, posiciones: posicionesData, lideres: lideresData, picks: picksData, videos: videosData })) {
   if (d.ejemplo) avisos.push(`data/${nombre}.json todavía tiene DATOS DE EJEMPLO`);
 }
+if (picksData.demo) avisos.push('Picks en MODO DEMO (data/picks.json → "demo": true)');
 const notasEjemplo = noticias.filter((n) => n.ejemplo).length;
 if (notasEjemplo) avisos.push(`${notasEjemplo} notas marcadas como ejemplo`);
 
@@ -448,8 +450,8 @@ ${agencia ? franja(agencia.franja) : ''}
     </div>
   </section>` : ''}
 
-  ${picksData.picks.length ? seccion('Picks de la jornada', `
-    <div class="record"><div><b>${rec.ganado}-${rec.perdido}${rec.push ? '-' + rec.push : ''}</b><span>Récord</span></div><div><b>${rec.pct}%</b><span>Acierto</span></div><div><b>${rec.unidades >= 0 ? '+' : ''}${rec.unidades.toFixed(2)}</b><span>Unidades</span></div></div>
+  ${picksData.picks.length ? seccion(DEMO ? 'Picks de la jornada <small class="tag-demo">DEMO</small>' : 'Picks de la jornada', `
+    <div class="record${DEMO ? ' demo' : ''}"><div><b>${rec.ganado}-${rec.perdido}${rec.push ? '-' + rec.push : ''}</b><span>Récord${DEMO ? ' (ejemplo)' : ''}</span></div><div><b>${rec.pct}%</b><span>Acierto${DEMO ? ' (ejemplo)' : ''}</span></div><div><b>${rec.unidades >= 0 ? '+' : ''}${rec.unidades.toFixed(2)}</b><span>Unidades</span></div></div>
     <div class="picks">${picksHoy.map(pickCard).join('') || '<p>No hay picks para hoy.</p>'}</div>
     <p class="mayor18">+18 · Juega con responsabilidad</p>`, '/picks/') : ''}
 </div>
@@ -459,10 +461,14 @@ ${agencia ? bandaTrabajemos() : ''}`;
 
 function pickCard(p) {
   const l = ligaById[p.liga];
-  return `<article class="pick ${p.resultado}">
-    <header><span class="lg" style="--c:${l?.color}">${e(l?.nombre || '')}</span><time>${fechaCorta(p.fecha)}</time><span class="res">${e(p.resultado)}</span></header>
+  const res = { pendiente: 'Pendiente', ganado: 'Ganado', perdido: 'Perdido', push: 'Push' }[p.resultado] || p.resultado;
+  return `<article class="pick ${p.resultado}${DEMO ? ' demo' : ''}">
+    ${DEMO ? '<span class="cinta-demo">DEMO</span>' : ''}
+    <header><span class="lg" style="--c:${l?.color}">${e(l?.nombre || '')}</span>${p.tipo ? `<span class="tipo">${e(p.tipo)}</span>` : ''}${p.fecha ? `<time>${fechaCorta(p.fecha)}</time>` : ''}<span class="res">${e(res)}</span></header>
+    ${p.visita && p.local ? `<div class="pk-vs"><span class="pk-eq"><i>${e(p.visita)}</i></span><span class="pk-at">@</span><span class="pk-eq"><i>${e(p.local)}</i></span></div>` : ''}
     <h3>${e(p.partido)}</h3>
-    <p class="linea"><b>${e(p.pick)}</b> <span>${e(p.momio)}</span> <span>${p.unidades || 1}u</span></p>
+    <p class="pk-pick">${e(p.pick)}</p>
+    <p class="pk-chips"><span>Momio <b>${e(p.momio)}</b></span><span>${p.unidades || 1} u</span></p>
     ${p.analisis ? `<p class="an">${e(p.analisis)}</p>` : ''}
   </article>`;
 }
@@ -637,10 +643,11 @@ for (const [id, sec] of Object.entries(site.secciones || {})) {
   const hist = picksData.picks.filter((p) => p.resultado !== 'pendiente');
   const permitidas = ligas.filter((l) => l.picks).map((l) => l.nombre).join(', ');
   const contenido = cabecera('Picks', 'Análisis y pronósticos con registro público de resultados') + `<div class="wrap">
+    ${DEMO ? '<div class="aviso-demo"><b>DEMO</b> Así se verá la sección de Picks. Todos los picks, momios y resultados de esta página son <b>ejemplos</b>: no son recomendaciones ni un récord real.</div>' : ''}
     <div class="aviso18"><b>+18</b> Contenido solo para mayores de edad. Los picks son opinión editorial y no garantizan resultados. Apuesta con responsabilidad y solo en casas con permiso de la SEGOB.</div>
-    ${!picksData.picks.length ? '<p class="vacio">Muy pronto: picks de NBA y G League con su registro público de resultados.</p>' : `<div class="record grande"><div><b>${rec.ganado}-${rec.perdido}${rec.push ? '-' + rec.push : ''}</b><span>Récord</span></div><div><b>${rec.pct}%</b><span>Acierto</span></div><div><b>${rec.unidades >= 0 ? '+' : ''}${rec.unidades.toFixed(2)}</b><span>Unidades</span></div></div>
-    ${seccion('Picks de hoy', `<div class="picks">${pend.map(pickCard).join('') || '<p>No hay picks pendientes.</p>'}</div>`)}
-    ${seccion('Historial', `<table class="hist"><thead><tr><th>Fecha</th><th>Liga</th><th class="izq">Partido</th><th class="izq">Pick</th><th>Momio</th><th>Resultado</th></tr></thead><tbody>${hist.map((p) => `<tr class="${p.resultado}"><td>${fechaCorta(p.fecha)}</td><td>${e(ligaById[p.liga]?.nombre || '')}</td><td class="izq">${e(p.partido)}</td><td class="izq">${e(p.pick)}</td><td>${e(p.momio)}</td><td class="res">${e(p.resultado)}</td></tr>`).join('')}</tbody></table>`)}`}
+    ${!picksData.picks.length ? '<p class="vacio">Muy pronto: picks de NBA y G League con su registro público de resultados.</p>' : `<div class="record grande${DEMO ? ' demo' : ''}"><div><b>${rec.ganado}-${rec.perdido}${rec.push ? '-' + rec.push : ''}</b><span>Récord${DEMO ? ' (ejemplo)' : ''}</span></div><div><b>${rec.pct}%</b><span>Acierto${DEMO ? ' (ejemplo)' : ''}</span></div><div><b>${rec.unidades >= 0 ? '+' : ''}${rec.unidades.toFixed(2)}</b><span>Unidades${DEMO ? ' (ejemplo)' : ''}</span></div></div>
+    ${seccion(DEMO ? 'Picks de hoy <small class="tag-demo">DEMO</small>' : 'Picks de hoy', `<div class="picks">${pend.map(pickCard).join('') || '<p>No hay picks pendientes.</p>'}</div>`)}
+    ${seccion(DEMO ? 'Historial <small class="tag-demo">DEMO</small>' : 'Historial', `<table class="hist"><thead><tr><th>Fecha</th><th>Liga</th><th class="izq">Partido</th><th class="izq">Pick</th><th>Momio</th><th>Resultado</th></tr></thead><tbody>${hist.map((p) => `<tr class="${p.resultado}"><td>${p.fecha ? fechaCorta(p.fecha) : (DEMO ? 'Demo' : '')}</td><td>${e(ligaById[p.liga]?.nombre || '')}</td><td class="izq">${e(p.partido)}</td><td class="izq">${e(p.pick)}</td><td>${e(p.momio)}</td><td class="res">${e(p.resultado)}</td></tr>`).join('')}</tbody></table>`)}`}
     <section class="sec" id="reglas"><div class="sec-h"><h2>Cómo trabajamos</h2></div>
       <ul class="reglas">
         <li>Publicamos picks solo de: <b>${e(permitidas)}</b>. No publicamos picks de ligas donde tenemos relación directa con la competencia.</li>
