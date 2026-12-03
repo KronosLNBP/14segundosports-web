@@ -11,6 +11,11 @@ const BASE = (process.env.BASE_PATH || '').replace(/\/$/, '');
 const conBase = (html) => (BASE ? html.replace(/(href|src|action)="\/(?!\/)/g, `$1="${BASE}/`) : html);
 const DIST = path.join(ROOT, 'dist');
 const readJSON = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'));
+// Versión de archivos estáticos (evita que el navegador use CSS/JS viejos tras cada publicación)
+import crypto from 'node:crypto';
+const ver = (rel) => crypto.createHash('md5').update(fs.readFileSync(path.join(ROOT, 'public', rel))).digest('hex').slice(0, 10);
+const V_CSS = ver('assets/styles.css');
+const V_JS = ver('assets/main.js');
 
 // ---------- Datos ----------
 const site = readJSON('site.config.json');
@@ -246,7 +251,7 @@ function layout({ titulo, descripcion, contenido, ruta = '/', clase = '' }) {
 <meta property="og:image" content="${site.url}/assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/styles.css">
+<link rel="stylesheet" href="/assets/styles.css?v=${V_CSS}">
 </head>
 <body class="${clase}">
 <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -280,7 +285,7 @@ ${contenido}
     <p class="legal">© ${new Date().getFullYear()} ${e(site.nombre)}. ${e(site.lema)}.</p>
   </div>
 </footer>
-${ruta === '/' ? redirWP : ''}<script src="/assets/main.js" defer></script>
+${ruta === '/' ? redirWP : ''}<script src="/assets/main.js?v=${V_JS}" defer></script>
 </body>
 </html>`;
 }
