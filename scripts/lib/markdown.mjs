@@ -97,7 +97,9 @@ export function markdown(src) {
     if ((m = t.match(/^(#{1,4})\s+(.*)$/))) {
       flushAll();
       const lvl = Math.min(m[1].length + 1, 5); // # → h2 (el h1 es el título de la nota)
-      out.push(`<h${lvl}>${inline(m[2])}</h${lvl}>`);
+      const ancla = m[2].match(/\s*\{#([\w-]+)\}\s*$/); // ## Título {#ancla}
+      const txt = ancla ? m[2].slice(0, ancla.index) : m[2];
+      out.push(`<h${lvl}${ancla ? ` id="${ancla[1]}"` : ''}>${inline(txt)}</h${lvl}>`);
       continue;
     }
     if (/^(-{3,}|\*{3,})$/.test(t)) { flushAll(); out.push('<hr>'); continue; }

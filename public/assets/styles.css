@@ -675,3 +675,8 @@ main:has(> .trabajemos:last-child) { padding-bottom: 0; }
 .record.demo div { border: 1px dashed #a16207; }
 .hist .push .res { color: #cbd5e1; font-weight: 700; text-transform: uppercase; }
 .sec-h h2 .tag-demo, h2 .tag-demo { color: #111; font-size: 13px; }
+
+/* ---------- Publicidad (AdSense) ---------- */
+.anuncio { margin: 26px auto; text-align: center; min-height: 100px; }
+.anuncio-k { display: block; font: 600 10px var(--f-txt); letter-spacing: .2em; text-transform: uppercase; color: #6b6b74; margin-bottom: 6px; }
+.cuerpo .anuncio { margin: 28px 0; }

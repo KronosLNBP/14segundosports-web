@@ -224,6 +224,17 @@ function megaMenu(m) {
   </div>`;
 }
 
+// ---------- Publicidad (Google AdSense) ----------
+const ADS = site.adsense || {};
+const ADS_ID = (ADS.cliente || '').trim();
+if (ADS_ID && !/^ca-pub-\d{10,20}$/.test(ADS_ID)) errores.push(`adsense.cliente inválido: "${ADS_ID}" (formato ca-pub-0000000000000000)`);
+const adsEn = (ruta) => !!ADS_ID && !(ADS.excluir || []).some((x) => ruta.startsWith(x));
+const anuncio = (clave, ruta) => {
+  const slot = (ADS.bloques || {})[clave];
+  if (!adsEn(ruta) || !slot) return '';
+  return `<aside class="anuncio" aria-label="Publicidad"><span class="anuncio-k">Publicidad</span><ins class="adsbygoogle" style="display:block" data-ad-client="${e(ADS_ID)}" data-ad-slot="${e(slot)}" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></aside>`;
+};
+
 // ---------- Layout ----------
 function layout({ titulo, descripcion, contenido, ruta = '/', clase = '' }) {
   const t = titulo ? `${titulo} | ${site.nombre}` : `${site.nombre} · ${site.lema}`;
@@ -254,6 +265,7 @@ function layout({ titulo, descripcion, contenido, ruta = '/', clase = '' }) {
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/styles.css?v=${V_CSS}">
+${ADS_ID ? `<meta name="google-adsense-account" content="${e(ADS_ID)}">` : ''}${adsEn(ruta) ? `\n<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${e(ADS_ID)}" crossorigin="anonymous"></script>` : ''}
 </head>
 <body class="${clase}">
 <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -393,6 +405,7 @@ ${agencia ? franja(agencia.franja) : ''}
     <div class="mosaico" id="mosaico">${mosaico}</div>
     <p class="mas-wrap"><a class="mas" href="/noticias/">Todas las noticias →</a></p>
   </section>
+  ${anuncio('portada', '/')}
 
   <div class="duo">
     <section class="sec panel">
@@ -436,6 +449,7 @@ ${agencia ? franja(agencia.franja) : ''}
     </section>
   </div>
 
+  ${anuncio('portada', '/')}
   ${conFotos.length ? `<section class="sec">
     <div class="barra"><h2 class="tit">Galería</h2></div>
     <div class="galeria">
@@ -512,6 +526,7 @@ function pickCard(p) {
   const ligasConNotas = [...new Set(noticias.map((n) => n.liga).filter(Boolean))];
   const contenido = cabecera('Noticias', 'Lo último del deporte mexicano e internacional') + `<div class="wrap">
     ${chipsLigas(ligasConNotas)}
+    ${anuncio('listado', '/noticias/')}
     <div class="grid3 filtrable">${noticias.map((n) => tarjetaNota(n).replace('<article class="card"', `<article class="card" data-liga="${e(n.liga || '')}"`)).join('')}</div>
   </div>`;
   escribir('/noticias/', layout({ titulo: 'Noticias', contenido, ruta: '/noticias/' }));
@@ -527,7 +542,8 @@ function pickCard(p) {
         <p class="firma">${e(n.autor || 'Redacción 14 Segundos')} · <time datetime="${n.fecha}">${fechaLarga(n.fecha)}</time>${n.fuente ? ` · Fuente: ${e(n.fuente)}` : ''}</p>
       </header>
       ${n.imagen ? `<figure class="portada"><img src="${e(n.imagen)}" alt="${e(n.pie_imagen || '')}">${n.pie_imagen ? `<figcaption>${e(n.pie_imagen)}</figcaption>` : ''}</figure>` : `<div class="ph portada" style="--c:${l?.color || '#ff6b00'}"><span>${e(l?.nombre || n.categoria || '14 Segundos')}</span></div>`}
-      <div class="cuerpo">${n.html}</div>
+      <div class="cuerpo">${(() => { const partes = n.html.split('</p>'); const ad = anuncio('nota', urlNota(n)); return ad && partes.length > 5 ? partes.slice(0, 3).join('</p>') + '</p>' + ad + partes.slice(3).join('</p>') : n.html; })()}</div>
+      ${anuncio('nota', urlNota(n))}
       <div class="compartir">Compartir:
         <a target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(n.titulo + ' ' + site.url + urlNota(n))}">WhatsApp</a>
         <a target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(site.url + urlNota(n))}">Facebook</a>
@@ -751,6 +767,11 @@ ${items.map((n) => `<item><title>${e(n.titulo)}</title><link>${site.url}${urlNot
   })), null, 2));
   fs.writeFileSync(path.join(DIST, 'api', 'juegos.json'), JSON.stringify(juegosData.juegos, null, 2));
 }
+
+// ads.txt (AdSense) y CNAME (dominio propio)
+if (ADS_ID) fs.writeFileSync(path.join(DIST, 'ads.txt'), `google.com, ${ADS_ID.replace('ca-', '')}, DIRECT, f08c47fec0942fa0\n`);
+if (site.dominio) fs.writeFileSync(path.join(DIST, 'CNAME'), site.dominio.trim() + '\n');
+if (!ADS_ID) avisos.push('AdSense sin configurar (site.config.json → adsense.cliente)');
 
 // Sitemap y robots
 {
