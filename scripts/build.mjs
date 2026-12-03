@@ -260,7 +260,7 @@ ${ticker ? `<div class="ticker" aria-label="Marcadores">
   <div class="wrap top-in">
     <a class="logo" href="/" aria-label="${e(site.nombre)}, inicio"><img class="logo-img" src="/img/marca/logo-14-blanco.png" alt="14 Segundos Sports" width="137" height="173"><span class="lt">SEGUNDOS<small>SPORTS</small></span></a>
     <button class="burger" aria-label="Menú" aria-expanded="false" aria-controls="menu">☰</button>
-    <nav id="menu" class="menu">${site.menu.map((m) => (m.seccion ? megaMenu(m).replace('class="mm-btn"', `class="mm-btn${ruta.startsWith(m.url) ? ' on' : ''}"`) : `<a href="${m.url}"${activo(m.url)}>${e(m.titulo)}</a>`)).join('')}</nav>
+    <nav id="menu" class="menu">${site.menu.map((m) => (m.seccion ? megaMenu(m).replace('class="mm-btn"', `class="mm-btn${ruta.startsWith(m.url) ? ' on' : ''}"`) : `<a href="${m.url}"${activo(m.url)}>${e(m.titulo)}</a>`)).join('')}${site.cta ? `<a class="cta-top" href="${site.cta.url}">${e(site.cta.titulo)}</a>` : ''}</nav>
   </div>
 </header>
 <main id="contenido">
@@ -295,6 +295,16 @@ const cabecera = (titulo, sub) => `<div class="cab"><div class="wrap"><h1>${titu
 fs.rmSync(DIST, { recursive: true, force: true });
 fs.mkdirSync(DIST, { recursive: true });
 fs.cpSync(path.join(ROOT, 'public'), DIST, { recursive: true });
+
+const agencia = fs.existsSync(path.join(ROOT, 'data/agencia.json')) ? readJSON('data/agencia.json') : null;
+const franja = (palabras, clase = '') => `<div class="franja ${clase}" aria-hidden="true"><div class="franja-in">${[0, 1].map(() => `<span>${palabras.map((w) => `${e(w)}<i>✦</i>`).join('')}</span>`).join('')}</div></div>`;
+const bandaTrabajemos = () => `<section class="trabajemos">
+  ${franja(['Trabajemos juntos', 'Trabajemos juntos', 'Trabajemos juntos', 'Trabajemos juntos'], 'franja-xl')}
+  <div class="wrap trab-in">
+    <p>¿Tienes un evento, una marca o un atleta? <b>Hagamos que pase.</b></p>
+    <a class="btn" href="/servicios/#contacto">${e(agencia?.hero.cta || 'Cuéntanos tu proyecto')}</a>
+  </div>
+</section>`;
 
 // Portada (estilo oscuro inspirado en NBA.com: carrusel, mosaico, datos grandes, galería)
 const imgsDe = (n) => [...new Set([n.imagen, ...[...(n.html || '').matchAll(/<img[^>]+src="([^"]+)"/g)].map((m) => m[1])].filter(Boolean))];
@@ -359,6 +369,7 @@ const fondoNota = (n, img) => {
   ${slides.length > 1 ? `<div class="dots">${slides.map((_, i) => `<button class="dot${i ? '' : ' on'}" aria-label="Nota ${i + 1}"></button>`).join('')}</div>
   <button class="car-nav prev" aria-label="Anterior">‹</button><button class="car-nav next" aria-label="Siguiente">›</button>` : ''}
 </section>
+${agencia ? franja(agencia.franja) : ''}
 
 <div class="wrap">
   <section class="sec">
@@ -436,7 +447,8 @@ const fondoNota = (n, img) => {
     <div class="record"><div><b>${rec.ganado}-${rec.perdido}${rec.push ? '-' + rec.push : ''}</b><span>Récord</span></div><div><b>${rec.pct}%</b><span>Acierto</span></div><div><b>${rec.unidades >= 0 ? '+' : ''}${rec.unidades.toFixed(2)}</b><span>Unidades</span></div></div>
     <div class="picks">${picksHoy.map(pickCard).join('') || '<p>No hay picks para hoy.</p>'}</div>
     <p class="mayor18">+18 · Juega con responsabilidad</p>`, '/picks/') : ''}
-</div>`;
+</div>
+${agencia ? bandaTrabajemos() : ''}`;
   escribir('/', layout({ contenido, ruta: '/', clase: 'home' }));
 }
 
@@ -647,6 +659,60 @@ for (const [id, sec] of Object.entries(site.secciones || {})) {
   escribir('/podcast/', layout({ titulo: 'A Fondo · Podcast', contenido, ruta: '/podcast/' }));
 }
 
+// Agencia (/servicios/): esencia PDL 360 — hero grande, franja en movimiento, universo de marcas,
+// servicios desplegables con "+", partners, historias en tarjetas verticales y CTA "Trabajemos juntos"
+if (agencia) {
+  const a = agencia;
+  const contenido = `
+<section class="ag-hero">
+  <div class="wrap ag-hero-in">
+    <p class="ag-k">${e(a.hero.kicker)}</p>
+    <h1>${e(a.hero.titulo)}</h1>
+    <p class="ag-lead">${e(a.hero.lead)}</p>
+    <div class="ag-ctas"><a class="btn" href="#contacto">${e(a.hero.cta)}</a><a class="btn-ghost" href="#servicios">Ver servicios</a></div>
+  </div>
+</section>
+${franja(a.franja)}
+<div class="wrap">
+  <section class="sec ag-sec">
+    <p class="ag-eyebrow">Universo 14 Segundos</p>
+    <h2 class="ag-h">Medio, liga, eventos y formación en un mismo equipo</h2>
+    <div class="universo">${a.universo.map((u) => `<a class="uni" href="${e(u.url)}">
+      <span class="uni-logo">${u.logo ? `<img src="${e(u.logo)}" alt="">` : e(u.sigla)}</span>
+      <b>${e(u.nombre)}</b><span>${e(u.desc)}</span><i class="mas-ico" aria-hidden="true">+</i></a>`).join('')}</div>
+  </section>
+
+  <section class="sec ag-sec" id="servicios">
+    <p class="ag-eyebrow">Servicios</p>
+    <h2 class="ag-h">Lo que hacemos</h2>
+    <div class="acordeon">${a.servicios.map((x, i) => `<details${i ? '' : ' open'}><summary><span class="ac-n">${String(i + 1).padStart(2, '0')}</span><span class="ac-t">${e(x.titulo)}</span><i class="mas-ico" aria-hidden="true">+</i></summary><p>${e(x.texto)}</p></details>`).join('')}</div>
+  </section>
+</div>
+
+${a.partners?.length ? `<section class="ag-partners">
+  <div class="wrap"><p class="ag-eyebrow">Partners</p></div>
+  <div class="logos-franja"><div class="logos-in">${[0, 1].map(() => a.partners.map((u) => `<img src="${e(u)}" alt="Partner" loading="lazy">`).join('')).join('')}</div></div>
+</section>` : ''}
+
+<div class="wrap">
+  <section class="sec ag-sec">
+    <p class="ag-eyebrow">Algunas de nuestras historias</p>
+    <h2 class="ag-h">Proyectos</h2>
+    <div class="historias">${a.historias.map((h, i) => `<a class="historia" href="${e(h.url)}" ${h.imagen ? `style="--img:url('${e(h.imagen)}')"` : ''}>
+      <span class="h-n">${String(i + 1).padStart(2, '0')}</span><span class="h-t">${e(h.titulo)}</span><i class="mas-ico" aria-hidden="true">+</i></a>`).join('')}</div>
+  </section>
+
+  <section class="sec ag-sec contacto" id="contacto">
+    <p class="ag-eyebrow">Contáctanos</p>
+    <h2 class="ag-h">Cuéntanos tu historia</h2>
+    <p class="ag-lead">Coberturas, eventos, patrocinios, representación o producción: escríbenos por nuestras redes y te respondemos.</p>
+    <div class="redes grandes">${site.redes.map((r) => `<a href="${r.url}" target="_blank" rel="noopener">${e(r.red)}</a>`).join('')}</div>
+  </section>
+</div>
+${bandaTrabajemos()}`;
+  escribir('/servicios/', layout({ titulo: 'Servicios · Agencia', descripcion: 'Marketing deportivo, eventos, producción audiovisual, representación y consultoría.', contenido, ruta: '/servicios/', clase: 'agencia' }));
+}
+
 // Páginas institucionales
 for (const p of paginas) {
   const contenido = cabecera(e(p.titulo), p.resumen ? e(p.resumen) : '') + `<div class="wrap"><div class="cuerpo pagina">${p.html}</div></div>`;
@@ -677,7 +743,7 @@ ${items.map((n) => `<item><title>${e(n.titulo)}</title><link>${site.url}${urlNot
 // Sitemap y robots
 {
   const rutas = ['/', '/juegos/', '/calendario/', '/ver/', '/noticias/', '/estadisticas/', '/posiciones/', '/ligas/', '/jugadores/', '/picks/', '/podcast/',
-    ...ligas.map((l) => `/ligas/${l.id}/`), ...noticias.map(urlNota), ...paginas.map((p) => `/${p.slug}/`)];
+    ...ligas.map((l) => `/ligas/${l.id}/`), ...noticias.map(urlNota), ...paginas.map((p) => `/${p.slug}/`), ...(agencia ? ['/servicios/'] : []), ...Object.keys(site.secciones || {}).map((x) => `/${x}/`)];
   fs.writeFileSync(path.join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${rutas.map((r) => `<url><loc>${site.url}${r}</loc></url>`).join('\n')}\n</urlset>`);
   fs.writeFileSync(path.join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${site.url}/sitemap.xml\n`);
 }

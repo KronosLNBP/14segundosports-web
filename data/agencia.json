@@ -1,0 +1,33 @@
+{
+  "_nota": "Página de agencia (/servicios/) con la esencia de PDL 360. Textos de servicios tomados del sitio anterior. Solo proyectos y partners reales.",
+  "hero": {
+    "kicker": "Sports Media · Eventos · Marketing",
+    "titulo": "En 14 segundos todo puede cambiar",
+    "lead": "Somos periodistas, creadores e impulsores del deporte. Contamos historias, creamos conexiones y damos visibilidad al talento dentro y fuera de la cancha.",
+    "cta": "Cuéntanos tu proyecto"
+  },
+  "franja": ["Sports", "Media", "Eventos", "Marketing", "Producción", "Representación", "Consultoría"],
+  "universo": [
+    { "nombre": "14 Segundos Sports", "sigla": "14", "desc": "Medio deportivo: noticias, resultados, podcast y redes.", "url": "/" },
+    { "nombre": "Liga Catorce Segundos", "sigla": "L14", "desc": "Nuestra liga de básquetbol, con estadística y transmisiones.", "url": "/ligas/liga-14-segundos/" },
+    { "nombre": "FIBA 3x3", "sigla": "3x3", "desc": "Organización de eventos y torneos 3x3.", "url": "/fiba-3x3/" },
+    { "nombre": "Ultimate Basketball Academy", "logo": "/img/marca/logo-ultimate-basketball-academy.png", "desc": "Formación de jugadores y juegos Ultimate.", "url": "/ultimate-basketball-academy/" },
+    { "nombre": "A Fondo", "sigla": "AF", "desc": "Podcast y entrevistas con Fer Vargas.", "url": "/podcast/" }
+  ],
+  "servicios": [
+    { "titulo": "Marketing deportivo", "texto": "Impulsamos tu marca o proyecto deportivo con estrategias de contenido, redes sociales, posicionamiento y campañas digitales enfocadas en resultados reales." },
+    { "titulo": "Organización de eventos y torneos", "texto": "Diseñamos, planeamos y ejecutamos eventos deportivos de alto nivel: torneos, competencias y activaciones, cuidando cada detalle para una experiencia profesional." },
+    { "titulo": "Creación de marcas deportivas", "texto": "Construimos marcas deportivas desde cero: nombre, identidad visual, concepto y presencia digital, para que tu proyecto se vea sólido, moderno y competitivo." },
+    { "titulo": "Representación de atletas", "texto": "Potenciamos la carrera de atletas con gestión de oportunidades, desarrollo de marca personal, alianzas estratégicas y proyección profesional dentro y fuera del deporte." },
+    { "titulo": "Relaciones públicas", "texto": "Creamos conexiones estratégicas para posicionar tu marca deportiva, atleta o evento. Gestionamos alianzas, medios de comunicación, entrevistas y presencia pública para aumentar tu alcance e impacto." },
+    { "titulo": "Producción audiovisual", "texto": "Producimos contenido deportivo de alto nivel: desde grabación de cromos y highlights, hasta cobertura completa y transmisiones en vivo de eventos deportivos." },
+    { "titulo": "Consultoría deportiva", "texto": "Te ayudamos a planificar, estructurar y potenciar tu proyecto deportivo con estrategias claras y efectivas. Analizamos tu situación actual y diseñamos soluciones para mejorar tu rendimiento, crecimiento y posicionamiento." }
+  ],
+  "partners": ["https://14segundosports.com.mx/wp-content/uploads/2026/07/3.png", "https://14segundosports.com.mx/wp-content/uploads/2026/07/4.png", "https://14segundosports.com.mx/wp-content/uploads/2026/07/5.png", "https://14segundosports.com.mx/wp-content/uploads/2026/07/6.png", "https://14segundosports.com.mx/wp-content/uploads/2026/07/7.png", "https://14segundosports.com.mx/wp-content/uploads/2026/07/1-1.png"],
+  "historias": [
+    { "titulo": "Eventos FIBA 3x3", "imagen": "https://14segundosports.com.mx/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-10-at-12.35.05-PM.jpeg", "url": "/fiba-3x3/" },
+    { "titulo": "Ultimate Basketball Academy", "imagen": "https://14segundosports.com.mx/wp-content/uploads/2026/10/TUBC.jpg", "url": "/ultimate-basketball-academy/" },
+    { "titulo": "Cobertura LNBP 2026", "imagen": "https://14segundosports.com.mx/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-19-at-11.22.12-PM.jpeg", "url": "/ligas/lnbp/" },
+    { "titulo": "Podcast A Fondo", "url": "/podcast/" }
+  ]
+}

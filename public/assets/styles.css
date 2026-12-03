@@ -551,3 +551,104 @@ tbody tr:hover { background: rgba(255,107,0,.08); }
   .tk-nav { display: none; }
   .chips-check .chip { font-size: 13px; padding: 5px 12px 5px 9px; }
 }
+
+/* =====================================================================
+   AGENCIA (esencia PDL 360): titulares enormes, franjas en movimiento,
+   tarjetas con "+", historias verticales y banda "Trabajemos juntos".
+   ===================================================================== */
+.cta-top { align-self: center; margin-left: 10px; background: var(--naranja); color: #fff !important; font: 700 14px var(--f-tit); text-transform: uppercase; letter-spacing: .06em; padding: 9px 16px !important; border-radius: 999px; border: 0 !important; white-space: nowrap; }
+.cta-top:hover { background: var(--naranja-2); }
+@media (max-width: 1180px) { .cta-top { margin: 14px 0 4px; text-align: center; } }
+
+/* Franja con palabras en movimiento */
+.franja { background: var(--naranja); color: #111; overflow: hidden; border-top: 1px solid #000; border-bottom: 1px solid #000; }
+.franja-in { display: flex; width: max-content; animation: desliza 32s linear infinite; }
+.franja-in span { display: flex; align-items: center; white-space: nowrap; font: 800 26px/1 var(--f-tit); text-transform: uppercase; letter-spacing: .04em; padding: 14px 0; }
+.franja-in i { font-style: normal; font-size: 16px; margin: 0 22px; color: #fff; }
+@keyframes desliza { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .franja-in, .logos-in { animation: none; } }
+
+/* Hero de agencia */
+.ag-hero { position: relative; overflow: hidden; padding: clamp(70px, 12vw, 150px) 0 clamp(60px, 9vw, 110px);
+  background: radial-gradient(ellipse at 85% 20%, rgba(255,107,0,.35), transparent 55%), radial-gradient(ellipse at 10% 90%, rgba(0,180,255,.12), transparent 50%), #0e0e10; border-bottom: 1px solid #000; }
+.ag-hero::after { content: ""; position: absolute; inset: 0; background-image: radial-gradient(rgba(255,255,255,.05) 1px, transparent 1px); background-size: 4px 4px; pointer-events: none; }
+.ag-hero-in { position: relative; z-index: 1; }
+.ag-k { font: 700 14px var(--f-txt); letter-spacing: .28em; text-transform: uppercase; color: var(--naranja-2); margin: 0 0 18px; }
+.ag-hero h1 { font-size: clamp(54px, 10vw, 140px); line-height: .88; font-weight: 800; max-width: 11ch; color: #fff; }
+.ag-lead { font-size: clamp(17px, 1.6vw, 21px); color: #cfcfd6; max-width: 640px; margin: 24px 0 0; }
+.ag-ctas { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 30px; }
+.ag-sec { margin: 70px 0; }
+.ag-eyebrow { font: 700 13px var(--f-txt); letter-spacing: .28em; text-transform: uppercase; color: var(--naranja-2); margin: 0 0 10px; }
+.ag-h { font-size: clamp(34px, 4.6vw, 60px); line-height: .95; font-weight: 800; max-width: 18ch; margin-bottom: 30px; }
+
+/* Universo de marcas */
+.universo { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; }
+.uni { position: relative; display: flex; flex-direction: column; gap: 10px; min-height: 230px; padding: 22px 20px 60px; background: var(--panel); border: 1px solid #000; transition: background .2s, transform .2s; }
+.uni:hover { background: var(--panel-2); transform: translateY(-3px); color: inherit; }
+.uni-logo { width: 74px; height: 74px; border-radius: 50%; display: grid; place-items: center; background: #111; border: 2px solid #2e2e34; font: 800 24px var(--f-tit); color: var(--naranja); overflow: hidden; }
+.uni-logo img { width: 80%; height: 80%; object-fit: contain; }
+.uni b { font: 800 22px var(--f-tit); text-transform: uppercase; letter-spacing: .02em; }
+.uni span:not(.uni-logo) { color: var(--gris); font-size: 14px; }
+.mas-ico { position: absolute; right: 16px; bottom: 16px; width: 34px; height: 34px; border-radius: 50%; border: 2px solid currentColor; display: grid; place-items: center; font: 400 22px/1 var(--f-txt); font-style: normal; color: #fff; transition: transform .25s, background .2s, border-color .2s; }
+.uni:hover .mas-ico, .historia:hover .mas-ico { background: var(--naranja); border-color: var(--naranja); transform: rotate(90deg); }
+
+/* Acordeón de servicios */
+.acordeon { border-top: 1px solid #2e2e34; }
+.acordeon details { border-bottom: 1px solid #2e2e34; }
+.acordeon summary { list-style: none; display: grid; grid-template-columns: 70px 1fr 40px; align-items: center; gap: 12px; padding: 22px 0; cursor: pointer; position: relative; }
+.acordeon summary::-webkit-details-marker { display: none; }
+.ac-n { font: 800 22px var(--f-tit); color: var(--gris); }
+.ac-t { font: 800 clamp(24px, 3vw, 38px)/1 var(--f-tit); text-transform: uppercase; letter-spacing: .01em; }
+.acordeon summary:hover .ac-t { color: var(--naranja-2); }
+.acordeon .mas-ico { position: static; }
+.acordeon details[open] .mas-ico { transform: rotate(45deg); background: var(--naranja); border-color: var(--naranja); }
+.acordeon details p { margin: 0 0 24px 82px; color: #cfcfd6; font-size: 17px; max-width: 760px; }
+
+/* Partners en movimiento */
+.ag-partners { background: #f2f2f2; padding: 30px 0 34px; }
+.ag-partners .ag-eyebrow { color: #c2410c; }
+.logos-franja { overflow: hidden; }
+.logos-in { display: flex; gap: 70px; width: max-content; align-items: center; animation: desliza 28s linear infinite; padding: 6px 0; }
+.logos-in img { height: 70px; width: auto; filter: grayscale(1); opacity: .8; transition: filter .2s, opacity .2s; }
+.logos-in img:hover { filter: none; opacity: 1; }
+
+/* Historias (tarjetas verticales) */
+.historias { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.historia { position: relative; aspect-ratio: 365 / 560; overflow: hidden; border: 1px solid #000;
+  background: linear-gradient(180deg, transparent 40%, rgba(0,0,0,.85)), var(--img, none) center / cover no-repeat, linear-gradient(160deg, #26262b, #4a2a12); transition: transform .3s; }
+.historia:hover { transform: translateY(-4px); color: inherit; }
+.h-n { position: absolute; top: 16px; left: 18px; font: 800 44px var(--f-tit); color: rgba(255,255,255,.9); text-shadow: 0 2px 10px rgba(0,0,0,.5); }
+.h-t { position: absolute; left: 18px; right: 64px; bottom: 20px; font: 800 26px/1 var(--f-tit); text-transform: uppercase; color: #fff; }
+
+/* Contacto y banda Trabajemos juntos */
+.contacto .redes { justify-content: flex-start; margin-top: 22px; }
+.trabajemos { background: #0e0e10; border-top: 1px solid #000; margin-top: 30px; }
+.franja-xl { background: transparent; border: 0; }
+.franja-xl .franja-in span { font-size: clamp(60px, 9vw, 120px); color: transparent; -webkit-text-stroke: 2px #3a3a42; padding: 18px 0; }
+.franja-xl .franja-in i { color: var(--naranja); font-size: 34px; margin: 0 34px; }
+.trab-in { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; padding: 6px 20px 46px; }
+.trab-in p { font-size: clamp(20px, 2.4vw, 28px); margin: 0; color: #cfcfd6; }
+.trab-in b { color: #fff; }
+.home .trabajemos + .pie, .agencia .trabajemos + .pie { margin-top: 0; }
+main + .pie { margin-top: 40px; }
+
+@media (max-width: 980px) {
+  .historias { grid-template-columns: repeat(2, 1fr); }
+  .acordeon summary { grid-template-columns: 46px 1fr 40px; }
+  .acordeon details p { margin-left: 58px; }
+}
+@media (max-width: 600px) {
+  .franja-in span { font-size: 20px; padding: 11px 0; }
+  .logos-in img { height: 48px; }
+  .acordeon details p { margin-left: 0; }
+}
+.pie { margin-top: 0; }
+main { padding-bottom: 40px; }
+main:has(> .trabajemos:last-child) { padding-bottom: 0; }
+.trabajemos { margin-top: 30px; }
+@media (max-width: 600px) {
+  .h-t { font-size: 19px; right: 52px; left: 12px; bottom: 14px; }
+  .h-n { font-size: 32px; left: 12px; }
+  .historia .mas-ico { width: 30px; height: 30px; right: 10px; bottom: 10px; }
+  .uni { min-height: 0; }
+}
