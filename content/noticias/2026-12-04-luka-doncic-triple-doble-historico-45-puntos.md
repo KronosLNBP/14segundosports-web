@@ -6,7 +6,8 @@ resumen: Nadie en la NBA había firmado un triple-doble de 45 puntos con al meno
 autor: Redacción 14 Segundos
 categoria: Figura
 destacado: true
-imagen: /img/portadas/luka-doncic-triple-doble-historico-45-puntos.png
+imagen: https://images.pexels.com/photos/34688568/pexels-photo-34688568.jpeg?auto=compress&cs=tinysrgb&w=1260&h=709&fit=crop
+pie_imagen: "Foto ilustrativa: Pexels"
 fuente: NBA.com
 ---
 **Luka Dončić** volvió a escribir su nombre en los libros. El esloveno terminó con **45 puntos, 12 rebotes y 11 asistencias** en la victoria de los **Los Angeles Lakers 129-123 sobre los New Orleans Pelicans**, de visita.

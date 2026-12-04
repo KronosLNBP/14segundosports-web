@@ -46,6 +46,7 @@ Campos extra: `fuente:` (p. ej. "Prensa Dorados" cuando es un comunicado), `wp_i
 ## Portadas de notas (sin fotos de terceros)
 - No usar fotos de NBA, agencias (Getty, AP, Reuters) ni de redes sin licencia. Tampoco fotos de jugadores bajadas de internet.
 - Para cada nota se genera una portada gráfica propia: agregar la entrada en `data/portadas.json` (tipos `vs`, `dato`, `texto`) y correr `python3 scripts/portadas.py` (requiere Pillow). Sale en `public/img/portadas/<slug>.png` (1200x675, sirve también para redes) y en la nota se pone `imagen: /img/portadas/<slug>.png`.
+- Fotos de banco libres (Pexels): solo tomas genéricas sin caras reconocibles (balón, aro, arena, ciudad), para que no parezca que el modelo es el jugador de la nota. Se usan con `imagen: https://images.pexels.com/photos/ID/pexels-photo-ID.jpeg?auto=compress&cs=tinysrgb&w=1260&h=709&fit=crop` y `pie_imagen: "Foto ilustrativa: Pexels"`. Para redes y vista previa se sigue usando la portada generada (`<slug>-social.png`). Pendiente: descargarlas a `public/img/` antes de cambiar el dominio.
 - Fotos propias (de partidos que cubre 14 Segundos o frames de video propio) van en `public/img/AAAA/` y se usan igual con `imagen:`.
 
 ## Diseño (tema oscuro, esencia NBA.com clásico)

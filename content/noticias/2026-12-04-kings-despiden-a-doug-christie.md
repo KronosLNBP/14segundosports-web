@@ -5,7 +5,8 @@ liga: nba
 resumen: Sacramento tiene el peor récord de la liga. Mike Woodson toma el equipo de forma interina y Tom Thibodeau aparece como candidato.
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: /img/portadas/kings-despiden-a-doug-christie.png
+imagen: https://images.pexels.com/photos/15476801/pexels-photo-15476801.jpeg?auto=compress&cs=tinysrgb&w=1260&h=709&fit=crop
+pie_imagen: "Foto ilustrativa: Pexels"
 fuente: RealGM, Sports Illustrated, NBA.com
 ---
 Los **Sacramento Kings** despidieron al entrenador **Doug Christie** después de un inicio de temporada de **2 triunfos y 19 derrotas**, el peor récord de toda la NBA.

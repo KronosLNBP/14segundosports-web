@@ -552,7 +552,7 @@ function pickCard(p) {
       </div>
     </article>
     ${relacionadas.length ? `<div class="wrap">${seccion('Relacionadas', `<div class="grid3">${relacionadas.map((x) => tarjetaNota(x)).join('')}</div>`)}</div>` : ''}`;
-    const social = n.imagen && n.imagen.startsWith('/img/portadas/') ? n.imagen.replace(/\.png$/, '-social.png') : '';
+    const social = `/img/portadas/${n.slug}-social.png`;
     const og = social && fs.existsSync(path.join(ROOT, 'public', social)) ? social : (n.imagen && n.imagen.startsWith('/') ? n.imagen : '');
     escribir(urlNota(n), layout({ titulo: n.titulo, descripcion: n.resumen, contenido, ruta: urlNota(n), imagenOg: og }));
   }
