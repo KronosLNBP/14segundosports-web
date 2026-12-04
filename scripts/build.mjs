@@ -553,7 +553,9 @@ function pickCard(p) {
     </article>
     ${relacionadas.length ? `<div class="wrap">${seccion('Relacionadas', `<div class="grid3">${relacionadas.map((x) => tarjetaNota(x)).join('')}</div>`)}</div>` : ''}`;
     const social = `/img/portadas/${n.slug}-social.png`;
-    const og = social && fs.existsSync(path.join(ROOT, 'public', social)) ? social : (n.imagen && n.imagen.startsWith('/') ? n.imagen : '');
+    // foto propia (local, no portada generada) → esa misma foto en redes; si no, la portada social con titular
+    const fotoPropia = n.imagen && n.imagen.startsWith('/') && !n.imagen.startsWith('/img/portadas/');
+    const og = fotoPropia ? n.imagen : (fs.existsSync(path.join(ROOT, 'public', social)) ? social : '');
     escribir(urlNota(n), layout({ titulo: n.titulo, descripcion: n.resumen, contenido, ruta: urlNota(n), imagenOg: og }));
   }
 }
