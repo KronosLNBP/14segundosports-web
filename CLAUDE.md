@@ -1,6 +1,6 @@
 # 14 Segundos Sports — instrucciones para Claude
 
-Sitio de noticias deportivas (estructura inspirada en NBA.com) para 14segundosports.com.mx.
+Sitio de noticias de **básquetbol** (estructura inspirada en NBA.com) para 14segundosports.com.mx. Desde dic 2026 el sitio es solo básquetbol: NBA, G League, LNBP y demás ligas populares. Lo de voleibol y fútbol americano quedó en `archivo/` (no se publica).
 Generador estático propio, **sin dependencias**: solo Node 18+. No agregues paquetes npm sin que lo pidan.
 
 ## Comandos
@@ -33,7 +33,8 @@ liga: lnbp            # id de data/ligas.json, o null
 resumen: Una o dos líneas para portada y redes.
 autor: Redacción 14 Segundos
 categoria: Movimientos   # opcional (p. ej. "Negocio del deporte")
-destacado: true          # opcional: entra al carrusel principal
+destacado: true          # opcional: prioridad para el carrusel (3 más recientes del día)
+hora: "08:30"            # opcional: ordena notas del mismo día
 principal: true          # opcional: fuerza la nota como portada principal (usar en una sola)
 imagen: /img/2026/astros.jpg   # opcional, imágenes en public/img/
 borrador: true           # opcional: no se publica
@@ -50,10 +51,10 @@ Campos extra: `fuente:` (p. ej. "Prensa Dorados" cuando es un comunicado), `wp_i
 - Fotos propias (de partidos que cubre 14 Segundos o frames de video propio) van en `public/img/AAAA/` y se usan igual con `imagen:`.
 
 ## Diseño (tema oscuro, esencia NBA.com clásico)
-Portada: ticker con flechas → carrusel de destacadas (imagen de la nota o degradado del color de la liga) → mosaico de noticias con filtros (deporte, fotos, videos, liga) y bloque promo del podcast → Marcador destacado (o Líderes si hay datos) + El dato 14 → Temas populares + Posiciones (o Resultados) → Galería con fotos de las notas. El mosaico usa las 8 notas más recientes; las notas con varias fotos aparecen en la galería.
+Portada: ticker con flechas → carrusel con **las 3 notas más recientes** (dentro del mismo día manda `principal`, luego `destacado`, luego `hora: "HH:MM"`; imagen de la nota o degradado del color de la liga) → mosaico de noticias con filtros (deporte, fotos, videos, liga) y bloque promo del podcast → Marcador destacado (o Líderes si hay datos) + El dato 14 → Temas populares + Posiciones (o Resultados) → Galería con fotos de las notas. El mosaico usa las 8 notas más recientes; las notas con varias fotos aparecen en la galería.
 
-## Menú por deporte
-Básquetbol, Voleibol y F. Americano abren un menú desplegable (estilo ESPN) con accesos (Portada, Resultados, Calendario, Posiciones, Estadísticas, Ligas) y las ligas agrupadas por `grupo` (México/Internacional, Femenil/Varonil). Cada sección tiene su portada en `/basquetbol/`, `/voleibol/`, `/futbol-americano/`. Para agregar una liga basta con añadirla en `data/ligas.json` con `seccion` y `grupo`.
+## Menú de básquetbol
+Básquetbol abre un menú desplegable (estilo ESPN) con accesos (Portada, Resultados, Calendario, Posiciones, Estadísticas, Ligas) y las ligas agrupadas por `grupo` (México/Internacional). Su portada está en `/basquetbol/`. Para agregar una liga basta con añadirla en `data/ligas.json` con `seccion: "basquetbol"` y `grupo`. (El sistema soporta más secciones en `site.config.json` → `secciones`, por si algún día vuelve otro deporte.)
 
 ## Publicidad (Google AdSense)
 - Todo se activa desde `site.config.json` → `adsense.cliente` (ID `ca-pub-…`). Con eso se inserta el código de AdSense, la meta `google-adsense-account` y se genera `ads.txt`.
@@ -89,4 +90,4 @@ En Settings → Pages → Source: "GitHub Actions". Sin dominio propio, el build
 ## Automatizaciones previstas
 - `dist/feed.xml` y `dist/api/noticias.json`: los consumen `fb-autopost` y `tiktok-autopilot` para publicar en redes.
 - La app de anotación de la Liga 14 Segundos escribirá en `data/juegos.json`, `posiciones.json` y `lideres.json`.
-- Tarea programada diaria: redacta borradores (`borrador: true`) en un PR para revisión.
+- Tarea programada diaria (antes de las 10:00, hora del centro de México): redacta las 3 notas del día para el carrusel y abre un PR para revisión; al hacer merge se publican.

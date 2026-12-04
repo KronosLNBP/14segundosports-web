@@ -2,7 +2,7 @@
   "nombre": "14 Segundos Sports",
   "lema": "En 14 segundos todo puede cambiar",
   "url": "https://14segundosports.com.mx",
-  "descripcion": "Noticias, marcadores, estadísticas, highlights y análisis de básquetbol mexicano e internacional, voleibol y fútbol americano colegial.",
+  "descripcion": "Noticias, marcadores, estadísticas, highlights y análisis de básquetbol: NBA, G League, LNBP, Euroliga y el básquetbol mexicano.",
   "menu": [
     {
       "titulo": "Juegos",
@@ -12,16 +12,6 @@
       "titulo": "Básquetbol",
       "url": "/basquetbol/",
       "seccion": "basquetbol"
-    },
-    {
-      "titulo": "Voleibol",
-      "url": "/voleibol/",
-      "seccion": "voleibol"
-    },
-    {
-      "titulo": "F. Americano",
-      "url": "/futbol-americano/",
-      "seccion": "futbol-americano"
     },
     {
       "titulo": "Noticias",
@@ -155,20 +145,6 @@
   "secciones": {
     "basquetbol": {
       "nombre": "Básquetbol",
-      "grupos": [
-        "México",
-        "Internacional"
-      ]
-    },
-    "voleibol": {
-      "nombre": "Voleibol",
-      "grupos": [
-        "Femenil",
-        "Varonil"
-      ]
-    },
-    "futbol-americano": {
-      "nombre": "Fútbol americano",
       "grupos": [
         "México",
         "Internacional"
