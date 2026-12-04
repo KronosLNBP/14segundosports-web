@@ -43,6 +43,11 @@ Tablas (box score):  | Equipo | P1 | P2 | ... |  seguida de  |---|---|
 ```
 Campos extra: `fuente:` (p. ej. "Prensa Dorados" cuando es un comunicado), `wp_id:` (id de la nota en el WordPress viejo, para redirigir enlaces antiguos).
 
+## Portadas de notas (sin fotos de terceros)
+- No usar fotos de NBA, agencias (Getty, AP, Reuters) ni de redes sin licencia. Tampoco fotos de jugadores bajadas de internet.
+- Para cada nota se genera una portada gráfica propia: agregar la entrada en `data/portadas.json` (tipos `vs`, `dato`, `texto`) y correr `python3 scripts/portadas.py` (requiere Pillow). Sale en `public/img/portadas/<slug>.png` (1200x675, sirve también para redes) y en la nota se pone `imagen: /img/portadas/<slug>.png`.
+- Fotos propias (de partidos que cubre 14 Segundos o frames de video propio) van en `public/img/AAAA/` y se usan igual con `imagen:`.
+
 ## Diseño (tema oscuro, esencia NBA.com clásico)
 Portada: ticker con flechas → carrusel de destacadas (imagen de la nota o degradado del color de la liga) → mosaico de noticias con filtros (deporte, fotos, videos, liga) y bloque promo del podcast → Marcador destacado (o Líderes si hay datos) + El dato 14 → Temas populares + Posiciones (o Resultados) → Galería con fotos de las notas. El mosaico usa las 8 notas más recientes; las notas con varias fotos aparecen en la galería.
 

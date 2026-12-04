@@ -236,7 +236,7 @@ const anuncio = (clave, ruta) => {
 };
 
 // ---------- Layout ----------
-function layout({ titulo, descripcion, contenido, ruta = '/', clase = '' }) {
+function layout({ titulo, descripcion, contenido, ruta = '/', clase = '', imagenOg = '' }) {
   const t = titulo ? `${titulo} | ${site.nombre}` : `${site.nombre} · ${site.lema}`;
   const ticker = juegosData.juegos
     .slice()
@@ -261,7 +261,8 @@ function layout({ titulo, descripcion, contenido, ruta = '/', clase = '' }) {
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/favicon.png" type="image/png" sizes="64x64">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<meta property="og:image" content="${site.url}/assets/apple-touch-icon.png">
+<meta property="og:image" content="${imagenOg ? site.url + imagenOg : site.url + '/assets/apple-touch-icon.png'}">
+<meta name="twitter:card" content="${imagenOg ? 'summary_large_image' : 'summary'}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/styles.css?v=${V_CSS}">
@@ -551,7 +552,9 @@ function pickCard(p) {
       </div>
     </article>
     ${relacionadas.length ? `<div class="wrap">${seccion('Relacionadas', `<div class="grid3">${relacionadas.map((x) => tarjetaNota(x)).join('')}</div>`)}</div>` : ''}`;
-    escribir(urlNota(n), layout({ titulo: n.titulo, descripcion: n.resumen, contenido, ruta: urlNota(n) }));
+    const social = n.imagen && n.imagen.startsWith('/img/portadas/') ? n.imagen.replace(/\.png$/, '-social.png') : '';
+    const og = social && fs.existsSync(path.join(ROOT, 'public', social)) ? social : (n.imagen && n.imagen.startsWith('/') ? n.imagen : '');
+    escribir(urlNota(n), layout({ titulo: n.titulo, descripcion: n.resumen, contenido, ruta: urlNota(n), imagenOg: og }));
   }
 }
 
