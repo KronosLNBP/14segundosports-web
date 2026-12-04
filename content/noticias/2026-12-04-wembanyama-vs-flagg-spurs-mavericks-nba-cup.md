@@ -6,7 +6,8 @@ resumen: El francés acaba de subir al número 1 de la carrera por el MVP; el se
 autor: Redacción 14 Segundos
 categoria: NBA Cup
 destacado: true
-imagen: /img/portadas/wembanyama-vs-flagg-spurs-mavericks-nba-cup.png
+imagen: https://images.pexels.com/photos/32965264/pexels-photo-32965264.jpeg?auto=compress&cs=tinysrgb&w=1260&h=709&fit=crop
+pie_imagen: "Foto ilustrativa: Pexels"
 fuente: NBA.com, CBS Sports, Field Level Media
 ---
 El cuarto de final más atractivo de la NBA Cup se juega este viernes en el American Airlines Center: **San Antonio Spurs visita a los Dallas Mavericks** a las 20:30, tiempo del centro de México, por Prime Video.

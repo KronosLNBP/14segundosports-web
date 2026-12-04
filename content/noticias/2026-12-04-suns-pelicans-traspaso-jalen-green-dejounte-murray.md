@@ -5,7 +5,8 @@ liga: nba
 resumen: Phoenix por fin consigue el base que buscaba. Murray había pedido salir de los Pelicans a mediados de noviembre.
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: /img/portadas/suns-pelicans-traspaso-jalen-green-dejounte-murray.png
+imagen: https://images.pexels.com/photos/34007020/pexels-photo-34007020.jpeg?auto=compress&cs=tinysrgb&w=1260&h=709&fit=crop
+pie_imagen: "Foto ilustrativa: Pexels"
 fuente: RealGM (reporte de Shams Charania, ESPN), Sports Illustrated, Bleacher Report
 ---
 Los **Phoenix Suns** y los **New Orleans Pelicans** cerraron un intercambio que se venía rumorando desde hace semanas, según reportó Shams Charania, de ESPN.

@@ -5,7 +5,8 @@ liga: nba
 resumen: Denver venció 114-102 a Indiana ante 20,191 aficionados, en el partido número 35 de la NBA en México.
 autor: Redacción 14 Segundos
 categoria: NBA en México
-imagen: /img/portadas/nba-mexico-city-game-2026-nuggets-pacers.png
+imagen: https://images.pexels.com/photos/18439618/pexels-photo-18439618.jpeg?auto=compress&cs=tinysrgb&w=1260&h=709&fit=crop
+pie_imagen: "Foto ilustrativa: Pexels"
 fuente: NBA.com, Reuters, AP, Eurohoops, Roundtable
 ---
 La NBA volvió a llenar la **Arena CDMX** el sábado 7 de noviembre. Los **Denver Nuggets** vencieron **114-102 a los Indiana Pacers** en el NBA Mexico City Game 2026, en plena semana de Día de Muertos.

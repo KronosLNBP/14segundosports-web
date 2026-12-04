@@ -5,7 +5,8 @@ liga: nba
 resumen: Cleveland venció 116-104 a Chicago y terminó con cuatro derrotas seguidas. Harden se convirtió en el jugador número 11 en alcanzar la cifra.
 autor: Redacción 14 Segundos
 categoria: Récord
-imagen: /img/portadas/james-harden-9000-asistencias-cavaliers-bulls.png
+imagen: https://images.pexels.com/photos/34688570/pexels-photo-34688570.jpeg?auto=compress&cs=tinysrgb&w=1260&h=709&fit=crop
+pie_imagen: "Foto ilustrativa: Pexels"
 fuente: NBA.com / AP
 ---
 Los **Cleveland Cavaliers** vencieron **116-104 a los Chicago Bulls** el jueves 3 de diciembre en Chicago y cortaron una racha de cuatro derrotas consecutivas.

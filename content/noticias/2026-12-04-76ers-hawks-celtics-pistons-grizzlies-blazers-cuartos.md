@@ -5,7 +5,8 @@ liga: nba
 resumen: Tres duelos más completan los cuartos de final. Detroit fue primero del Este por diferencia de puntos.
 autor: Redacción 14 Segundos
 categoria: NBA Cup
-imagen: /img/portadas/76ers-hawks-celtics-pistons-grizzlies-blazers-cuartos.png
+imagen: https://images.pexels.com/photos/1752757/pexels-photo-1752757.jpeg?auto=compress&cs=tinysrgb&w=1260&h=709&fit=crop
+pie_imagen: "Foto ilustrativa: Pexels"
 fuente: NBA.com, AhoraMismo, Basquet Caliente, Olé
 ---
 Además del Spurs-Mavericks, los cuartos de final de la NBA Cup tienen otros tres partidos con mucho en juego.
