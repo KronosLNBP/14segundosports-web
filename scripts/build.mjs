@@ -334,8 +334,9 @@ const fondoNota = (n, img) => {
   return img ? `style="--img:url('${e(img)}')"` : `style="--c:${l?.color || '#ff6b00'}"`;
 };
 {
-  const destacadas = noticias.filter((n) => n.destacado).sort((a, b) => (b.principal ? 1 : 0) - (a.principal ? 1 : 0)).slice(0, 5);
-  const slides = destacadas.length ? destacadas : noticias.slice(0, 3);
+  // Carrusel: las 3 notas más recientes. En el mismo día van primero principal, luego destacado, luego por hora (HH:MM) más reciente.
+  const peso = (n) => (n.principal ? 2 : 0) + (n.destacado ? 1 : 0);
+  const slides = [...noticias].sort((a, b) => b.fecha.localeCompare(a.fecha) || peso(b) - peso(a) || String(b.hora || '').localeCompare(String(a.hora || ''))).slice(0, 3);
   const enMosaico = [...noticias].slice(0, 8);
   const finales = juegosData.juegos.filter((j) => j.estado === 'final').sort((a, b) => b.fecha.localeCompare(a.fecha));
   const marcadorTop = finales.find((j) => /final/i.test(j.fase || '')) || finales[0];
@@ -577,7 +578,7 @@ function pickCard(p) {
   escribir('/posiciones/', layout({ titulo: 'Posiciones', contenido, ruta: '/posiciones/' }));
 }
 
-// Portadas por deporte: /basquetbol/, /voleibol/, /futbol-americano/
+// Portadas por sección (hoy solo /basquetbol/)
 for (const [id, sec] of Object.entries(site.secciones || {})) {
   const ls = ligas.filter((l) => l.seccion === id);
   const ids = new Set(ls.map((l) => l.id));
