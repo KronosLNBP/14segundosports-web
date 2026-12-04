@@ -1,0 +1,13 @@
+{
+  "_nota": "Portadas gráficas propias (sin fotos de terceros). Genera con: python3 scripts/portadas.py  → public/img/portadas/<slug>.png. Tipos: vs, dato, texto.",
+  "nba-cup-2026-cuartos-de-final-guia": { "tipo": "dato", "numero": "8", "etiqueta": "equipos van por la NBA Cup 2026", "color": "#1d428a", "kicker": "NBA Cup · Cuartos de final", "titulo": "Arrancan los cuartos y habrá campeón nuevo", "pie": "Final: 11 de diciembre, Indianápolis" },
+  "wembanyama-vs-flagg-spurs-mavericks-nba-cup": { "tipo": "vs", "a": "SAS", "b": "DAL", "colorA": "#6b6e70", "colorB": "#00538C", "kicker": "NBA Cup · Cuartos de final", "titulo": "Wembanyama contra Flagg", "pie": "Viernes 4 dic · 20:30 CDMX" },
+  "76ers-hawks-celtics-pistons-grizzlies-blazers-cuartos": { "tipo": "vs", "a": "PHI", "b": "ATL", "colorA": "#006BB6", "colorB": "#E03A3E", "kicker": "NBA Cup · Cuartos de final", "titulo": "76ers-Hawks, Celtics-Pistons y Grizzlies-Blazers", "pie": "Viernes 4 y sábado 5 de diciembre" },
+  "luka-doncic-triple-doble-historico-45-puntos": { "tipo": "dato", "numero": "45", "etiqueta": "puntos · 12 reb · 11 ast · 5+ robos", "color": "#552583", "kicker": "Lakers 129-123 Pelicans", "titulo": "Luka hace historia con un triple-doble único" },
+  "klay-thompson-supera-a-ray-allen-heat-wizards": { "tipo": "dato", "numero": "3°", "etiqueta": "en triples de la historia de la NBA", "color": "#98002E", "kicker": "Heat 125-121 Wizards", "titulo": "Klay Thompson supera a Ray Allen" },
+  "james-harden-9000-asistencias-cavaliers-bulls": { "tipo": "dato", "numero": "9,000", "etiqueta": "asistencias: Harden, el jugador número 11", "color": "#860038", "kicker": "Cavaliers 116-104 Bulls", "titulo": "Harden entra al club de las 9,000" },
+  "kings-despiden-a-doug-christie": { "tipo": "dato", "numero": "2-19", "etiqueta": "el peor arranque de la liga", "color": "#5A2D81", "kicker": "Sacramento Kings", "titulo": "Fuera Doug Christie; Woodson, interino" },
+  "suns-pelicans-traspaso-jalen-green-dejounte-murray": { "tipo": "vs", "a": "PHX", "b": "NOP", "colorA": "#1D1160", "colorB": "#0C2340", "kicker": "Traspaso", "titulo": "Murray a Phoenix, Green a Nueva Orleans" },
+  "nba-mexico-city-game-2026-nuggets-pacers": { "tipo": "vs", "a": "DEN", "b": "IND", "colorA": "#0E2240", "colorB": "#002D62", "kicker": "NBA Mexico City Game 2026", "titulo": "Jokić conquista la Arena CDMX", "pie": "Nuggets 114-102 Pacers" },
+  "capitanes-cdmx-g-league-2026-27": { "tipo": "dato", "numero": "10", "etiqueta": "años de Capitanes CDMX", "color": "#c8102e", "kicker": "NBA G League", "titulo": "Capitanes va por el título de la G League" }
+}
