@@ -466,7 +466,7 @@ ${agencia ? franja(agencia.franja) : ''}
     </div>
   </section>` : ''}
 
-  ${picksData.picks.length ? seccion(DEMO ? 'Picks de la jornada <small class="tag-demo">DEMO</small>' : 'Picks de la jornada', `
+  ${picksData.picks.length ? seccion(DEMO ? 'Los picks de Fer Vargas <small class="tag-demo">DEMO</small>' : 'Los picks de Fer Vargas', `
     <div class="record${DEMO ? ' demo' : ''}"><div><b>${rec.ganado}-${rec.perdido}${rec.push ? '-' + rec.push : ''}</b><span>Récord${DEMO ? ' (ejemplo)' : ''}</span></div><div><b>${rec.pct}%</b><span>Acierto${DEMO ? ' (ejemplo)' : ''}</span></div><div><b>${rec.unidades >= 0 ? '+' : ''}${rec.unidades.toFixed(2)}</b><span>Unidades</span></div></div>
     <div class="picks">${picksHoy.map(pickCard).join('') || '<p>No hay picks para hoy.</p>'}</div>
     <p class="mayor18">+18 · Juega con responsabilidad</p>`, '/picks/') : ''}
@@ -664,8 +664,8 @@ for (const [id, sec] of Object.entries(site.secciones || {})) {
   const pend = picksData.picks.filter((p) => p.resultado === 'pendiente');
   const hist = picksData.picks.filter((p) => p.resultado !== 'pendiente');
   const permitidas = ligas.filter((l) => l.picks).map((l) => l.nombre).join(', ');
-  const contenido = cabecera('Picks', 'Análisis y pronósticos con registro público de resultados') + `<div class="wrap">
-    ${DEMO ? '<div class="aviso-demo"><b>DEMO</b> Así se verá la sección de Picks. Todos los picks, momios y resultados de esta página son <b>ejemplos</b>: no son recomendaciones ni un récord real.</div>' : ''}
+  const contenido = cabecera('Los picks de Fer Vargas', 'Análisis y pronósticos de Fer Vargas, con registro público de resultados') + `<div class="wrap">
+    ${DEMO ? '<div class="aviso-demo"><b>DEMO</b> Así se verá la sección de Los picks de Fer Vargas. Todos los picks, momios y resultados de esta página son <b>ejemplos</b>: no son recomendaciones ni un récord real.</div>' : ''}
     <div class="aviso18"><b>+18</b> Contenido solo para mayores de edad. Los picks son opinión editorial y no garantizan resultados. Apuesta con responsabilidad y solo en casas con permiso de la SEGOB.</div>
     ${!picksData.picks.length ? '<p class="vacio">Muy pronto: picks de NBA y G League con su registro público de resultados.</p>' : `<div class="record grande${DEMO ? ' demo' : ''}"><div><b>${rec.ganado}-${rec.perdido}${rec.push ? '-' + rec.push : ''}</b><span>Récord${DEMO ? ' (ejemplo)' : ''}</span></div><div><b>${rec.pct}%</b><span>Acierto${DEMO ? ' (ejemplo)' : ''}</span></div><div><b>${rec.unidades >= 0 ? '+' : ''}${rec.unidades.toFixed(2)}</b><span>Unidades${DEMO ? ' (ejemplo)' : ''}</span></div></div>
     ${seccion(DEMO ? 'Picks de hoy <small class="tag-demo">DEMO</small>' : 'Picks de hoy', `<div class="picks">${pend.map(pickCard).join('') || '<p>No hay picks pendientes.</p>'}</div>`)}
@@ -680,7 +680,7 @@ for (const [id, sec] of Object.entries(site.secciones || {})) {
       </ul>
     </section>
   </div>`;
-  escribir('/picks/', layout({ titulo: 'Picks', descripcion: 'Picks de NBA y G League con registro público de resultados.', contenido, ruta: '/picks/' }));
+  escribir('/picks/', layout({ titulo: 'Los picks de Fer Vargas', descripcion: 'Los picks de Fer Vargas para NBA y G League, con registro público de resultados.', contenido, ruta: '/picks/' }));
 }
 
 // A Fondo / Podcast
