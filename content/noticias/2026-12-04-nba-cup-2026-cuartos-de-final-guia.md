@@ -6,7 +6,6 @@ resumen: Ocho equipos, cuatro duelos entre viernes y sábado y una final el 11 d
 autor: Redacción 14 Segundos
 categoria: NBA Cup
 destacado: true
-principal: true
 imagen: https://images.pexels.com/photos/4500123/pexels-photo-4500123.jpeg?auto=compress&cs=tinysrgb&w=1260&h=709&fit=crop
 pie_imagen: "Foto ilustrativa: Pexels"
 fuente: NBA.com, Blog de Basket, Basquetplus, ESPN
