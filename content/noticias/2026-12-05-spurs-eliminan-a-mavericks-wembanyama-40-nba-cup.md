@@ -6,7 +6,6 @@ resumen: San Antonio venció 129-122 a los Mavericks con 40 puntos del francés,
 autor: Redacción 14 Segundos
 categoria: NBA Cup
 destacado: true
-principal: true
 hora: "07:30"
 imagen: /img/portadas/spurs-eliminan-a-mavericks-wembanyama-40-nba-cup.png
 fuente: NBA.com, Yahoo Sports, Bleacher Report
