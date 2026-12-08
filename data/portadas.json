@@ -12,5 +12,8 @@
   "capitanes-cdmx-g-league-2026-27": { "tipo": "dato", "numero": "10", "etiqueta": "años de Capitanes CDMX", "color": "#c8102e", "kicker": "NBA G League", "titulo": "Capitanes va por el título de la G League" },
   "spurs-eliminan-a-mavericks-wembanyama-40-nba-cup": { "tipo": "vs", "a": "SAS", "b": "DAL", "colorA": "#6b6e70", "colorB": "#00538C", "kicker": "NBA Cup · Cuartos de final", "titulo": "Wembanyama mete 40 y los Spurs avanzan", "pie": "Spurs 129-122 Mavericks" },
   "hawks-eliminan-a-76ers-lebron-nba-cup": { "tipo": "vs", "a": "PHI", "b": "ATL", "colorA": "#006BB6", "colorB": "#E03A3E", "kicker": "NBA Cup · Cuartos de final", "titulo": "Atlanta remonta y elimina a los 76ers", "pie": "Hawks 107-98 76ers" },
-  "real-madrid-gana-clasico-barca-euroliga": { "tipo": "vs", "a": "RMA", "b": "BAR", "colorA": "#3d3a6b", "colorB": "#a50044", "kicker": "Euroliga · Jornada 15", "titulo": "El Madrid se queda con el primer Clásico", "pie": "Real Madrid 89-77 Barça" }
+  "real-madrid-gana-clasico-barca-euroliga": { "tipo": "vs", "a": "RMA", "b": "BAR", "colorA": "#3d3a6b", "colorB": "#a50044", "kicker": "Euroliga · Jornada 15", "titulo": "El Madrid se queda con el primer Clásico", "pie": "Real Madrid 89-77 Barça" },
+  "curry-47-puntos-regreso-warriors-pelicans": { "tipo": "dato", "numero": "47", "etiqueta": "puntos de Curry en su regreso · 9 de 12 triples", "color": "#1D428A", "kicker": "Warriors 120-119 Pelicans", "titulo": "Curry vuelve a lo grande" },
+  "scottie-barnes-54-puntos-record-raptors-hornets": { "tipo": "dato", "numero": "54", "etiqueta": "puntos: iguala el récord de los Raptors", "color": "#CE1141", "kicker": "Raptors 117-111 Hornets", "titulo": "La noche histórica de Scottie Barnes" },
+  "pacers-aplastan-al-heat-haliburton-33": { "tipo": "vs", "a": "IND", "b": "MIA", "colorA": "#002D62", "colorB": "#98002E", "kicker": "NBA · Lunes 7 de diciembre", "titulo": "Haliburton y los Pacers arrasan al Heat", "pie": "Pacers 138-110 Heat" }
 }
