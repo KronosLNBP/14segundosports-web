@@ -7,7 +7,8 @@ autor: Redacción 14 Segundos
 categoria: Resultados
 destacado: true
 hora: "07:32"
-imagen: /img/portadas/pacers-aplastan-al-heat-haliburton-33.png
+imagen: https://images.pexels.com/photos/12882042/pexels-photo-12882042.jpeg?auto=compress&cs=tinysrgb&w=1260&h=709&fit=crop
+pie_imagen: "Foto ilustrativa: Pexels"
 fuente: ESPN, Yardbarker
 ---
 Los **Indiana Pacers** le pasaron por encima al **Miami Heat**: **138-110** el lunes 7 de diciembre en el Gainbridge Fieldhouse, con una gran noche de **Tyrese Haliburton**, que sigue de regreso de una lesión en el tendón de la corva izquierdo.

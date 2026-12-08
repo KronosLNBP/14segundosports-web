@@ -8,7 +8,8 @@ categoria: Resultados
 destacado: true
 principal: true
 hora: "07:30"
-imagen: /img/portadas/curry-47-puntos-regreso-warriors-pelicans.png
+imagen: https://images.pexels.com/photos/34688568/pexels-photo-34688568.jpeg?auto=compress&cs=tinysrgb&w=1260&h=709&fit=crop
+pie_imagen: "Foto ilustrativa: Pexels"
 fuente: ESPN, KTIK, CBS Sports
 ---
 Stephen Curry no necesitó tiempo para agarrar ritmo. En su primer partido desde que se lastimó el oblicuo el 11 de noviembre ante Houston, el base de los **Golden State Warriors** anotó **47 puntos**, su mejor marca de la temporada, y su equipo venció **120-119 a los New Orleans Pelicans** el lunes 7 de diciembre en el Smoothie King Center.
