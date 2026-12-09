@@ -21,7 +21,7 @@ Generador estático propio, **sin dependencias**: solo Node 18+. No agregues paq
 | Picks | `data/picks.json` |
 | Videos (highlights, A Fondo, retro) | `data/videos.json` |
 | Plantillas HTML | `scripts/build.mjs` |
-| Estilos y marca | `public/assets/styles.css` (variables en `:root`; tema oscuro al final del archivo) |
+| Estilos y marca | `public/assets/styles.css` (variables en `:root`; el tema claro va al final del archivo y manda sobre el oscuro) |
 | Bloque "El dato 14" de portada | `data/dato.json` (solo datos verificados) |
 
 ## Formato de una nota
@@ -50,7 +50,7 @@ Campos extra: `fuente:` (p. ej. "Prensa Dorados" cuando es un comunicado), `wp_i
 - Fotos de banco libres (Pexels): solo tomas genéricas sin caras reconocibles (balón, aro, arena, ciudad), para que no parezca que el modelo es el jugador de la nota. Se usan con `imagen: https://images.pexels.com/photos/ID/pexels-photo-ID.jpeg?auto=compress&cs=tinysrgb&w=1260&h=709&fit=crop` y `pie_imagen: "Foto ilustrativa: Pexels"`. Para redes y vista previa se sigue usando la portada generada (`<slug>-social.png`). Pendiente: descargarlas a `public/img/` antes de cambiar el dominio.
 - Fotos propias (de partidos que cubre 14 Segundos o frames de video propio) van en `public/img/AAAA/` y se usan igual con `imagen:`.
 
-## Diseño (tema oscuro, esencia NBA.com clásico)
+## Diseño (tema claro estilo periódico: fondo blanco, cabeceras en pestaña negra, acentos naranja)
 Portada: ticker con flechas → **slider principal de la LNBP** (la liga principal del sitio: las 5 notas más recientes de `lnbp` y `lnbp-femenil`, primero las que tienen foto; se cambia con `site.config.json` → `sliderLigas`) → franja **Lo más reciente** con las 3 notas del día (dentro del mismo día manda `principal`, luego `destacado`, luego `hora: "HH:MM"`) → mosaico de noticias con filtros (deporte, fotos, videos, liga) y bloque promo del podcast → Marcador destacado (o Líderes si hay datos) + El dato 14 → Temas populares + Posiciones (o Resultados) → Galería con fotos de las notas. El mosaico usa las 8 notas más recientes; las notas con varias fotos aparecen en la galería.
 
 ## Menú de básquetbol
