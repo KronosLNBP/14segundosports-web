@@ -1,7 +1,7 @@
 ---
 titulo: "La puertorriqueña Nina de León llega a El Calor de Cancún"
 fecha: 2026-02-05
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La guardia de 23 años, Novata del Año 2025 en Puerto Rico, es el quinto refuerzo de las cancunenses."
 autor: Redacción 14 Segundos
 categoria: Movimientos

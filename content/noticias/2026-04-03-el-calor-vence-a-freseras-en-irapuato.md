@@ -1,7 +1,7 @@
 ---
 titulo: "El Calor de Cancún gana en casa de Freseras en el arranque de la serie"
 fecha: 2026-04-03
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las cancunenses se impusieron 81-71 en el Módulo Comudaj tras despegarse en el tercer cuarto; Destiny Harden anotó 26 puntos por Freseras."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

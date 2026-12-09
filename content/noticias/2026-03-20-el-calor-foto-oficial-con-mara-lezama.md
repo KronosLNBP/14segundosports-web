@@ -1,7 +1,7 @@
 ---
 titulo: "El Calor de Cancún se toma la foto oficial 2026 con la gobernadora"
 fecha: 2026-03-20
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Mara Lezama acompañó al equipo femenil en el Poliforum Cancún antes de su serie en casa ante Correcaminos."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

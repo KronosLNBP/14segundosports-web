@@ -1,7 +1,7 @@
 ---
 titulo: "Jasmine Thomas, tercera contratación de CorreBasket"
 fecha: 2026-03-03
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La base estadounidense llega desde la liga turca para reforzar al equipo de la UAT."
 autor: Redacción 14 Segundos
 categoria: Movimientos

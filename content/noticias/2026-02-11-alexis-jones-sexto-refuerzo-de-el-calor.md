@@ -1,7 +1,7 @@
 ---
 titulo: "Alexis Jones, campeona de la WNBA, refuerza a El Calor de Cancún"
 fecha: 2026-02-11
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La escolta estadounidense, que ya jugó en la LNBP Femenil con Fuerza Regia, es el sexto refuerzo cancunense."
 autor: Redacción 14 Segundos
 categoria: Movimientos

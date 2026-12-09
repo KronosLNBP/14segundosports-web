@@ -1,7 +1,7 @@
 ---
 titulo: "Gobierno de Aguascalientes entrega anillos de campeonas a Panteras"
 fecha: 2026-06-03
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La gobernadora Tere Jiménez reconoció el bicampeonato de Panteras en la LNBP Femenil con la entrega de los anillos."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

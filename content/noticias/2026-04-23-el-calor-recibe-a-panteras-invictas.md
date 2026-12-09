@@ -1,7 +1,7 @@
 ---
 titulo: "El Calor de Cancún vuelve al Poliforum para recibir a las invictas Panteras"
 fecha: 2026-04-23
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las cancunenses (7-5) reciben a las campeonas Panteras de Aguascalientes, que llegan con marca perfecta de 12-0, el 23 y 24 de abril."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

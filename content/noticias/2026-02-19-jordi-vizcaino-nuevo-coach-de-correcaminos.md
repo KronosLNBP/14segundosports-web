@@ -1,7 +1,7 @@
 ---
 titulo: "El español Jordi Vizcaíno dirigirá a Correcaminos Femenil"
 fecha: 2026-02-19
-liga: lnbp
+liga: lnbp-femenil
 resumen: "El entrenador, tres veces premiado como mejor coach por la asociación catalana, toma el banquillo de la UAT."
 autor: Redacción 14 Segundos
 categoria: Movimientos

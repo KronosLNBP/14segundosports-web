@@ -1,7 +1,7 @@
 ---
 titulo: "Adelitas aplasta a Freseras en el primer juego de la semifinal"
 fecha: 2026-05-10
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Chihuahua ganó 95-47 en el MBA, con cinco jugadoras en dobles dígitos y 24 puntos de Sydney Wallace, y quedó a un triunfo de la final de zona."
 autor: Redacción 14 Segundos
 categoria: Playoffs LNBP Femenil

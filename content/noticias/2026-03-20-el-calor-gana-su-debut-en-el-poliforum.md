@@ -1,7 +1,7 @@
 ---
 titulo: "El Calor remonta ante Correcaminos en su estreno en el Poliforum"
 fecha: 2026-03-20
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las cancunenses vencieron 84-67 tras ir abajo al medio tiempo y llegaron a 3-0 en la LNBP Femenil."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

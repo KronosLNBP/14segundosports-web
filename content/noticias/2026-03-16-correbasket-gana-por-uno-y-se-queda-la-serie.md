@@ -1,7 +1,7 @@
 ---
 titulo: "CorreBasket gana por un punto y se queda con la serie ante Abejas"
 fecha: 2026-03-16
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las universitarias vencieron 70-69 a Abejas de León en Ciudad Victoria y abrieron la temporada con dos triunfos."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

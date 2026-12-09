@@ -1,7 +1,7 @@
 ---
 titulo: "Emily Maupin, décima incorporación de El Calor de Cancún"
 fecha: 2026-02-23
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La ala-pívot estadounidense de 1.92 metros llega desde Taiwán para su primera temporada en México."
 autor: Redacción 14 Segundos
 categoria: Movimientos

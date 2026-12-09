@@ -1,7 +1,7 @@
 ---
 titulo: "El Calor de Cancún suma a la veterana Italee Lucas"
 fecha: 2026-03-26
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La base de 37 años, seleccionada de Angola, llega desde el Líbano para reforzar a las cancunenses en la LNBP Femenil."
 autor: Redacción 14 Segundos
 categoria: Movimientos

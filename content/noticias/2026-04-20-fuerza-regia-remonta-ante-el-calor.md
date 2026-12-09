@@ -1,7 +1,7 @@
 ---
 titulo: "Fuerza Regia Femenil remonta en el último cuarto y vence a El Calor de Cancún"
 fecha: 2026-04-20
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las regias se llevaron el cuarto periodo 29-17 para ganar 84-77 en la Arena Mobil y llegar a marca de 9-2."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

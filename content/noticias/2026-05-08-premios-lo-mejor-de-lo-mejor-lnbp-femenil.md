@@ -1,7 +1,7 @@
 ---
 titulo: "Panteras arrasa en los premios de la LNBP Femenil 2026"
 fecha: 2026-05-08
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Kaleena Mosqueda-Lewis fue la MVP extranjera, José Antonio Santaella el Entrenador del Año y Mariana Rodríguez la Novata del Año; Alexia Lagunas repitió como MVP mexicana."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

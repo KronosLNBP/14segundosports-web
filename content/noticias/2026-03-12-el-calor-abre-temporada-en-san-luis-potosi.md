@@ -1,7 +1,7 @@
 ---
 titulo: "El Calor de Cancún arranca su segunda temporada de visita en San Luis Potosí"
 fecha: 2026-03-12
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las cancunenses abren la LNBP Femenil 2026 ante Santas del Potosí, que vuelve a la liga tras un año de ausencia."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

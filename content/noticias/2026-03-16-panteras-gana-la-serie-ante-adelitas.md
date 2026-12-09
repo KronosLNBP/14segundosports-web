@@ -1,7 +1,7 @@
 ---
 titulo: "Kaleena Lewis guía a Panteras a la barrida ante Adelitas"
 fecha: 2026-03-16
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las campeonas vencieron 91-77 en el Gimnasio Hermanos Carreón y abrieron la defensa del título con dos triunfos."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

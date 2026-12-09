@@ -1,7 +1,7 @@
 ---
 titulo: "Santas del Potosí rompe su mala racha con triunfo sobre Freseras"
 fecha: 2026-04-11
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las potosinas ganaron 83-76 en el Auditorio Miguel Barragán y dividieron la serie; Kaia Harrison anotó 19 puntos."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

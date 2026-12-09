@@ -1,7 +1,7 @@
 ---
 titulo: "Panteras arrolla a El Calor y se corona en la Zona Caliente"
 fecha: 2026-05-18
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Aguascalientes ganó 107-71 el segundo juego, barrió la serie a Cancún y quedó a la espera de su rival en la Gran Final de la LNBP Femenil."
 autor: Redacción 14 Segundos
 categoria: Playoffs LNBP Femenil

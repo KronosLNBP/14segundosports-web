@@ -1,7 +1,7 @@
 ---
 titulo: "Santas del Potosí gana en Cancún y lleva la semifinal a un tercer juego"
 fecha: 2026-05-10
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las potosinas vencieron 71-67 a El Calor de Cancún Femenil en el Poliforum y empataron 1-1 la semifinal de zona; el juego decisivo será en San Luis Potosí."
 autor: Redacción 14 Segundos
 categoria: Playoffs LNBP Femenil

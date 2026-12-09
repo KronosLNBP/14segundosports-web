@@ -1,7 +1,7 @@
 ---
 titulo: "Adelitas y Fuerza Regia se juegan el pase a la final en el MBA"
 fecha: 2026-05-19
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Con la Final de Zona empatada 1-1, Chihuahua y Monterrey disputan un tercer juego para definir al rival de Panteras de Aguascalientes."
 autor: Redacción 14 Segundos
 categoria: Playoffs LNBP Femenil

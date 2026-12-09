@@ -1,7 +1,7 @@
 ---
 titulo: "Ashten Prechtel, exjugadora de la WNBA, llega a El Calor de Cancún"
 fecha: 2026-03-10
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La ala-pívot estadounidense de 24 años, campeona con Stanford, es el refuerzo número 13 de las cancunenses."
 autor: Redacción 14 Segundos
 categoria: Movimientos

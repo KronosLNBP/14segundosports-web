@@ -1,7 +1,7 @@
 ---
 titulo: "Abejas responde en Irapuato y empata la serie del Clásico del Bajío"
 fecha: 2026-03-20
-liga: lnbp
+liga: lnbp-femenil
 resumen: "León ganó 83-80 a Freseras en el Módulo COMUDAJ y dejó la primera serie entre ambas 1-1."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

@@ -1,7 +1,7 @@
 ---
 titulo: "Jerkaila Jordan, de Mississippi State a El Calor de Cancún"
 fecha: 2026-02-17
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La alera estadounidense de 23 años es la octava incorporación de las cancunenses y debutará en México."
 autor: Redacción 14 Segundos
 categoria: Movimientos

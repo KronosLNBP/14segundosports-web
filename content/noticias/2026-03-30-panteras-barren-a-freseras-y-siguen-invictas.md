@@ -1,7 +1,7 @@
 ---
 titulo: "Panteras barre a Freseras y se mantiene como el único invicto"
 fecha: 2026-03-30
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las campeonas vencieron 89-74 a Freseras en el Gimnasio Hermanos Carreón y llegaron a 6-0 en la LNBP Femenil."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

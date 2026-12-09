@@ -1,7 +1,7 @@
 ---
 titulo: "Triple de Dyaisha Fair en el último segundo pone a Panteras a un triunfo del bicampeonato"
 fecha: 2026-05-27
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Panteras de Aguascalientes remontó una desventaja de 17 puntos y ganó 103-101 en Chihuahua para tomar ventaja de 2-1 en la Final de la LNBP Femenil."
 autor: Redacción 14 Segundos
 categoria: Final LNBP Femenil

@@ -336,7 +336,12 @@ const fondoNota = (n, img) => {
 {
   // Carrusel: las 3 notas más recientes. En el mismo día van primero principal, luego destacado, luego por hora (HH:MM) más reciente.
   const peso = (n) => (n.principal ? 2 : 0) + (n.destacado ? 1 : 0);
-  const slides = [...noticias].sort((a, b) => b.fecha.localeCompare(a.fecha) || peso(b) - peso(a) || String(b.hora || '').localeCompare(String(a.hora || ''))).slice(0, 3);
+  const delDia = [...noticias].sort((a, b) => b.fecha.localeCompare(a.fecha) || peso(b) - peso(a) || String(b.hora || '').localeCompare(String(a.hora || ''))).slice(0, 3);
+  // Slider principal: la LNBP (varonil y femenil) es la liga principal del sitio. Las 5 notas LNBP más recientes, primero las que tienen foto.
+  const LIGAS_SLIDER = site.sliderLigas || ['lnbp', 'lnbp-femenil'];
+  const lnbpNotas = noticias.filter((n) => LIGAS_SLIDER.includes(n.liga)).sort((a, b) => b.fecha.localeCompare(a.fecha) || peso(b) - peso(a));
+  const slides = [...lnbpNotas.filter((n) => imgsDe(n).length), ...lnbpNotas.filter((n) => !imgsDe(n).length)].slice(0, 5).sort((a, b) => b.fecha.localeCompare(a.fecha));
+  if (!slides.length) slides.push(...delDia);
   const enMosaico = [...noticias].slice(0, 8);
   const finales = juegosData.juegos.filter((j) => j.estado === 'final').sort((a, b) => b.fecha.localeCompare(a.fecha));
   const marcadorTop = finales.find((j) => /final/i.test(j.fase || '')) || finales[0];
@@ -372,7 +377,7 @@ const fondoNota = (n, img) => {
   const secciones = Object.entries(site.secciones || {});
 
   const contenido = `
-<section class="carrusel" aria-roledescription="carrusel" aria-label="Notas destacadas">
+<section class="carrusel" aria-roledescription="carrusel" aria-label="LNBP">
   ${slides.map((n, i) => {
     const img = imgsDe(n)[0];
     const l = ligaById[n.liga];
@@ -393,6 +398,7 @@ const fondoNota = (n, img) => {
 ${agencia ? franja(agencia.franja) : ''}
 
 <div class="wrap">
+  ${delDia.length ? seccion('Lo más reciente', `<div class="grid3">${delDia.map((n) => tarjetaNota(n)).join('')}</div>`, '/noticias/') : ''}
   <section class="sec">
     <div class="barra">
       <h2 class="tit">Noticias</h2>
@@ -442,7 +448,7 @@ ${agencia ? franja(agencia.franja) : ''}
   <div class="duo">
     <section class="sec">
       <div class="barra"><h2 class="tit">Temas populares</h2></div>
-      <ol class="temas">${slides.slice(0, 3).map((n, i) => `<li><span class="anillo" style="--p:${[82, 68, 54][i]}"><b>${String(i + 1).padStart(2, '0')}</b></span><div><a href="${urlNota(n)}">${e(n.titulo)}</a>${n.resumen ? `<p>${e(n.resumen)}</p>` : ''}</div></li>`).join('')}</ol>
+      <ol class="temas">${delDia.slice(0, 3).map((n, i) => `<li><span class="anillo" style="--p:${[82, 68, 54][i]}"><b>${String(i + 1).padStart(2, '0')}</b></span><div><a href="${urlNota(n)}">${e(n.titulo)}</a>${n.resumen ? `<p>${e(n.resumen)}</p>` : ''}</div></li>`).join('')}</ol>
     </section>
     <section class="sec">
       ${tablaTop ? `<div class="barra"><h2 class="tit">Posiciones</h2><span class="pill">${e(ligaById[tablaTop.liga]?.nombre || '')}</span></div><div class="pos-duo">${tablaPosiciones(tablaTop, 8)}</div>`

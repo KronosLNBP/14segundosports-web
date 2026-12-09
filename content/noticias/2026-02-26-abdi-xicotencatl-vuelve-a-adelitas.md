@@ -1,7 +1,7 @@
 ---
 titulo: "Abdi Xicoténcatl regresa a Adelitas de Chihuahua"
 fecha: 2026-02-26
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La base mexiquense, Mexicana Más Valiosa de 2023, vuelve al equipo con el que fue subcampeona en 2025."
 autor: Redacción 14 Segundos
 categoria: Movimientos

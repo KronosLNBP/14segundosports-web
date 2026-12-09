@@ -1,7 +1,7 @@
 ---
 titulo: "Fuerza Regia se impone a Santas del Potosí en el Miguel Barragán"
 fecha: 2026-03-27
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las regias ganaron 87-73 con 25 puntos de Morgan Jones; Santas sigue buscando su primer triunfo."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

@@ -1,7 +1,7 @@
 ---
 titulo: "El Calor de Cancún le quita el invicto a Panteras"
 fecha: 2026-04-24
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las cancunenses vencieron 93-83 a las campeonas en el Poliforum, con 23 puntos, 9 rebotes y 7 asistencias de Shae Kelley, y les propinaron su primera derrota de la temporada."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

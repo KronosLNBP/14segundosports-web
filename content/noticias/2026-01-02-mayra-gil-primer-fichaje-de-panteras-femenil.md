@@ -1,7 +1,7 @@
 ---
 titulo: "Mayra Gil, primera contratación de Panteras para defender el título"
 fecha: 2026-01-02
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La seleccionada mexicana de Puerto Vallarta, revelación del año con Freseras, llega a Aguascalientes."
 autor: Redacción 14 Segundos
 categoria: Movimientos

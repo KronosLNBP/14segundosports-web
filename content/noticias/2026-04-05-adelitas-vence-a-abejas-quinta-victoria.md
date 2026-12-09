@@ -1,7 +1,7 @@
 ---
 titulo: "Adelitas despacha a Abejas de León y suma su quinta victoria"
 fecha: 2026-04-05
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Chihuahua ganó 88-58 en el MBA con cinco jugadoras en dobles dígitos y el debut de Sydney Wallace, que anotó 13 puntos."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

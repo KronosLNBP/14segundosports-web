@@ -1,7 +1,7 @@
 ---
 titulo: "Alexia Lagunas repite como la mejor jugadora mexicana de la LNBP Femenil"
 fecha: 2026-05-08
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La jugadora de El Calor de Cancún ganó por segundo año seguido el premio de MVP mexicana tras disputar los 16 partidos de la fase regular."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

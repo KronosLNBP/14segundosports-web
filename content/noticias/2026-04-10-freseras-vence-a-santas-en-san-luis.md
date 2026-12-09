@@ -1,7 +1,7 @@
 ---
 titulo: "Freseras de Irapuato le gana a Santas del Potosí en duelo de muchos puntos"
 fecha: 2026-04-10
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Irapuato se impuso 98-92 en el Auditorio Miguel Barragán; Selena Lott anotó 23 puntos para las visitantes y Tylor Jones 24 para las locales."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

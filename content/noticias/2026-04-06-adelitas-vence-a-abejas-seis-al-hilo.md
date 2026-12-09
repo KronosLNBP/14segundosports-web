@@ -1,7 +1,7 @@
 ---
 titulo: "Adelitas vuelve a vencer a Abejas de León y suma seis triunfos seguidos"
 fecha: 2026-04-06
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Chihuahua ganó 78-53 en el MBA, con 16 puntos de Danielle Adams y nueve jugadoras en la hoja de anotación, y llegó a marca de 6-2."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

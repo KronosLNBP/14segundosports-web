@@ -1,7 +1,7 @@
 ---
 titulo: "Ashten Prechtel deja El Calor de Cancún para volver a la WNBA con Phoenix Mercury"
 fecha: 2026-04-09
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La ala-pívot estadounidense, titular en seis de los ocho juegos de Cancún en la primera mitad de la temporada, fue fichada por el equipo de Phoenix."
 autor: Redacción 14 Segundos
 categoria: Movimientos

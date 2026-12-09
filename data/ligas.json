@@ -11,6 +11,17 @@
     "picks": false
   },
   {
+    "id": "lnbp-femenil",
+    "nombre": "LNBP Femenil",
+    "nombreLargo": "Liga Nacional de Baloncesto Profesional Femenil",
+    "abrev": "LNBPF",
+    "deporte": "Básquetbol",
+    "seccion": "basquetbol",
+    "grupo": "México",
+    "color": "#d6006e",
+    "picks": false
+  },
+  {
     "id": "cibacopa",
     "nombre": "CIBACOPA",
     "nombreLargo": "Circuito de Baloncesto de la Costa del Pacífico",
@@ -46,7 +57,7 @@
   {
     "id": "3x3",
     "nombre": "3x3",
-    "nombreLargo": "Eventos 3x3 Catorce Segundos Sports",
+    "nombreLargo": "Básquetbol 3x3 (FIBA 3x3 y eventos 14 Segundos)",
     "abrev": "3x3",
     "deporte": "Básquetbol 3x3",
     "seccion": "basquetbol",

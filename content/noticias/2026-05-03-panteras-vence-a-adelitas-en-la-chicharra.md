@@ -1,7 +1,7 @@
 ---
 titulo: "Kostowicz da el triunfo a Panteras sobre la chicharra en Chihuahua"
 fecha: 2026-05-03
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las líderes vencieron 85-83 a Adelitas en el MBA con una bandeja de Stephanie Kostowicz en la última jugada, en un duelo con 29 cambios de ventaja."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

@@ -1,7 +1,7 @@
 ---
 titulo: "Saide Peraza Vargas va por su cuarta temporada con Adelitas"
 fecha: 2026-02-25
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La alera nayarita, tricampeona de Zona con Chihuahua, renueva para la LNBP Femenil 2026."
 autor: Redacción 14 Segundos
 categoria: Movimientos

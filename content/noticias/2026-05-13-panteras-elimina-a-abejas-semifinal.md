@@ -1,7 +1,7 @@
 ---
 titulo: "Panteras elimina a Abejas en León y avanza a la final de la Zona Caliente"
 fecha: 2026-05-13
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las campeonas ganaron 90-73 el tercer juego de la semifinal, con 28 puntos y 7 rebotes de Kaleena Lewis, y recibirán a El Calor de Cancún."
 autor: Redacción 14 Segundos
 categoria: Playoffs LNBP Femenil

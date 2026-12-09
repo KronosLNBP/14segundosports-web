@@ -1,7 +1,7 @@
 ---
 titulo: "El Calor de Cancún Femenil presenta plantel y uniformes para 2026"
 fecha: 2026-03-10
-liga: lnbp
+liga: lnbp-femenil
 resumen: "El equipo mostró su roster y sus nuevos uniformes en el Poliforum Cancún, a días de iniciar su segunda temporada."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

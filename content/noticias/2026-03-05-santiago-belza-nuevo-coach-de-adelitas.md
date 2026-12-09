@@ -1,7 +1,7 @@
 ---
 titulo: "Santiago Belza asume el mando de Adelitas de Chihuahua"
 fecha: 2026-03-05
-liga: lnbp
+liga: lnbp-femenil
 resumen: "El argentino, con 375 juegos en la organización entre Dorados y Adelitas, será el head coach en la temporada 2026."
 autor: Redacción 14 Segundos
 categoria: Movimientos

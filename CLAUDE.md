@@ -13,7 +13,7 @@ Generador estático propio, **sin dependencias**: solo Node 18+. No agregues paq
 | Notas | `content/noticias/AAAA-MM-DD-slug.md` |
 | Páginas (Nosotros, Servicios, CEO…) | `content/paginas/slug.md` |
 | Menú, pie, redes | `site.config.json` |
-| Ligas (nombre, color, si permite picks, sección y grupo del menú) | `data/ligas.json` |
+| Ligas (nombre, color, si permite picks, sección y grupo del menú) | `data/ligas.json` (la LNBP Femenil es su propia liga: `lnbp-femenil`; el 3x3 va con `liga: 3x3`) |
 | Menú desplegable por deporte | `site.config.json` → `menu[].seccion` y `secciones` (grupos/columnas) |
 | Marcadores y calendario | `data/juegos.json` |
 | Tablas de posiciones | `data/posiciones.json` |
@@ -51,7 +51,7 @@ Campos extra: `fuente:` (p. ej. "Prensa Dorados" cuando es un comunicado), `wp_i
 - Fotos propias (de partidos que cubre 14 Segundos o frames de video propio) van en `public/img/AAAA/` y se usan igual con `imagen:`.
 
 ## Diseño (tema oscuro, esencia NBA.com clásico)
-Portada: ticker con flechas → carrusel con **las 3 notas más recientes** (dentro del mismo día manda `principal`, luego `destacado`, luego `hora: "HH:MM"`; imagen de la nota o degradado del color de la liga) → mosaico de noticias con filtros (deporte, fotos, videos, liga) y bloque promo del podcast → Marcador destacado (o Líderes si hay datos) + El dato 14 → Temas populares + Posiciones (o Resultados) → Galería con fotos de las notas. El mosaico usa las 8 notas más recientes; las notas con varias fotos aparecen en la galería.
+Portada: ticker con flechas → **slider principal de la LNBP** (la liga principal del sitio: las 5 notas más recientes de `lnbp` y `lnbp-femenil`, primero las que tienen foto; se cambia con `site.config.json` → `sliderLigas`) → franja **Lo más reciente** con las 3 notas del día (dentro del mismo día manda `principal`, luego `destacado`, luego `hora: "HH:MM"`) → mosaico de noticias con filtros (deporte, fotos, videos, liga) y bloque promo del podcast → Marcador destacado (o Líderes si hay datos) + El dato 14 → Temas populares + Posiciones (o Resultados) → Galería con fotos de las notas. El mosaico usa las 8 notas más recientes; las notas con varias fotos aparecen en la galería.
 
 ## Menú de básquetbol
 Básquetbol abre un menú desplegable (estilo ESPN) con accesos (Portada, Resultados, Calendario, Posiciones, Estadísticas, Ligas) y las ligas agrupadas por `grupo` (México/Internacional). Su portada está en `/basquetbol/`. Para agregar una liga basta con añadirla en `data/ligas.json` con `seccion: "basquetbol"` y `grupo`. (El sistema soporta más secciones en `site.config.json` → `secciones`, por si algún día vuelve otro deporte.)

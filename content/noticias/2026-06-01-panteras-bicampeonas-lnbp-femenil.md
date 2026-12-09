@@ -1,7 +1,7 @@
 ---
 titulo: "Panteras de Aguascalientes repite como campeona de la LNBP Femenil"
 fecha: 2026-06-01
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las Panteras arrollaron 125-88 a Adelitas de Chihuahua en el quinto juego de la Final y celebraron el bicampeonato en el Hermanos Carreón."
 autor: Redacción 14 Segundos
 categoria: Final LNBP Femenil

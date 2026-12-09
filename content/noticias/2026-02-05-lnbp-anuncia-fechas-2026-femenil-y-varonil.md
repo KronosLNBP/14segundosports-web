@@ -1,7 +1,7 @@
 ---
 titulo: "La LNBP define fechas 2026: Femenil arranca en marzo y Varonil en julio"
 fecha: 2026-02-05
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La liga femenil jugará del 12 de marzo al 30 de mayo; la varonil, con 14 equipos, volverá el 23 de julio tras el Mundial."
 autor: Redacción 14 Segundos
 categoria: LNBP

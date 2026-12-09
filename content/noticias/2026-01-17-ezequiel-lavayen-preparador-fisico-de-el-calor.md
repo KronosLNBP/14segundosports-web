@@ -1,7 +1,7 @@
 ---
 titulo: "El argentino Ezequiel Lavayen será preparador físico de El Calor Femenil"
 fecha: 2026-01-17
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Campeón de la LNBP 2024 con Diablos Rojos, se integra al cuerpo técnico de Giovanni Rivera."
 autor: Redacción 14 Segundos
 categoria: Movimientos

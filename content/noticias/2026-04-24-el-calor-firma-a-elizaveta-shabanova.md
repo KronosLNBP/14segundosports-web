@@ -1,7 +1,7 @@
 ---
 titulo: "El Calor de Cancún se refuerza con la pívot rusa Elizaveta Shabanova"
 fecha: 2026-04-24
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La jugadora de 1.97 metros, con títulos de Superliga y Copa de Rusia, se suma al equipo femenil para el resto de la temporada 2026."
 autor: Redacción 14 Segundos
 categoria: Movimientos

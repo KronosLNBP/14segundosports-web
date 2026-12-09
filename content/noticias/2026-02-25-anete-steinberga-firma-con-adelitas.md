@@ -1,7 +1,7 @@
 ---
 titulo: "La capitana de Letonia, Anete Steinberga, jugará con Adelitas"
 fecha: 2026-02-25
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La pívot de 1.90 metros, mundialista en 2018, debutará en México con Chihuahua en la LNBP Femenil."
 autor: Redacción 14 Segundos
 categoria: Movimientos

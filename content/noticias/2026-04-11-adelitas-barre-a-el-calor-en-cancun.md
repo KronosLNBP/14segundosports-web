@@ -1,7 +1,7 @@
 ---
 titulo: "Danielle Adams lidera a Adelitas en la barrida sobre El Calor de Cancún"
 fecha: 2026-04-11
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Chihuahua ganó 83-60 en el Poliforum con 26 puntos de Adams y se llevó los dos juegos de la serie 5 de la LNBP Femenil."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

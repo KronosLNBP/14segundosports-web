@@ -1,7 +1,7 @@
 ---
 titulo: "El Calor de Cancún barre a Correcaminos y sigue invicto"
 fecha: 2026-03-20
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las cancunenses ganaron 97-78 en el Poliforum con 22 puntos de Kiara Leslie y ligaron su cuarta victoria."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

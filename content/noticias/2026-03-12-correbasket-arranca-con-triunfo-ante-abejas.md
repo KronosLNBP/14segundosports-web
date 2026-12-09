@@ -1,7 +1,7 @@
 ---
 titulo: "CorreBasket Femenil estrena la temporada con paliza a Abejas"
 fecha: 2026-03-12
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las universitarias de la UAT vencieron 82-60 a Abejas de León ante un gimnasio lleno en Ciudad Victoria."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

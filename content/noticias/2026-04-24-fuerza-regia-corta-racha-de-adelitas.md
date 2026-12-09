@@ -1,7 +1,7 @@
 ---
 titulo: "Fuerza Regia Femenil le corta a Adelitas una racha de 11 triunfos en Chihuahua"
 fecha: 2026-04-24
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las regias ganaron 96-90 en el MBA con 25 puntos de Morgan Jones y le propinaron a Chihuahua su primera derrota en casa de la temporada."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

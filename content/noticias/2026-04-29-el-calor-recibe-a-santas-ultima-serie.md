@@ -1,7 +1,7 @@
 ---
 titulo: "El Calor de Cancún recibe a Santas del Potosí en la última serie antes de playoffs"
 fecha: 2026-04-29
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las cancunenses, cuartas con marca de 8-6, cierran la fase regular en el Poliforum el 30 de abril y el 1 de mayo ante las potosinas, quintas."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

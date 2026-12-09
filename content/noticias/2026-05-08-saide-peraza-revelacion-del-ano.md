@@ -1,7 +1,7 @@
 ---
 titulo: "Saide Peraza, de Adelitas, es la Revelación del Año en la LNBP Femenil"
 fecha: 2026-05-08
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La alera nayarita, en su cuarta temporada con Chihuahua, recibió el premio tras una campaña regular de 16 partidos."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

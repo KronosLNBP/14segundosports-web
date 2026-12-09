@@ -1,7 +1,7 @@
 ---
 titulo: "El Calor de Cancún Femenil arranca su pretemporada"
 fecha: 2026-02-27
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Con pruebas físicas y trabajo táctico en el Poliforum Cancún, el equipo inició la preparación para su segunda temporada."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

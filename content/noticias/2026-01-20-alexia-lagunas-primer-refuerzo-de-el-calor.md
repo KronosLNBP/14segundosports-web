@@ -1,7 +1,7 @@
 ---
 titulo: "Alexia Lagunas, la primera confirmada de El Calor de Cancún para 2026"
 fecha: 2026-01-20
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La seleccionada mexicana, Mexicana Más Valiosa en la temporada debut del equipo, vuelve a Cancún."
 autor: Redacción 14 Segundos
 categoria: Movimientos

@@ -1,7 +1,7 @@
 ---
 titulo: "Adelitas barre a Freseras y se mete a su quinta final de zona seguida"
 fecha: 2026-05-10
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Chihuahua ganó 92-83 el segundo juego en el MBA, cerró la semifinal 2-0 y enfrentará a Fuerza Regia Femenil por el título de zona."
 autor: Redacción 14 Segundos
 categoria: Playoffs LNBP Femenil

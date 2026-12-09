@@ -1,7 +1,7 @@
 ---
 titulo: "El Calor de Cancún ya tiene calendario para la LNBP Femenil 2026"
 fecha: 2026-02-17
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las cancunenses debutan en San Luis Potosí el 12 de marzo y cierran la fase regular en casa ante Santas."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

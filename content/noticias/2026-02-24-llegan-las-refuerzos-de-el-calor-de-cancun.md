@@ -1,7 +1,7 @@
 ---
 titulo: "Llegan a Cancún las primeras refuerzos de El Calor Femenil"
 fecha: 2026-02-24
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Ocho jugadoras aterrizaron el fin de semana para sumarse a la pretemporada de Giovanni Rivera."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

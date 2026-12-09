@@ -1,7 +1,7 @@
 ---
 titulo: "Destiny Pitts vuelve a Fuerza Regia Femenil"
 fecha: 2026-02-19
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La tiradora, finalista de la LNBP Femenil en 2023 con las regias, regresa a Monterrey para la temporada 2026."
 autor: Redacción 14 Segundos
 categoria: Movimientos

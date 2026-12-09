@@ -1,7 +1,7 @@
 ---
 titulo: "Adelitas recibe a Freseras en el arranque de los playoffs femeniles"
 fecha: 2026-05-08
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La mejor defensa de la liga, Chihuahua, abre la semifinal de zona en el MBA ante Irapuato, que llega como sexto lugar."
 autor: Redacción 14 Segundos
 categoria: Playoffs LNBP Femenil

@@ -1,7 +1,7 @@
 ---
 titulo: "Zaay Green, ex Alabama, firma con Adelitas de Chihuahua"
 fecha: 2026-02-12
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La armadora estadounidense de 1.88 metros, elegida en el Draft de la WNBA, llega desde Chipre."
 autor: Redacción 14 Segundos
 categoria: Movimientos

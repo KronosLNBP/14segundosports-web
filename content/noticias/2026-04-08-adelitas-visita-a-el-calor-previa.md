@@ -1,7 +1,7 @@
 ---
 titulo: "Adelitas viaja a Cancún para medirse con el sublíder El Calor"
 fecha: 2026-04-08
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Chihuahua (6-2), segunda mejor ofensiva de la liga, visita en las jornadas 9 y 10 a El Calor de Cancún (7-1), dueño de la mejor defensa."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

@@ -1,7 +1,7 @@
 ---
 titulo: "Alisia Jenkins regresa a Adelitas para su segunda temporada"
 fecha: 2026-03-12
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La alera estadounidense, exjugadora de la WNBA, se reincorpora a Chihuahua tras promediar 18.1 puntos en Israel."
 autor: Redacción 14 Segundos
 categoria: Movimientos

@@ -1,7 +1,7 @@
 ---
 titulo: "Giovanni Rivera toma el banquillo de El Calor de Cancún Femenil"
 fecha: 2026-01-14
-liga: lnbp
+liga: lnbp-femenil
 resumen: "El entrenador de Celaya, con más de 22 años en el baloncesto internacional, dirigirá la segunda temporada del equipo."
 autor: Redacción 14 Segundos
 categoria: Movimientos
