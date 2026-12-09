@@ -1,19 +1,203 @@
 {
   "_nota": "Portadas gráficas propias (sin fotos de terceros). Genera con: python3 scripts/portadas.py  → public/img/portadas/<slug>.png. Tipos: vs, dato, texto.",
-  "nba-cup-2026-cuartos-de-final-guia": { "tipo": "dato", "numero": "8", "etiqueta": "equipos van por la NBA Cup 2026", "color": "#1d428a", "kicker": "NBA Cup · Cuartos de final", "titulo": "Arrancan los cuartos y habrá campeón nuevo", "pie": "Final: 11 de diciembre, Indianápolis" },
-  "wembanyama-vs-flagg-spurs-mavericks-nba-cup": { "tipo": "vs", "a": "SAS", "b": "DAL", "colorA": "#6b6e70", "colorB": "#00538C", "kicker": "NBA Cup · Cuartos de final", "titulo": "Wembanyama contra Flagg", "pie": "Viernes 4 dic · 20:30 CDMX" },
-  "76ers-hawks-celtics-pistons-grizzlies-blazers-cuartos": { "tipo": "vs", "a": "PHI", "b": "ATL", "colorA": "#006BB6", "colorB": "#E03A3E", "kicker": "NBA Cup · Cuartos de final", "titulo": "76ers-Hawks, Celtics-Pistons y Grizzlies-Blazers", "pie": "Viernes 4 y sábado 5 de diciembre" },
-  "luka-doncic-triple-doble-historico-45-puntos": { "tipo": "dato", "numero": "45", "etiqueta": "puntos · 12 reb · 11 ast · 5+ robos", "color": "#552583", "kicker": "Lakers 129-123 Pelicans", "titulo": "Luka hace historia con un triple-doble único" },
-  "klay-thompson-supera-a-ray-allen-heat-wizards": { "tipo": "dato", "numero": "3°", "etiqueta": "en triples de la historia de la NBA", "color": "#98002E", "kicker": "Heat 125-121 Wizards", "titulo": "Klay Thompson supera a Ray Allen" },
-  "james-harden-9000-asistencias-cavaliers-bulls": { "tipo": "dato", "numero": "9,000", "etiqueta": "asistencias: Harden, el jugador número 11", "color": "#860038", "kicker": "Cavaliers 116-104 Bulls", "titulo": "Harden entra al club de las 9,000" },
-  "kings-despiden-a-doug-christie": { "tipo": "dato", "numero": "2-19", "etiqueta": "el peor arranque de la liga", "color": "#5A2D81", "kicker": "Sacramento Kings", "titulo": "Fuera Doug Christie; Woodson, interino" },
-  "suns-pelicans-traspaso-jalen-green-dejounte-murray": { "tipo": "vs", "a": "PHX", "b": "NOP", "colorA": "#1D1160", "colorB": "#0C2340", "kicker": "Traspaso", "titulo": "Murray a Phoenix, Green a Nueva Orleans" },
-  "nba-mexico-city-game-2026-nuggets-pacers": { "tipo": "vs", "a": "DEN", "b": "IND", "colorA": "#0E2240", "colorB": "#002D62", "kicker": "NBA Mexico City Game 2026", "titulo": "Jokić conquista la Arena CDMX", "pie": "Nuggets 114-102 Pacers" },
-  "capitanes-cdmx-g-league-2026-27": { "tipo": "dato", "numero": "10", "etiqueta": "años de Capitanes CDMX", "color": "#c8102e", "kicker": "NBA G League", "titulo": "Capitanes va por el título de la G League" },
-  "spurs-eliminan-a-mavericks-wembanyama-40-nba-cup": { "tipo": "vs", "a": "SAS", "b": "DAL", "colorA": "#6b6e70", "colorB": "#00538C", "kicker": "NBA Cup · Cuartos de final", "titulo": "Wembanyama mete 40 y los Spurs avanzan", "pie": "Spurs 129-122 Mavericks" },
-  "hawks-eliminan-a-76ers-lebron-nba-cup": { "tipo": "vs", "a": "PHI", "b": "ATL", "colorA": "#006BB6", "colorB": "#E03A3E", "kicker": "NBA Cup · Cuartos de final", "titulo": "Atlanta remonta y elimina a los 76ers", "pie": "Hawks 107-98 76ers" },
-  "real-madrid-gana-clasico-barca-euroliga": { "tipo": "vs", "a": "RMA", "b": "BAR", "colorA": "#3d3a6b", "colorB": "#a50044", "kicker": "Euroliga · Jornada 15", "titulo": "El Madrid se queda con el primer Clásico", "pie": "Real Madrid 89-77 Barça" },
-  "celtics-y-grizzlies-a-semifinales-nba-cup": { "tipo": "vs", "a": "BOS", "b": "MEM", "colorA": "#007A33", "colorB": "#5D76A9", "kicker": "NBA Cup · Semifinales", "titulo": "Celtics y Grizzlies completan el cuadro", "pie": "BOS 117-103 DET · MEM 102-88 POR" },
-  "lakers-vencen-a-thunder-doncic-reaves": { "tipo": "vs", "a": "LAL", "b": "OKC", "colorA": "#552583", "colorB": "#007AC1", "kicker": "NBA · Temporada regular", "titulo": "Los Lakers se cobran la revancha", "pie": "Lakers 117-113 Thunder" },
-  "timberwolves-vencen-a-clippers-kuminga": { "tipo": "dato", "numero": "6.4", "etiqueta": "segundos: la clavada de Kuminga", "color": "#0C2340", "kicker": "Timberwolves 105-104 Clippers", "titulo": "Minnesota vuelve a vencer a los Clippers" }
+  "nba-cup-2026-cuartos-de-final-guia": {
+    "tipo": "dato",
+    "numero": "8",
+    "etiqueta": "equipos van por la NBA Cup 2026",
+    "color": "#1d428a",
+    "kicker": "NBA Cup · Cuartos de final",
+    "titulo": "Arrancan los cuartos y habrá campeón nuevo",
+    "pie": "Final: 11 de diciembre, Indianápolis"
+  },
+  "wembanyama-vs-flagg-spurs-mavericks-nba-cup": {
+    "tipo": "vs",
+    "a": "SAS",
+    "b": "DAL",
+    "colorA": "#6b6e70",
+    "colorB": "#00538C",
+    "kicker": "NBA Cup · Cuartos de final",
+    "titulo": "Wembanyama contra Flagg",
+    "pie": "Viernes 4 dic · 20:30 CDMX"
+  },
+  "76ers-hawks-celtics-pistons-grizzlies-blazers-cuartos": {
+    "tipo": "vs",
+    "a": "PHI",
+    "b": "ATL",
+    "colorA": "#006BB6",
+    "colorB": "#E03A3E",
+    "kicker": "NBA Cup · Cuartos de final",
+    "titulo": "76ers-Hawks, Celtics-Pistons y Grizzlies-Blazers",
+    "pie": "Viernes 4 y sábado 5 de diciembre"
+  },
+  "luka-doncic-triple-doble-historico-45-puntos": {
+    "tipo": "dato",
+    "numero": "45",
+    "etiqueta": "puntos · 12 reb · 11 ast · 5+ robos",
+    "color": "#552583",
+    "kicker": "Lakers 129-123 Pelicans",
+    "titulo": "Luka hace historia con un triple-doble único"
+  },
+  "klay-thompson-supera-a-ray-allen-heat-wizards": {
+    "tipo": "dato",
+    "numero": "3°",
+    "etiqueta": "en triples de la historia de la NBA",
+    "color": "#98002E",
+    "kicker": "Heat 125-121 Wizards",
+    "titulo": "Klay Thompson supera a Ray Allen"
+  },
+  "james-harden-9000-asistencias-cavaliers-bulls": {
+    "tipo": "dato",
+    "numero": "9,000",
+    "etiqueta": "asistencias: Harden, el jugador número 11",
+    "color": "#860038",
+    "kicker": "Cavaliers 116-104 Bulls",
+    "titulo": "Harden entra al club de las 9,000"
+  },
+  "kings-despiden-a-doug-christie": {
+    "tipo": "dato",
+    "numero": "2-19",
+    "etiqueta": "el peor arranque de la liga",
+    "color": "#5A2D81",
+    "kicker": "Sacramento Kings",
+    "titulo": "Fuera Doug Christie; Woodson, interino"
+  },
+  "suns-pelicans-traspaso-jalen-green-dejounte-murray": {
+    "tipo": "vs",
+    "a": "PHX",
+    "b": "NOP",
+    "colorA": "#1D1160",
+    "colorB": "#0C2340",
+    "kicker": "Traspaso",
+    "titulo": "Murray a Phoenix, Green a Nueva Orleans"
+  },
+  "nba-mexico-city-game-2026-nuggets-pacers": {
+    "tipo": "vs",
+    "a": "DEN",
+    "b": "IND",
+    "colorA": "#0E2240",
+    "colorB": "#002D62",
+    "kicker": "NBA Mexico City Game 2026",
+    "titulo": "Jokić conquista la Arena CDMX",
+    "pie": "Nuggets 114-102 Pacers"
+  },
+  "capitanes-cdmx-g-league-2026-27": {
+    "tipo": "dato",
+    "numero": "10",
+    "etiqueta": "años de Capitanes CDMX",
+    "color": "#c8102e",
+    "kicker": "NBA G League",
+    "titulo": "Capitanes va por el título de la G League"
+  },
+  "spurs-eliminan-a-mavericks-wembanyama-40-nba-cup": {
+    "tipo": "vs",
+    "a": "SAS",
+    "b": "DAL",
+    "colorA": "#6b6e70",
+    "colorB": "#00538C",
+    "kicker": "NBA Cup · Cuartos de final",
+    "titulo": "Wembanyama mete 40 y los Spurs avanzan",
+    "pie": "Spurs 129-122 Mavericks"
+  },
+  "hawks-eliminan-a-76ers-lebron-nba-cup": {
+    "tipo": "vs",
+    "a": "PHI",
+    "b": "ATL",
+    "colorA": "#006BB6",
+    "colorB": "#E03A3E",
+    "kicker": "NBA Cup · Cuartos de final",
+    "titulo": "Atlanta remonta y elimina a los 76ers",
+    "pie": "Hawks 107-98 76ers"
+  },
+  "real-madrid-gana-clasico-barca-euroliga": {
+    "tipo": "vs",
+    "a": "RMA",
+    "b": "BAR",
+    "colorA": "#3d3a6b",
+    "colorB": "#a50044",
+    "kicker": "Euroliga · Jornada 15",
+    "titulo": "El Madrid se queda con el primer Clásico",
+    "pie": "Real Madrid 89-77 Barça"
+  },
+  "lakers-vencen-a-thunder-doncic-reaves": {
+    "tipo": "vs",
+    "a": "LAL",
+    "b": "OKC",
+    "colorA": "#552583",
+    "colorB": "#007AC1",
+    "kicker": "NBA · Temporada regular",
+    "titulo": "Los Lakers se cobran la revancha",
+    "pie": "Lakers 117-113 Thunder"
+  },
+  "timberwolves-vencen-a-clippers-kuminga": {
+    "tipo": "dato",
+    "numero": "6.4",
+    "etiqueta": "segundos: la clavada de Kuminga",
+    "color": "#0C2340",
+    "kicker": "Timberwolves 105-104 Clippers",
+    "titulo": "Minnesota vuelve a vencer a los Clippers"
+  },
+  "celtics-eliminan-a-pistons-nba-cup-semifinales": {
+    "tipo": "vs",
+    "a": "BOS",
+    "b": "DET",
+    "colorA": "#007A33",
+    "colorB": "#C8102E",
+    "kicker": "NBA Cup · Cuartos de final",
+    "titulo": "Tatum lleva a Boston a su primera semifinal",
+    "pie": "Celtics 117-103 Pistons"
+  },
+  "grizzlies-eliminan-a-blazers-cam-spencer-nba-cup": {
+    "tipo": "vs",
+    "a": "MEM",
+    "b": "POR",
+    "colorA": "#5D76A9",
+    "colorB": "#E03A3E",
+    "kicker": "NBA Cup · Cuartos de final",
+    "titulo": "Cam Spencer y Memphis sacan a Portland",
+    "pie": "Grizzlies 102-88 Trail Blazers"
+  },
+  "nba-cup-2026-semifinales-guia": {
+    "tipo": "dato",
+    "numero": "4",
+    "etiqueta": "equipos quedan en la NBA Cup 2026",
+    "color": "#1d428a",
+    "kicker": "NBA Cup · Semifinales",
+    "titulo": "Celtics-Hawks y Spurs-Grizzlies, el martes",
+    "pie": "Martes 8 dic · 18:00 y 20:30 CDMX"
+  },
+  "curry-47-puntos-regreso-warriors-pelicans": {
+    "tipo": "dato",
+    "numero": "47",
+    "etiqueta": "puntos de Curry en su regreso · 9 de 12 triples",
+    "color": "#1D428A",
+    "kicker": "Warriors 120-119 Pelicans",
+    "titulo": "Curry vuelve a lo grande"
+  },
+  "scottie-barnes-54-puntos-record-raptors-hornets": {
+    "tipo": "dato",
+    "numero": "54",
+    "etiqueta": "puntos: iguala el récord de los Raptors",
+    "color": "#CE1141",
+    "kicker": "Raptors 117-111 Hornets",
+    "titulo": "La noche histórica de Scottie Barnes"
+  },
+  "pacers-aplastan-al-heat-haliburton-33": {
+    "tipo": "vs",
+    "a": "IND",
+    "b": "MIA",
+    "colorA": "#002D62",
+    "colorB": "#98002E",
+    "kicker": "NBA · Lunes 7 de diciembre",
+    "titulo": "Haliburton y los Pacers arrasan al Heat",
+    "pie": "Pacers 138-110 Heat"
+  },
+  "soles-de-mexicali-campeon-lnbp-2026": {
+    "tipo": "dato",
+    "numero": "5",
+    "etiqueta": "títulos de Soles de Mexicali",
+    "color": "#e4002b",
+    "kicker": "Gran Final LNBP 2026",
+    "titulo": "Soles, campeón de la LNBP",
+    "pie": "Soles 77-76 Astros · Serie 4-2"
+  }
 }

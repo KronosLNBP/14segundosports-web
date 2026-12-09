@@ -7,7 +7,8 @@ autor: Redacción 14 Segundos
 categoria: NBA Cup
 destacado: true
 hora: "07:31"
-imagen: /img/portadas/hawks-eliminan-a-76ers-lebron-nba-cup.png
+imagen: https://images.pexels.com/photos/1752757/pexels-photo-1752757.jpeg?auto=compress&cs=tinysrgb&w=1260&h=709&fit=crop
+pie_imagen: "Foto ilustrativa: Pexels"
 fuente: NBA.com, CBS Sports, Bleacher Report, The Sporting News
 ---
 Los **Atlanta Hawks** son el primer semifinalista de la **NBA Cup 2026**. Vencieron **107-98 a los Philadelphia 76ers** el viernes 4 de diciembre en Atlanta, en el partido que abrió los cuartos de final.
