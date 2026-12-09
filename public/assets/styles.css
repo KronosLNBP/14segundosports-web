@@ -680,3 +680,176 @@ main:has(> .trabajemos:last-child) { padding-bottom: 0; }
 .anuncio { margin: 26px auto; text-align: center; min-height: 100px; }
 .anuncio-k { display: block; font: 600 10px var(--f-txt); letter-spacing: .2em; text-transform: uppercase; color: #6b6b74; margin-bottom: 6px; }
 .cuerpo .anuncio { margin: 28px 0; }
+
+/* =====================================================================
+   TEMA CLARO (estilo periódico deportivo, dic 2026): fondo blanco,
+   texto negro, cabeceras de sección en pestaña negra sobre filete,
+   acentos naranja 14 Segundos. Va al final para mandar sobre el tema
+   oscuro de arriba. Para volver al oscuro, borra este bloque.
+   ===================================================================== */
+:root {
+  --texto: #111111;
+  --gris: #6b6b72;
+  --linea: #e3e3e6;
+  --fondo: #ffffff;
+  --panel: #ffffff;
+  --panel-2: #f4f4f5;
+  --panel-3: #e7e7ea;
+  --negro: #111111;
+}
+body { background: #fff; color: var(--texto); }
+a:hover { color: var(--naranja); }
+
+/* Barra superior (marcadores) en negro, como la franja superior del periódico */
+.ticker { background: #111; border-bottom: 0; }
+.tk-nav { background: #111; }
+.score.compacto { background: #1c1c1f; border-right: 1px solid #000; color: #eee; }
+
+/* Encabezado blanco con filete negro grueso */
+.top { background: #fff; color: var(--negro); border-bottom: 4px solid var(--negro); box-shadow: 0 1px 0 var(--linea); }
+.logo, .logo:hover { color: var(--negro); }
+.top .logo-img { filter: brightness(0); }
+.lt small { color: var(--naranja); }
+.menu > a, .mm-btn { color: var(--negro); }
+.menu > a:hover, .menu > a.on, .mm-btn:hover, .mm-btn.on, .mm.abierto .mm-btn { color: var(--naranja); border-bottom-color: var(--naranja); }
+.menu > a[href="/picks/"] { color: var(--naranja); }
+.burger { color: var(--negro); }
+@media (max-width: 1180px) {
+  .menu { background: #fff; border-bottom: 4px solid var(--negro); box-shadow: 0 12px 24px rgba(0,0,0,.12); }
+  .menu > a, .mm-btn { border-bottom: 1px solid var(--linea); }
+}
+.mm-panel { background: #fff; color: var(--texto); border: 1px solid var(--linea); border-top: 3px solid var(--naranja); }
+.mm-accesos { border-right-color: var(--linea); }
+.mm-accesos a, .mm-liga { color: #333; }
+.mm-accesos a:hover { background: var(--panel-2); }
+.mm-grupos { background: #f7f7f8; }
+.mm-grupo h4 { color: var(--negro); }
+
+/* Cabeceras de sección: pestaña negra sobre filete */
+.sec-h { border-bottom: 2px solid var(--negro); padding-bottom: 0; margin-bottom: 16px; align-items: flex-end; }
+.sec-h h2, .barra .tit { display: inline-block; background: var(--negro); color: #fff; font-size: 20px; padding: 7px 16px 5px; line-height: 1; }
+.sec-h h2 small { color: #bbb; }
+.barra { border-bottom: 2px solid var(--negro); padding-bottom: 8px; }
+.mas { color: var(--naranja); padding-bottom: 6px; }
+.mini-t { color: var(--negro); border-bottom: 1px solid var(--linea); padding-bottom: 6px; }
+h3.sub { color: var(--negro); }
+
+/* Cabeceras de página */
+.cab { background: #fff; color: var(--negro); border-bottom: 4px solid var(--negro); }
+.cab p { color: #444; }
+.cab a { color: var(--naranja); }
+.liga-cab { background: linear-gradient(120deg, #fff 0%, color-mix(in srgb, var(--c) 16%, #fff) 100%); border-bottom: 4px solid var(--c); }
+.liga-cab .dep { color: var(--negro); opacity: .7; }
+
+/* Tarjetas y paneles: blanco con línea fina */
+.card, .score, .tabla, .hero-side, .lider-cat, .pick, .liga, .jug, .equipo, .cal, .hist, .pagina, .nota, .subnav a, .buscador input { background: #fff; color: var(--texto); border-color: var(--linea); }
+.card { border: 0; border-bottom: 1px solid var(--linea); border-radius: 0; padding-bottom: 6px; }
+.card .media { background: var(--panel-2); border-radius: 0; }
+.card h3, .card h3 a { color: var(--negro); }
+.card h3 a:hover { color: var(--naranja); }
+.card p, .card .meta, .meta { color: var(--gris); }
+.score, .tabla, .lider-cat, .liga, .jug, .equipo, .cal, .hist { border: 1px solid var(--linea); }
+.nota { border: 0; }
+.pagina { border: 0; }
+th { color: #fff; background: var(--negro); }
+th, td { border-bottom: 1px solid var(--linea); }
+tbody tr:nth-child(even) { background: #fafafa; }
+tbody tr:hover { background: rgba(255,107,0,.07); }
+.eq.gana .ab, .eq.gana .pts { color: var(--naranja); }
+.record div { background: var(--panel-2); border: 1px solid var(--linea); color: var(--negro); }
+.record span { color: var(--gris); }
+.record b { color: var(--naranja); }
+.equipo .av { background: var(--negro); }
+
+/* Chips y filtros */
+.chip, .subnav a { background: #fff; border: 1px solid #cfcfd4; color: #333; }
+.chip.on { background: var(--naranja); border-color: var(--naranja); color: #fff; }
+.chips-check .chip { background: var(--panel-2); color: #333; border-color: var(--linea); }
+.chips-check .chip::before { background: #fff; box-shadow: inset 0 0 0 2px #bdbdc4; }
+.chips-check .chip.on { background: var(--negro); border-color: var(--negro); color: #fff; }
+.sel select, .pill { background: #fff; color: var(--negro); border-color: #cfcfd4; }
+.btn-ghost { border-color: var(--negro); color: var(--negro); }
+.slide .btn-ghost, .promo .btn-ghost, .gal-promo .btn-ghost, .ag-hero .btn-ghost { border-color: #fff; color: #fff; }
+
+/* Mosaico: fotos con marco blanco y pie negro */
+.tile { border: 0; }
+.tile:hover { outline: 4px solid var(--naranja); outline-offset: -4px; }
+.tile-cap { background: rgba(17,17,17,.9); }
+.promo { background: var(--negro) !important; }
+
+/* Carrusel: se queda con foto y degradado oscuro (texto blanco sobre imagen) */
+.carrusel { border-bottom: 4px solid var(--negro); }
+.dot { background: #bdbdc4; box-shadow: none; }
+
+/* Dúos de paneles (marcador, dato, temas, resultados) */
+.duo > .sec + .sec { border-left: 1px solid var(--linea); box-shadow: none; }
+.num-xl, .num-xl span, .num-xxl, .num-l, .mx-ab, .mx-eq.gana .num-xl { color: var(--negro); }
+.mx-eq .num-xl { color: #b5b5bb; }
+.mx-eq.gana .mx-ab, .num-l small, .lt-n, .dato-k, .dato-e { color: var(--naranja); }
+.marcador-xl { background: #fff; border: 1px solid var(--linea); border-top: 4px solid var(--negro); }
+.dato-ico { background: var(--negro); border-color: var(--negro); color: var(--naranja); }
+.dato-d { color: #444; }
+.av-xl { background: var(--panel-2); border-color: var(--linea); }
+.lider-lista li { border-top: 1px solid var(--linea); box-shadow: none; }
+.temas li { border-bottom: 1px solid var(--linea); box-shadow: none; }
+.temas a { color: var(--negro); }
+.temas a:hover { color: var(--naranja); }
+.temas p { color: #555; }
+.anillo { background: conic-gradient(var(--naranja) calc(var(--p) * 1%), #e4e4e7 0); }
+.anillo::before { background: #fff; }
+.anillo b { color: var(--negro); }
+.res-duo, .pos-duo .tablas, .pos-duo { background: #fff; border: 1px solid var(--linea); }
+.res th { color: #fff; background: var(--negro); }
+.res + .res { border-left: 1px solid var(--linea); }
+
+/* Galería */
+.galeria { background: var(--panel-2); border: 1px solid var(--linea); }
+.gal-tabs { background: #fff; }
+.gal-tab { color: #333; border-bottom: 1px solid var(--linea); }
+.gal-tab b { background: var(--negro); }
+.gal-tab.on { background: var(--naranja); color: #fff; }
+.gal-promo { border-left-color: #fff; }
+
+/* Nota */
+.bajada { color: #444; }
+.cuerpo { color: #1f1f22; }
+.cuerpo blockquote { color: #444; border-left-color: var(--naranja); }
+.tabla-nota th, .tabla-nota td { border-color: var(--linea); }
+.compartir { border-top-color: var(--linea); }
+.compartir a { color: var(--negro); }
+.aviso18 { background: #fff4ec; border-color: #ffd2b0; color: #8a3b00; }
+.mayor18 { color: #c2410c; }
+.ej { background: #fff6d6; color: #7a5a00; }
+.vacio { color: var(--gris); }
+.buscador input { color: var(--texto); border: 1px solid #cfcfd4; }
+.siguenos { background: var(--panel-2); }
+
+/* Picks */
+.pick { border: 1px solid var(--linea); border-left: 4px solid var(--naranja); }
+.pick .tipo { background: var(--negro); }
+.pick h3 { color: #333; }
+.pk-pick { color: var(--negro); }
+.pk-eq i { background: var(--negro); border-color: var(--negro); }
+.pk-chips span { background: var(--panel-2); border-color: var(--linea); color: #333; }
+.pick.ganado .res { color: #15803d; } .pick.perdido .res { color: #b91c1c; } .pick.push .res, .hist .push .res { color: #555; }
+.aviso-demo { background: #fffbea; border-color: #f2c94c; color: #6b5300; }
+
+/* Agencia: el hero se queda como banda oscura; lo demás en claro */
+.uni { background: #fff; border: 1px solid var(--linea); }
+.uni:hover { background: var(--panel-2); }
+.uni-logo { background: var(--negro); border-color: var(--negro); }
+.uni .mas-ico, .acordeon .mas-ico { color: var(--negro); }
+.acordeon, .acordeon details { border-color: var(--linea); }
+.acordeon details p { color: #444; }
+.historia { border: 0; }
+.trabajemos { background: var(--panel-2); border-top: 4px solid var(--negro); }
+.franja-xl .franja-in span { -webkit-text-stroke: 2px #cfcfd4; }
+.trab-in p { color: #444; }
+.trab-in b { color: var(--negro); }
+.franja { border-color: var(--negro); }
+
+/* Pie: negro, como cierre de página */
+.pie { background: var(--negro); color: #ddd; border-top: 0; }
+.pie .logo, .pie .logo:hover { color: #fff; }
+
+.anuncio-k { color: #9a9aa2; }
