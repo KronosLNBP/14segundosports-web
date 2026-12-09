@@ -118,6 +118,24 @@
     "titulo": "El Madrid se queda con el primer Clásico",
     "pie": "Real Madrid 89-77 Barça"
   },
+  "lakers-vencen-a-thunder-doncic-reaves": {
+    "tipo": "vs",
+    "a": "LAL",
+    "b": "OKC",
+    "colorA": "#552583",
+    "colorB": "#007AC1",
+    "kicker": "NBA · Temporada regular",
+    "titulo": "Los Lakers se cobran la revancha",
+    "pie": "Lakers 117-113 Thunder"
+  },
+  "timberwolves-vencen-a-clippers-kuminga": {
+    "tipo": "dato",
+    "numero": "6.4",
+    "etiqueta": "segundos: la clavada de Kuminga",
+    "color": "#0C2340",
+    "kicker": "Timberwolves 105-104 Clippers",
+    "titulo": "Minnesota vuelve a vencer a los Clippers"
+  },
   "celtics-eliminan-a-pistons-nba-cup-semifinales": {
     "tipo": "vs",
     "a": "BOS",
