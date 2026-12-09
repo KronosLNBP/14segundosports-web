@@ -199,5 +199,57 @@
     "kicker": "Gran Final LNBP 2026",
     "titulo": "Soles, campeón de la LNBP",
     "pie": "Soles 77-76 Astros · Serie 4-2"
+  },
+  "arranca-fiba-open-3x3-mexico-2026": {
+    "tipo": "dato",
+    "numero": "91",
+    "etiqueta": "equipos en la sede de Cancún",
+    "color": "#7a3cff",
+    "kicker": "FIBA Open 3x3 México",
+    "titulo": "Arranca el circuito nacional 2026"
+  },
+  "fiba-open-3x3-puebla-tec-228-equipos": {
+    "tipo": "dato",
+    "numero": "228",
+    "etiqueta": "equipos en el clasificatorio de Puebla",
+    "color": "#7a3cff",
+    "kicker": "FIBA Open 3x3 México",
+    "titulo": "Puebla, rumbo a Oaxtepec"
+  },
+  "final-nacional-fiba-open-3x3-oaxtepec-836-equipos": {
+    "tipo": "dato",
+    "numero": "836",
+    "etiqueta": "equipos en la Final Nacional",
+    "color": "#7a3cff",
+    "kicker": "FIBA Open 3x3 México",
+    "titulo": "Oaxtepec, capital del 3x3"
+  },
+  "letonia-y-estados-unidos-campeones-mundial-3x3-varsovia": {
+    "tipo": "vs",
+    "a": "LAT",
+    "b": "USA",
+    "colorA": "#9e3039",
+    "colorB": "#1d428a",
+    "kicker": "Copa del Mundo FIBA 3x3",
+    "titulo": "Letonia y Estados Unidos, campeones",
+    "pie": "Varsovia, 1 al 7 de junio"
+  },
+  "mexico-3x3-centroamericanos-santo-domingo-2026": {
+    "tipo": "dato",
+    "numero": "18-15",
+    "etiqueta": "México cae en cuartos (femenil)",
+    "color": "#006847",
+    "kicker": "Santo Domingo 2026 · 3x3",
+    "titulo": "México se queda sin medalla"
+  },
+  "mexico-cuartos-americup-3x3-2026-san-salvador": {
+    "tipo": "vs",
+    "a": "MEX",
+    "b": "USA",
+    "colorA": "#006847",
+    "colorB": "#1d428a",
+    "kicker": "FIBA 3x3 AmeriCup 2026",
+    "titulo": "México, hasta cuartos de final",
+    "pie": "Estados Unidos 21-16 México"
   }
 }

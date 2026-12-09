@@ -1,7 +1,7 @@
 ---
 titulo: "Abejas de León vence a Panteras en tiempo extra y empata la semifinal"
 fecha: 2026-05-10
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Abejas ganó 88-85 en el Hermanos Carreón después de un tiempo extra y forzó un tercer juego en León."
 autor: Redacción 14 Segundos
 categoria: Playoffs LNBP Femenil

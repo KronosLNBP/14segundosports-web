@@ -1,7 +1,7 @@
 ---
 titulo: "Panteras llega a 12 victorias sin derrota tras vencer a Abejas de León"
 fecha: 2026-04-17
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las campeonas superaron 85-55 a Abejas, con 19 puntos de Kaleena Lewis, y mantienen su arranque perfecto en la temporada 2026."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

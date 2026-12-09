@@ -1,7 +1,7 @@
 ---
 titulo: "CorreBasket suma a Jannon Otto, seleccionada de Uganda"
 fecha: 2026-03-04
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La alera de 1.86 metros llega desde la liga española y ya conoce la LNBP Femenil."
 autor: Redacción 14 Segundos
 categoria: Movimientos

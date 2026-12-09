@@ -1,7 +1,7 @@
 ---
 titulo: "Charity Harris, bicampeona de Centrobasket, refuerza a El Calor"
 fecha: 2026-03-02
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La base estadounidense-puertorriqueña es la incorporación número 12 de las cancunenses para 2026."
 autor: Redacción 14 Segundos
 categoria: Movimientos

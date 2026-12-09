@@ -1,7 +1,7 @@
 ---
 titulo: "Adelitas domina el clásico ante Fuerza Regia y suma 11 victorias seguidas"
 fecha: 2026-04-23
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Chihuahua ganó 93-81 en el MBA con 25 puntos de Sydney Wallace y un triple-doble de Yvonne Turner, y cortó la racha de ocho triunfos de las regias."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

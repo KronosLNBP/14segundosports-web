@@ -1,7 +1,7 @@
 ---
 titulo: "Zaay Green firma 35 puntos y Adelitas barre a Santas en casa"
 fecha: 2026-03-23
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Chihuahua aplastó 91-56 a Santas del Potosí en el Gimnasio Manuel Bernardo Aguirre y emparejó su récord en 2-2."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

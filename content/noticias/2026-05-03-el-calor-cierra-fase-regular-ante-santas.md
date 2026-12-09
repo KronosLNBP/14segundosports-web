@@ -1,7 +1,7 @@
 ---
 titulo: "El Calor de Cancún cierra la fase regular con paliza a Santas del Potosí"
 fecha: 2026-05-03
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las cancunenses ganaron 80-61 en el Poliforum, dividieron la serie con las potosinas y llegan a los playoffs con 17 puntos de Shae Kelley."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

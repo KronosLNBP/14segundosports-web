@@ -1,7 +1,7 @@
 ---
 titulo: "Danielle Rainey llega a El Calor de Cancún con experiencia europea"
 fecha: 2026-02-23
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La escolta estadounidense de 27 años, con paso por Serbia, Finlandia y Turquía, es la novena refuerzo del equipo."
 autor: Redacción 14 Segundos
 categoria: Movimientos

@@ -1,7 +1,7 @@
 ---
 titulo: "Adelitas completa la barrida en Irapuato; Freseras apunta a la serie clave ante Correcaminos"
 fecha: 2026-04-19
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Chihuahua ganó 85-61 en el Inforum gracias a un segundo cuarto de 26-7; Freseras se juega ahora la pelea por playoffs ante Correcaminos."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

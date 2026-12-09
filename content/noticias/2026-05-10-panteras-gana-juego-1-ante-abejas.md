@@ -1,7 +1,7 @@
 ---
 titulo: "Panteras pasa por encima de Abejas en el arranque de la semifinal"
 fecha: 2026-05-10
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las campeonas vencieron 98-68 a Abejas de León en el Hermanos Carreón, con 20 puntos de Kaleena Lewis y un doble-doble de Feyonda Fitzgerald."
 autor: Redacción 14 Segundos
 categoria: Playoffs LNBP Femenil

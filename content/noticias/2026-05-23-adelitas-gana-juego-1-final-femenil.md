@@ -1,7 +1,7 @@
 ---
 titulo: "Adelitas pega primero en Aguascalientes y toma ventaja en la Final Femenil"
 fecha: 2026-05-23
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Chihuahua venció 90-87 a Panteras en el primer juego de la Gran Final de la LNBP Femenil, tras un arranque arrollador de 29-10."
 autor: Redacción 14 Segundos
 categoria: Final LNBP Femenil

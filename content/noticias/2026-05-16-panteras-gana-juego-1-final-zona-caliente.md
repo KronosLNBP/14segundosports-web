@@ -1,7 +1,7 @@
 ---
 titulo: "Panteras golea a El Calor de Cancún en el arranque de la final de la Zona Caliente"
 fecha: 2026-05-16
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Aguascalientes ganó 103-83 en el Hermanos Carreón con 22 puntos de Kaleena Lewis y quedó a un triunfo de la Gran Final."
 autor: Redacción 14 Segundos
 categoria: Playoffs LNBP Femenil

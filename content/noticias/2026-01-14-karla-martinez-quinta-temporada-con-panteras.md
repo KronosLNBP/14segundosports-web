@@ -1,7 +1,7 @@
 ---
 titulo: "Karla Martínez seguirá con Panteras por quinta temporada"
 fecha: 2026-01-14
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La alera zacatecana, seleccionada mexicana y medallista de plata en Centrobasket 2022, repite con las campeonas."
 autor: Redacción 14 Segundos
 categoria: Movimientos

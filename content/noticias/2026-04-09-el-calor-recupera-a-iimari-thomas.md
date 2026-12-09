@@ -1,7 +1,7 @@
 ---
 titulo: "El Calor de Cancún recupera a Iimar'I Thomas, su mejor anotadora de 2025"
 fecha: 2026-04-09
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La ala-pívot estadounidense vuelve a Cancún para la segunda mitad de la temporada de la LNBP Femenil tras promediar 15.1 puntos el año pasado."
 autor: Redacción 14 Segundos
 categoria: Movimientos

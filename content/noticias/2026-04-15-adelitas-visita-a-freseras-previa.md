@@ -1,7 +1,7 @@
 ---
 titulo: "Adelitas visita a Freseras en Irapuato con ocho triunfos al hilo"
 fecha: 2026-04-15
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Chihuahua, segunda con 8-2 y la mejor defensa de la liga, juega las jornadas 11 y 12 en el Inforum ante Freseras (2-8)."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

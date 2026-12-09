@@ -1,7 +1,7 @@
 ---
 titulo: "Panteras arrancará la defensa del título recibiendo a Adelitas"
 fecha: 2026-02-17
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las campeonas presentaron su calendario 2026: abren el 13 y 14 de marzo en el Auditorio Hermanos Carreón."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

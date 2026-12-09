@@ -1,7 +1,7 @@
 ---
 titulo: "Panteras barre a Santas del Potosí y llega a 8-0"
 fecha: 2026-04-05
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las campeonas ganaron 102-66 el segundo juego de la serie en el Hermanos Carreón, con 18 puntos de Roxanna Barahman."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

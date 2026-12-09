@@ -1,7 +1,7 @@
 ---
 titulo: "Kwanza Murray, anotadora prolífica, jugará con Adelitas en 2026"
 fecha: 2026-03-05
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La guardia estadounidense promedió 35.6 puntos en Arabia Saudita y se suma al plantel de Chihuahua."
 autor: Redacción 14 Segundos
 categoria: Movimientos

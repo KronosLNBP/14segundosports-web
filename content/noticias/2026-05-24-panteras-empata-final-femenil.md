@@ -1,7 +1,7 @@
 ---
 titulo: "Panteras responde en casa y empata 1-1 la Final de la LNBP Femenil"
 fecha: 2026-05-24
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las campeonas vencieron 75-70 a Adelitas de Chihuahua en el Gimnasio Hermanos Carreón, con 22 puntos de Kaleena Lewis."
 autor: Redacción 14 Segundos
 categoria: Final LNBP Femenil

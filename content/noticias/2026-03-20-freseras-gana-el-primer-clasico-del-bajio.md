@@ -1,7 +1,7 @@
 ---
 titulo: "Freseras pega primero en el Clásico del Bajío ante Abejas"
 fecha: 2026-03-20
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las irapuatenses vencieron 94-76 a Abejas de León en el Módulo COMUDAJ y tomaron ventaja en la serie."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

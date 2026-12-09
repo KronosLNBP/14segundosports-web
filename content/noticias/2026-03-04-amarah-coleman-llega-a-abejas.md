@@ -1,7 +1,7 @@
 ---
 titulo: "Abejas de León Femenil incorpora a la guardia Amarah Coleman"
 fecha: 2026-03-04
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Exjugadora de DePaul y elegida en el Draft de la WNBA 2018 por Chicago Sky, llega con experiencia internacional."
 autor: Redacción 14 Segundos
 categoria: Movimientos

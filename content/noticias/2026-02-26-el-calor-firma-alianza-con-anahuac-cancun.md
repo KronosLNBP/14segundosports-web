@@ -1,7 +1,7 @@
 ---
 titulo: "El Calor de Cancún firma alianza académica con la Anáhuac Cancún"
 fecha: 2026-02-26
-liga: lnbp
+liga: lnbp-femenil
 resumen: "El convenio abre puertas a prácticas, servicio social, becas y uso de instalaciones universitarias."
 autor: Redacción 14 Segundos
 categoria: Comunidad

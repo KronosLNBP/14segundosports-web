@@ -1,7 +1,7 @@
 ---
 titulo: "Panteras aplasta a Correbasket UAT y se mantiene perfecta con 9-0"
 fecha: 2026-04-10
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las campeonas ganaron 84-50 en Tamaulipas con 22 puntos y seis triples de Caroline Littlefield, elegida la MVP del partido."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

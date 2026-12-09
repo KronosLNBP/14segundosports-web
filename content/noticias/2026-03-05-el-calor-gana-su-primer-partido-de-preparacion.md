@@ -1,7 +1,7 @@
 ---
 titulo: "El Calor de Cancún gana su primer ensayo de pretemporada"
 fecha: 2026-03-05
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las cancunenses vencieron 64-37 a la selección femenil de la Universidad Modelo en el Poliforum Cancún."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

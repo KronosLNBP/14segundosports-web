@@ -1,7 +1,7 @@
 ---
 titulo: "Adelitas despacha a Fuerza Regia y llega a su quinta final consecutiva"
 fecha: 2026-05-20
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Chihuahua ganó 89-76 el tercer juego de la Final de Zona en el MBA, cerró la serie 2-1 y enfrentará a Panteras de Aguascalientes por el título."
 autor: Redacción 14 Segundos
 categoria: Playoffs LNBP Femenil

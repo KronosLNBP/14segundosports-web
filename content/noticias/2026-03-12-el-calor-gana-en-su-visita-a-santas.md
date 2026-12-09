@@ -1,7 +1,7 @@
 ---
 titulo: "El Calor de Cancún abre la temporada con triunfo en San Luis Potosí"
 fecha: 2026-03-12
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las cancunenses remontaron para ganar 86-63 a Santas del Potosí, con 18 puntos de Danielle Rainey."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

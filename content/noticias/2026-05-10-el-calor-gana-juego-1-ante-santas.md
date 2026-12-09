@@ -1,7 +1,7 @@
 ---
 titulo: "El Calor de Cancún remonta a Santas del Potosí en el arranque de playoffs"
 fecha: 2026-05-10
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las cancunenses ganaron 80-74 en el Poliforum tras ir abajo casi todo el partido, con 22 puntos de Jerkaila Jordan y 21 de Iimar'I Thomas."
 autor: Redacción 14 Segundos
 categoria: Playoffs LNBP Femenil

@@ -1,7 +1,7 @@
 ---
 titulo: "Steinberga firma 37 puntos y Adelitas fuerza el tercer juego ante Fuerza Regia"
 fecha: 2026-05-18
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Chihuahua ganó 94-91 en la Arena Mobil en un duelo con 30 cambios de ventaja y empató 1-1 la Final de Zona de la LNBP Femenil."
 autor: Redacción 14 Segundos
 categoria: Playoffs LNBP Femenil

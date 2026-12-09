@@ -1,7 +1,7 @@
 ---
 titulo: "Panteras busca en Cancún un récord histórico de 13 triunfos sin derrota"
 fecha: 2026-04-22
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las campeonas igualaron la marca de 12 victorias invictas de Adelitas y visitan a El Calor de Cancún con la mira en superarla."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

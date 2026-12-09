@@ -1,7 +1,7 @@
 ---
 titulo: "Panteras golea a Abejas de León y llega a 11-0, nuevo récord de la franquicia"
 fecha: 2026-04-16
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las campeonas ganaron 110-65 en Aguascalientes con 18 puntos y 8 rebotes de Esmery Martínez y un doble-doble de Dyaisha Fair."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

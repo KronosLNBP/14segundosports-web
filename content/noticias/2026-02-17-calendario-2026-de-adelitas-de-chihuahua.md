@@ -1,7 +1,7 @@
 ---
 titulo: "Adelitas abrirá su quinta temporada en Aguascalientes"
 fecha: 2026-02-17
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Chihuahua debuta el 13 de marzo ante Panteras y jugará en casa en el Gimnasio Manuel Bernardo Aguirre."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

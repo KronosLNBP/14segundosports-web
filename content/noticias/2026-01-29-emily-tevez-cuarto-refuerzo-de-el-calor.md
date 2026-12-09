@@ -1,7 +1,7 @@
 ---
 titulo: "La salvadoreña Emily Tevez se suma a El Calor de Cancún"
 fecha: 2026-01-29
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La alera, con amplia trayectoria en Centroamérica, es la cuarta incorporación del equipo para 2026."
 autor: Redacción 14 Segundos
 categoria: Movimientos

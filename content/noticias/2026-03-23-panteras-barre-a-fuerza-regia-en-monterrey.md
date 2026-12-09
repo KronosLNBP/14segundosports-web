@@ -1,7 +1,7 @@
 ---
 titulo: "Panteras barre a Fuerza Regia en la Arena Mobil y llega a 4-0"
 fecha: 2026-03-23
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las campeonas ganaron 94-75 en Monterrey con 25 puntos de Kaleena Lewis y siguen perfectas en la LNBP Femenil."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

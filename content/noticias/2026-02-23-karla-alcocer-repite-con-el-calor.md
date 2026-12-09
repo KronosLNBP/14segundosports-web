@@ -1,7 +1,7 @@
 ---
 titulo: "La chetumaleña Karla Alcocer repite con El Calor de Cancún"
 fecha: 2026-02-23
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La base quintanarroense, primera mujer de Chetumal en jugar como profesional, es la refuerzo número 11."
 autor: Redacción 14 Segundos
 categoria: Movimientos

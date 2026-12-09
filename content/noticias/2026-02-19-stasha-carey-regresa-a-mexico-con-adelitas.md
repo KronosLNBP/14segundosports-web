@@ -1,7 +1,7 @@
 ---
 titulo: "Stasha Carey regresa a México para jugar con Adelitas"
 fecha: 2026-02-19
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La ala-pívot estadounidense, que impuso récords con Rojas de Veracruz, firma con Chihuahua para 2026."
 autor: Redacción 14 Segundos
 categoria: Movimientos

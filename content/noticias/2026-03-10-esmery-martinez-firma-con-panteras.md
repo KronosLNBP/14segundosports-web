@@ -1,7 +1,7 @@
 ---
 titulo: "Panteras ficha a la dominicana Esmery Martínez, ex New York Liberty"
 fecha: 2026-03-10
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La ala-pívot de 25 años, primera nacida en República Dominicana en jugar en la WNBA, busca el bicampeonato con Aguascalientes."
 autor: Redacción 14 Segundos
 categoria: Movimientos

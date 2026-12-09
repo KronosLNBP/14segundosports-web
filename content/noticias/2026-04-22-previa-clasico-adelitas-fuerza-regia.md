@@ -1,7 +1,7 @@
 ---
 titulo: "Adelitas y Fuerza Regia renuevan el clásico de la LNBP Femenil en el MBA"
 fecha: 2026-04-22
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Chihuahua y Monterrey llegan empatadas con marca de 10-2 y en racha a una serie de dos juegos que puede definir los primeros lugares."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

@@ -1,7 +1,7 @@
 ---
 titulo: "Kaleena Lewis anota 32 y Panteras llega a 10-0 tras barrer a Correbasket"
 fecha: 2026-04-11
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las campeonas ganaron 84-78 en casa de Correbasket UAT y mantienen el paso perfecto en la LNBP Femenil 2026."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

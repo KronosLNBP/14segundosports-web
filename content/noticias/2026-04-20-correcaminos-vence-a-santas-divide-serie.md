@@ -1,7 +1,7 @@
 ---
 titulo: "Correcaminos le gana a Santas del Potosí y divide la serie en el Miguel Barragán"
 fecha: 2026-04-20
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las universitarias de Tamaulipas se impusieron 72-68 en San Luis Potosí; Dorie Harrison y Jillian Hollingshead anotaron 22 puntos por bando."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

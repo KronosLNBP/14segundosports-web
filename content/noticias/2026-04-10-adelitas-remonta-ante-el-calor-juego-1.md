@@ -1,7 +1,7 @@
 ---
 titulo: "Adelitas remonta en Cancún y gana un duelo intenso ante El Calor"
 fecha: 2026-04-10
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Chihuahua se repuso de un primer cuarto adverso de 31-23 y venció 80-77 a El Calor de Cancún Femenil en el Poliforum, con 20 puntos de Zaay Green."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

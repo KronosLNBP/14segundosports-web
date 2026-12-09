@@ -1,7 +1,7 @@
 ---
 titulo: "Fuerza Regia remonta ante Correcaminos y queda a un paso de la final de zona"
 fecha: 2026-05-10
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las regias vencieron 109-90 a Correcaminos UAT en la Arena Mobil, con 25 puntos de su capitana Delicia Washington, y tomaron ventaja de 1-0."
 autor: Redacción 14 Segundos
 categoria: Playoffs LNBP Femenil

@@ -1,7 +1,7 @@
 ---
 titulo: "La pívot jalisciense Maritza Espinoza se une a El Calor de Cancún"
 fecha: 2026-02-13
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La experimentada mexicana de 1.96 metros, exjugadora de Panteras, es el séptimo refuerzo del equipo."
 autor: Redacción 14 Segundos
 categoria: Movimientos

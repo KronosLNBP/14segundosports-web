@@ -1,7 +1,7 @@
 ---
 titulo: "La seleccionada mexicana Hazel Ramírez se une a CorreBasket"
 fecha: 2026-03-04
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La base, campeona de la LMBPF en 2023, es la primera mexicana que firma el equipo de la UAT para 2026."
 autor: Redacción 14 Segundos
 categoria: Movimientos

@@ -1,7 +1,7 @@
 ---
 titulo: "Fuerza Regia Femenil pega primero en la Final de Zona ante Adelitas"
 fecha: 2026-05-16
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Monterrey venció 81-76 a Chihuahua en la Arena Mobil, con 22 puntos de Morgan Green y un doble-doble de Delicia Washington."
 autor: Redacción 14 Segundos
 categoria: Playoffs LNBP Femenil

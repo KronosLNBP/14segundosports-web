@@ -1,7 +1,7 @@
 ---
 titulo: "Adelitas busca reaccionar en su primera serie en casa ante Santas"
 fecha: 2026-03-20
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Tras un inédito 0-2, Chihuahua recibe a Santas del Potosí en el Gimnasio Manuel Bernardo Aguirre el 21 y 22 de marzo."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

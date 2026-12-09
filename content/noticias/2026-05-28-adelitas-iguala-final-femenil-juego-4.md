@@ -1,7 +1,7 @@
 ---
 titulo: "Adelitas resiste en el MBA y manda la Final Femenil a un quinto juego"
 fecha: 2026-05-28
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Chihuahua venció 86-82 a Panteras de Aguascalientes, igualó la serie 2-2 y obligó a un juego decisivo en el Auditorio Hermanos Carreón."
 autor: Redacción 14 Segundos
 categoria: Final LNBP Femenil

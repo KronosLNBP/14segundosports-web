@@ -1,7 +1,7 @@
 ---
 titulo: "La michoacana Karina Ortiz repite con Adelitas"
 fecha: 2026-02-27
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La pívot mexicana vuelve a Chihuahua para su segunda temporada en la LNBP Femenil."
 autor: Redacción 14 Segundos
 categoria: Movimientos

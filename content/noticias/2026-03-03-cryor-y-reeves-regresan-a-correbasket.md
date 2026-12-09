@@ -1,7 +1,7 @@
 ---
 titulo: "Ciani Cryor y Brittany Reeves vuelven a CorreBasket"
 fecha: 2026-03-03
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las dos jugadoras que llevaron al equipo a sus primeros playoffs repiten en Ciudad Victoria para 2026."
 autor: Redacción 14 Segundos
 categoria: Movimientos

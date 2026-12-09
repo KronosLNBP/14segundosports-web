@@ -1,7 +1,7 @@
 ---
 titulo: "Santas del Potosí abre con triunfo su serie ante Correcaminos"
 fecha: 2026-04-17
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las potosinas ganaron 76-66 en el Auditorio Miguel Barragán con un doble-doble de Jillian Hollingshead, elegida la mejor jugadora del partido."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

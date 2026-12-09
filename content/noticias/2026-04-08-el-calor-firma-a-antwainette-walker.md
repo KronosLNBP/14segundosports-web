@@ -1,7 +1,7 @@
 ---
 titulo: "El Calor de Cancún suma a Antwainette Walker, goleadora de Eastern Kentucky"
 fecha: 2026-04-08
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La estadounidense, campeona de liga y copa en Bielorrusia con BK Gorizont, llega como refuerzo para la temporada 2026 de la LNBP Femenil."
 autor: Redacción 14 Segundos
 categoria: Movimientos

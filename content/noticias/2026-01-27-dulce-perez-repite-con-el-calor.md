@@ -1,7 +1,7 @@
 ---
 titulo: "La cancunense Dulce Pérez renueva con El Calor"
 fecha: 2026-01-27
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La base, que debutó como profesional en 2025, es la tercera confirmada del equipo para la nueva temporada."
 autor: Redacción 14 Segundos
 categoria: Movimientos

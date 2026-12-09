@@ -1,7 +1,7 @@
 ---
 titulo: "Adelitas se despide de la fase regular con triunfo sobre las líderes Panteras"
 fecha: 2026-05-07
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Chihuahua venció 84-72 a Panteras de Aguascalientes en el MBA y terminó la temporada regular en tercer lugar con marca de 12-4."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

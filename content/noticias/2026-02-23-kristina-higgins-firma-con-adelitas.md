@@ -1,7 +1,7 @@
 ---
 titulo: "Kristina Higgins, ex Baylor, debutará en México con Adelitas"
 fecha: 2026-02-23
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La pívot estadounidense de 1.96 metros llega desde el Maccabi Haifa para la LNBP Femenil 2026."
 autor: Redacción 14 Segundos
 categoria: Movimientos

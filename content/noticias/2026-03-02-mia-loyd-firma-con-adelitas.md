@@ -1,7 +1,7 @@
 ---
 titulo: "Mia Loyd llega a Adelitas en su primera aventura en México"
 fecha: 2026-03-02
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La alera estadounidense, MVP de la liga finlandesa, refuerza a Chihuahua para la LNBP Femenil 2026."
 autor: Redacción 14 Segundos
 categoria: Movimientos

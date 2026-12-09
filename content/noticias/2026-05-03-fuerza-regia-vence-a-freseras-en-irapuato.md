@@ -1,7 +1,7 @@
 ---
 titulo: "Fuerza Regia Femenil se impone a Freseras en el Inforum"
 fecha: 2026-05-03
-liga: lnbp
+liga: lnbp-femenil
 resumen: "Las regias ganaron 78-62 en Irapuato en el primer duelo de la última serie de la fase regular; Batabe Zempare encabezó a las locales con 14 puntos."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil

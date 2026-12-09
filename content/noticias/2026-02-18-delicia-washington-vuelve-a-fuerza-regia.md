@@ -1,7 +1,7 @@
 ---
 titulo: "Delicia Washington, MVP de la final 2024, regresa a Fuerza Regia"
 fecha: 2026-02-18
-liga: lnbp
+liga: lnbp-femenil
 resumen: "La guardia, líder anotadora del AfroBasket 2025 con Sudán del Sur, vuelve a las regias para la temporada 2026."
 autor: Redacción 14 Segundos
 categoria: Movimientos
