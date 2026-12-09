@@ -77,17 +77,6 @@
     "picks": false
   },
   {
-    "id": "puebleadas",
-    "nombre": "Puebleadas",
-    "nombreLargo": "Puebleadas (Pinotepa y más)",
-    "abrev": "PUE",
-    "deporte": "Básquetbol",
-    "seccion": "basquetbol",
-    "grupo": "México",
-    "color": "#b45309",
-    "picks": false
-  },
-  {
     "id": "nba",
     "nombre": "NBA",
     "nombreLargo": "National Basketball Association",
