@@ -251,5 +251,95 @@
     "kicker": "FIBA 3x3 AmeriCup 2026",
     "titulo": "México, hasta cuartos de final",
     "pie": "Estados Unidos 21-16 México"
+  },
+  "ball-so-hard-campeon-fiba-open-3x3-puebla": {
+    "tipo": "dato",
+    "numero": "9-7",
+    "etiqueta": "final Élite varonil",
+    "color": "#7a3cff",
+    "kicker": "FIBA Open 3x3 · Puebla",
+    "titulo": "Ball So Hard, campeón invicto"
+  },
+  "nacional-ademeba-3x3-leon-2026": {
+    "tipo": "dato",
+    "numero": "500+",
+    "etiqueta": "equipos en León",
+    "color": "#7a3cff",
+    "kicker": "Nacional ADEMEBA 3x3",
+    "titulo": "León, capital del 3x3",
+    "pie": "23 al 26 de abril"
+  },
+  "olimpiada-nacional-conade-3x3-puebla-2026": {
+    "tipo": "dato",
+    "numero": "288",
+    "etiqueta": "atletas de 32 estados y el IMSS",
+    "color": "#7a3cff",
+    "kicker": "Olimpiada Nacional CONADE · 3x3",
+    "titulo": "Guanajuato, doble oro en Puebla"
+  },
+  "campeones-juveniles-final-nacional-fiba-open-3x3-oaxtepec": {
+    "tipo": "texto",
+    "color": "#7a3cff",
+    "kicker": "FIBA Open 3x3 · Final Nacional",
+    "titulo": "Campeones juveniles en Oaxtepec",
+    "pie": "Guanajuato, Tamaulipas y Morelos"
+  },
+  "anuies-3x3-borregos-toluca-uanl-campeones": {
+    "tipo": "texto",
+    "color": "#7a3cff",
+    "kicker": "Nacionales ANUIES 2026 · 3x3",
+    "titulo": "Borregos Toluca y UANL, campeones",
+    "pie": "Femenil y varonil"
+  },
+  "ball-so-hard-top-10-lite-quest-kayseri": {
+    "tipo": "dato",
+    "numero": "Top 10",
+    "etiqueta": "en el Lite Quest de Kayseri",
+    "color": "#7a3cff",
+    "kicker": "FIBA 3x3 · Ball So Hard",
+    "titulo": "Puebla en el circuito internacional"
+  },
+  "hoop-it-up-3x3-puebla-jaguares-cdmx": {
+    "tipo": "dato",
+    "numero": "15-13",
+    "etiqueta": "final Élite en tiempo extra",
+    "color": "#7a3cff",
+    "kicker": "Hoop It Up 3x3 · Puebla",
+    "titulo": "Jaguares CDMX se corona"
+  },
+  "mexico-semifinal-americas-series-3x3-u17-el-salvador": {
+    "tipo": "vs",
+    "a": "ARG",
+    "b": "MEX",
+    "colorA": "#6cace4",
+    "colorB": "#006847",
+    "kicker": "Americas Series 3x3 Sub-17",
+    "titulo": "México, semifinalista",
+    "pie": "Argentina 17-13 México"
+  },
+  "mexico-femenil-americup-3x3-2026-san-salvador": {
+    "tipo": "dato",
+    "numero": "10°",
+    "etiqueta": "lugar de México femenil",
+    "color": "#006847",
+    "kicker": "FIBA 3x3 AmeriCup 2026",
+    "titulo": "Dos derrotas por la mínima",
+    "pie": "15-13 vs Chile · 18-17 vs Cuba"
+  },
+  "mexico-3x3-femenil-dakar-2026-juegos-olimpicos-juventud": {
+    "tipo": "dato",
+    "numero": "10°",
+    "etiqueta": "lugar de México femenil",
+    "color": "#006847",
+    "kicker": "Juegos Olímpicos de la Juventud Dakar 2026",
+    "titulo": "México, fuera en grupos"
+  },
+  "torneo-3x3-elite-aguascalientes-jassitos": {
+    "tipo": "dato",
+    "numero": "13-7",
+    "etiqueta": "final Libre",
+    "color": "#7a3cff",
+    "kicker": "Torneo 3x3 Elite · Aguascalientes",
+    "titulo": "Jassitos, campeón"
   }
 }
