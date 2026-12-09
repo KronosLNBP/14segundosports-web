@@ -13,8 +13,9 @@
       "pick": "Pistons +4",
       "momio": "-110",
       "unidades": 1,
-      "resultado": "pendiente",
-      "analisis": "Detroit fue primero del Este en la fase de grupos y juega en casa. La línea abrió en +2.5 y se movió a +4 por la duda sobre Cade Cunningham; con esos puntos extra nos quedamos con los Pistons. Boston va 8-10 contra la línea cuando es favorito por 2.5 o más esta temporada."
+      "resultado": "perdido",
+      "analisis": "Detroit fue primero del Este en la fase de grupos y juega en casa. La línea abrió en +2.5 y se movió a +4 por la duda sobre Cade Cunningham; con esos puntos extra nos quedamos con los Pistons. Boston va 8-10 contra la línea cuando es favorito por 2.5 o más esta temporada.",
+      "final": "Final: Celtics 117-103 Pistons."
     },
     {
       "id": "2026-12-05-mem-por",
@@ -27,8 +28,9 @@
       "pick": "Grizzlies +4.5",
       "momio": "-105",
       "unidades": 0.5,
-      "resultado": "pendiente",
-      "analisis": "Memphis es de los mejores visitantes de la liga (10-3 de visita y 10-2 contra la línea fuera de casa). Llega con tres derrotas seguidas y anotando poco, por eso va con media unidad: confiamos en que se mantenga cerca, no en que gane."
+      "resultado": "ganado",
+      "analisis": "Memphis es de los mejores visitantes de la liga (10-3 de visita y 10-2 contra la línea fuera de casa). Llega con tres derrotas seguidas y anotando poco, por eso va con media unidad: confiamos en que se mantenga cerca, no en que gane.",
+      "final": "Final: Grizzlies 102-88 Trail Blazers."
     }
   ]
 }

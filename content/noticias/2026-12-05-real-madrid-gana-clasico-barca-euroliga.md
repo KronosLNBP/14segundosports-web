@@ -7,7 +7,8 @@ autor: Redacción 14 Segundos
 categoria: Euroliga
 destacado: true
 hora: "07:32"
-imagen: /img/portadas/real-madrid-gana-clasico-barca-euroliga.png
+imagen: https://images.pexels.com/photos/4500123/pexels-photo-4500123.jpeg?auto=compress&cs=tinysrgb&w=1260&h=709&fit=crop
+pie_imagen: "Foto ilustrativa: Pexels"
 fuente: Europa Press vía Infobae, Gigantes del Basket, Defensa Central
 ---
 El primer Clásico de la temporada en la **Euroliga** fue blanco. El **Real Madrid** venció **89-77 al FC Barcelona** el jueves 3 de diciembre en el Movistar Arena, ante 11,587 aficionados, en la jornada 15.

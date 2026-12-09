@@ -6,6 +6,8 @@ resumen: Phil Scrubb anotó a 1.4 segundos del final, Mexicali venció 77-76 a A
 autor: Redacción 14 Segundos
 categoria: Final LNBP
 destacado: true
+imagen: https://images.pexels.com/photos/18439618/pexels-photo-18439618.jpeg?auto=compress&cs=tinysrgb&w=1260&h=709&fit=crop
+pie_imagen: "Foto ilustrativa: Pexels"
 fuente: Mediotiempo, ABC Noticias, Zeta Tijuana, Milenio, Yahoo Noticias
 ---
 Soles de Mexicali es el campeón de la temporada 2026 de la Liga Nacional de Baloncesto Profesional. El domingo 22 de noviembre, en el Auditorio PSF, venció 77-76 a Astros de Jalisco en el sexto juego de la Gran Final y se llevó la serie 4-2.

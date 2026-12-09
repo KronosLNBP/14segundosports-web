@@ -6,7 +6,6 @@ resumen: Boston remontó un 59-51 al medio tiempo y venció 117-103 a los Piston
 autor: Redacción 14 Segundos
 categoria: NBA Cup
 destacado: true
-principal: true
 hora: "07:32"
 imagen: /img/portadas/celtics-eliminan-a-pistons-nba-cup-semifinales.png
 fuente: NBA.com, Bleacher Report
