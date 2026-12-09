@@ -341,5 +341,33 @@
     "color": "#7a3cff",
     "kicker": "Torneo 3x3 Elite · Aguascalientes",
     "titulo": "Jassitos, campeón"
+  },
+  "spurs-eliminan-a-grizzlies-wembanyama-35-final-nba-cup": {
+    "tipo": "dato",
+    "numero": "35",
+    "etiqueta": "puntos · 14 reb · 3 tapas",
+    "color": "#6b6e70",
+    "kicker": "NBA Cup · Semifinal",
+    "titulo": "Wembanyama mete a los Spurs a otra final",
+    "pie": "Spurs 109-91 Grizzlies"
+  },
+  "celtics-eliminan-a-hawks-tatum-33-final-nba-cup": {
+    "tipo": "dato",
+    "numero": "33",
+    "etiqueta": "puntos · 10 reb · 7 triples",
+    "color": "#007A33",
+    "kicker": "NBA Cup · Semifinal",
+    "titulo": "Tatum lleva a Boston a su primera final",
+    "pie": "Celtics 111-97 Hawks"
+  },
+  "final-nba-cup-2026-celtics-spurs-guia": {
+    "tipo": "vs",
+    "a": "BOS",
+    "b": "SAS",
+    "colorA": "#007A33",
+    "colorB": "#6b6e70",
+    "kicker": "NBA Cup · Final",
+    "titulo": "Celtics contra Spurs por la copa",
+    "pie": "Viernes 11 dic · 19:00 CDMX · Indianápolis"
   }
 }
