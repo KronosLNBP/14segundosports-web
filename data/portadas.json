@@ -341,5 +341,33 @@
     "color": "#7a3cff",
     "kicker": "Torneo 3x3 Elite · Aguascalientes",
     "titulo": "Jassitos, campeón"
+  },
+  "final-nba-cup-2026-celtics-spurs": {
+    "tipo": "vs",
+    "a": "BOS",
+    "b": "SAS",
+    "colorA": "#007A33",
+    "colorB": "#6b6e70",
+    "kicker": "NBA Cup 2026 · Final",
+    "titulo": "Celtics contra Spurs por la copa",
+    "pie": "Viernes 11 dic · 19:00 CDMX · Indianápolis"
+  },
+  "doncic-fuera-ante-jazz-contusion-pantorrilla": {
+    "tipo": "dato",
+    "numero": "35.9",
+    "etiqueta": "puntos por juego de Dončić",
+    "color": "#552583",
+    "kicker": "NBA · Lakers",
+    "titulo": "Dončić, baja ante el Jazz",
+    "pie": "Contusión en la pantorrilla derecha"
+  },
+  "capitanes-caen-dos-veces-ante-vipers-arena-cdmx": {
+    "tipo": "dato",
+    "numero": "4-8",
+    "etiqueta": "marca de Capitanes",
+    "color": "#0b2d5b",
+    "kicker": "NBA G League",
+    "titulo": "Doble derrota en la Arena CDMX",
+    "pie": "127-94 y 116-107 ante RGV Vipers"
   }
 }
