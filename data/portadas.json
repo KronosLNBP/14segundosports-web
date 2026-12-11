@@ -341,5 +341,34 @@
     "color": "#7a3cff",
     "kicker": "Torneo 3x3 Elite · Aguascalientes",
     "titulo": "Jassitos, campeón"
+  },
+  "nets-pelicans-traspaso-trey-murphy-michael-porter-jr": {
+    "tipo": "vs",
+    "a": "BKN",
+    "b": "NOP",
+    "colorA": "#000000",
+    "colorB": "#0c2340",
+    "kicker": "NBA · Traspaso",
+    "titulo": "Murphy a Brooklyn, Porter Jr. a Nueva Orleans",
+    "pie": "Nets y Pelicans, cambio de 4 jugadores y 4 picks del draft"
+  },
+  "jazz-remontan-a-lakers-keyonte-george-triple": {
+    "tipo": "vs",
+    "a": "UTA",
+    "b": "LAL",
+    "colorA": "#002b5c",
+    "colorB": "#552583",
+    "kicker": "NBA · Resultados",
+    "titulo": "Keyonte George sentencia a los Lakers",
+    "pie": "Jazz 120-119 Lakers"
+  },
+  "wizards-20-tapones-vencen-a-pacers-trae-young": {
+    "tipo": "dato",
+    "numero": "20",
+    "etiqueta": "tapones de los Wizards",
+    "color": "#e31837",
+    "kicker": "NBA · Wizards 106-105 Pacers",
+    "titulo": "Muralla en Washington",
+    "pie": "Su mayor cifra desde 1987"
   }
 }
