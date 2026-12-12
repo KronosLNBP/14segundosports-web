@@ -341,5 +341,33 @@
     "color": "#7a3cff",
     "kicker": "Torneo 3x3 Elite · Aguascalientes",
     "titulo": "Jassitos, campeón"
+  },
+  "celtics-campeones-nba-cup-2026-vencen-a-spurs": {
+    "tipo": "vs",
+    "a": "BOS",
+    "b": "SAS",
+    "colorA": "#007A33",
+    "colorB": "#6b6e70",
+    "kicker": "NBA Cup 2026 · Final",
+    "titulo": "Celtics, campeones de la NBA Cup",
+    "pie": "BOS 94-84 SAS · Hinkle Fieldhouse"
+  },
+  "cade-cunningham-fuera-dos-semanas-rodilla-pistons": {
+    "tipo": "dato",
+    "numero": "2",
+    "etiqueta": "semanas más sin Cade",
+    "color": "#C8102E",
+    "kicker": "Pistons · Parte médico",
+    "titulo": "Cunningham, a reevaluación en dos semanas",
+    "pie": "Tendinopatía en la rodilla derecha"
+  },
+  "kings-remontan-a-timberwolves-woodson-acuff": {
+    "tipo": "dato",
+    "numero": "29",
+    "etiqueta": "puntos de Darius Acuff Jr.",
+    "color": "#5A2D81",
+    "kicker": "NBA · Kings 109-106 Timberwolves",
+    "titulo": "Remontada y primera victoria de Woodson",
+    "pie": "18 de sus puntos, en el último cuarto"
   }
 }
