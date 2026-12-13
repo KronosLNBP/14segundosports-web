@@ -341,5 +341,33 @@
     "color": "#7a3cff",
     "kicker": "Torneo 3x3 Elite · Aguascalientes",
     "titulo": "Jassitos, campeón"
+  },
+  "giannis-heat-vencen-a-knicks-104-98": {
+    "tipo": "vs",
+    "a": "NYK",
+    "b": "MIA",
+    "colorA": "#006BB6",
+    "colorB": "#98002E",
+    "kicker": "NBA · Sábado 12 de diciembre",
+    "titulo": "Giannis y el Heat frenan a los campeones",
+    "pie": "Heat 104-98 Knicks"
+  },
+  "warriors-vencen-a-cavaliers-lendeborg-curry": {
+    "tipo": "vs",
+    "a": "GSW",
+    "b": "CLE",
+    "colorA": "#1D428A",
+    "colorB": "#860038",
+    "kicker": "NBA · Sábado 12 de diciembre",
+    "titulo": "Lendeborg, Podziemski y Curry voltean a Cleveland",
+    "pie": "Warriors 116-106 Cavaliers"
+  },
+  "timberwolves-vencen-a-suns-hyland-pullin": {
+    "tipo": "dato",
+    "numero": "18",
+    "etiqueta": "triples de Minnesota en Phoenix",
+    "color": "#0C2340",
+    "kicker": "Timberwolves 131-119 Suns",
+    "titulo": "Lluvia de triples en Phoenix"
   }
 }
