@@ -6,7 +6,6 @@ resumen: En su regreso tras la lesión en el oblicuo, Curry metió 9 de 12 tripl
 autor: Redacción 14 Segundos
 categoria: Resultados
 destacado: true
-principal: true
 hora: "07:30"
 imagen: https://images.pexels.com/photos/34688568/pexels-photo-34688568.jpeg?auto=compress&cs=tinysrgb&w=1260&h=709&fit=crop
 pie_imagen: "Foto ilustrativa: Pexels"

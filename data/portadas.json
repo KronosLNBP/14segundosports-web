@@ -341,5 +341,34 @@
     "color": "#7a3cff",
     "kicker": "Torneo 3x3 Elite · Aguascalientes",
     "titulo": "Jassitos, campeón"
+  },
+  "jokic-y-morant-expulsados-nuggets-vencen-a-blazers": {
+    "tipo": "vs",
+    "a": "DEN",
+    "b": "POR",
+    "colorA": "#0e2240",
+    "colorB": "#e03a3e",
+    "kicker": "NBA · Portland",
+    "titulo": "Jokic y Morant, expulsados",
+    "pie": "Nuggets 120-111 Trail Blazers"
+  },
+  "wembanyama-39-puntos-spurs-vencen-a-cavaliers": {
+    "tipo": "dato",
+    "numero": "39",
+    "etiqueta": "puntos de Wembanyama",
+    "color": "#8a8d8f",
+    "kicker": "NBA · Spurs vs Cavaliers",
+    "titulo": "Wemby remonta en Cleveland",
+    "pie": "Spurs 117-113 Cavaliers"
+  },
+  "capitanes-barre-a-memphis-hustle-sin-karim-lopez": {
+    "tipo": "vs",
+    "a": "CDMX",
+    "b": "MEM",
+    "colorA": "#f26b21",
+    "colorB": "#5d76a9",
+    "kicker": "G League · Arena CDMX",
+    "titulo": "Capitanes barre al Hustle",
+    "pie": "124-120 y 99-94"
   }
 }
