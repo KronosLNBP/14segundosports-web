@@ -79,6 +79,26 @@ if (errores.length) {
   process.exit(1);
 }
 
+// ---------- Visibilidad en buscadores ----------
+// sinIndice = "noindex, follow", fuera del sitemap y sin anuncios (la página sigue en línea).
+// ocultas = además se quitan de menús y pie. Todo se recalcula en cada build: si una página ya tiene datos, vuelve sola.
+const IDX = { ligas: [], minPalabras: 200, minPalabrasPagina: 60, ...(site.indexacion || {}) };
+const palabras = (html) => (html || '').replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;
+const ocultas = new Set(paginas.filter((p) => p.ocultar).map((p) => `/${p.slug}/`));
+if (!juegosData.juegos.some((j) => j.estado === 'programado')) ocultas.add('/calendario/');
+if (!posicionesData.tablas.length) ocultas.add('/posiciones/');
+if (!lideresData.categorias.length) { ocultas.add('/estadisticas/'); ocultas.add('/jugadores/'); }
+const sinIndice = new Set([...ocultas, '/404']);
+for (const p of paginas) if (palabras(p.html) < IDX.minPalabrasPagina && p.slug !== 'contacto') sinIndice.add(`/${p.slug}/`);
+for (const l of ligas) {
+  const tiene = (xs) => xs.some((x) => x.liga === l.id);
+  if (![noticias, juegosData.juegos, posicionesData.tablas, lideresData.categorias, videosData.videos].some(tiene)) sinIndice.add(`/ligas/${l.id}/`);
+}
+const notasCortas = noticias.filter((n) => IDX.ligas.includes(n.liga) && !n.indexar && palabras(n.html) < IDX.minPalabras);
+for (const n of notasCortas) sinIndice.add(`/noticias/${n.slug}/`);
+if (notasCortas.length) avisos.push(`${notasCortas.length} notas cortas fuera de buscadores (site.config.json → indexacion)`);
+if (ocultas.size) avisos.push(`Páginas ocultas del menú por falta de contenido: ${[...ocultas].join(' ')}`);
+
 // ---------- Utilidades ----------
 const MESES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
 const DIAS = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
@@ -212,7 +232,8 @@ function megaMenu(m) {
   const ls = ligas.filter((l) => l.seccion === m.seccion);
   const grupos = (sec?.grupos || [...new Set(ls.map((l) => l.grupo))]).map((g) => [g, ls.filter((l) => l.grupo === g)]).filter(([, x]) => x.length);
   const base = m.url;
-  const accesos = [['Portada', base], ['Resultados', base + '#resultados'], ['Calendario', base + '#calendario'], ['Posiciones', base + '#posiciones'], ['Estadísticas', base + '#estadisticas'], ['Ligas', base + '#ligas']];
+  const accesos = [['Portada', base], ['Resultados', base + '#resultados'], ['Calendario', base + '#calendario'], ['Posiciones', base + '#posiciones'], ['Estadísticas', base + '#estadisticas'], ['Ligas', base + '#ligas']]
+    .filter(([, u]) => !ocultas.has(`/${u.split('#')[1] || ''}/`));
   return `<div class="mm">
     <a class="mm-btn" href="${base}" aria-haspopup="true" aria-expanded="false">${e(m.titulo)}<span class="chev" aria-hidden="true"></span></a>
     <div class="mm-panel" role="menu">
@@ -228,7 +249,7 @@ function megaMenu(m) {
 const ADS = site.adsense || {};
 const ADS_ID = (ADS.cliente || '').trim();
 if (ADS_ID && !/^ca-pub-\d{10,20}$/.test(ADS_ID)) errores.push(`adsense.cliente inválido: "${ADS_ID}" (formato ca-pub-0000000000000000)`);
-const adsEn = (ruta) => !!ADS_ID && !(ADS.excluir || []).some((x) => ruta.startsWith(x));
+const adsEn = (ruta) => !!ADS_ID && !sinIndice.has(ruta) && !(ADS.excluir || []).some((x) => ruta.startsWith(x));
 const anuncio = (clave, ruta) => {
   const slot = (ADS.bloques || {})[clave];
   if (!adsEn(ruta) || !slot) return '';
@@ -251,7 +272,7 @@ function layout({ titulo, descripcion, contenido, ruta = '/', clase = '', imagen
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${e(t)}</title>
 <meta name="description" content="${e(descripcion || site.descripcion)}">
-<link rel="canonical" href="${site.url}${ruta}">
+${sinIndice.has(ruta) ? '<meta name="robots" content="noindex, follow">\n' : ''}<link rel="canonical" href="${site.url}${ruta}">
 <meta property="og:title" content="${e(titulo || site.nombre)}">
 <meta property="og:description" content="${e(descripcion || site.descripcion)}">
 <meta property="og:type" content="website">
@@ -293,7 +314,7 @@ ${contenido}
       <div class="redes">${site.redes.map((r) => `<a href="${r.url}" target="_blank" rel="noopener">${e(r.red)}</a>`).join('')}</div>
     </div>
     <div class="pie-cols">
-      ${site.pie.map((c) => `<div><h4>${e(c.titulo)}</h4>${c.enlaces.map((l) => `<a href="${l.url}">${e(l.titulo)}</a>`).join('')}</div>`).join('')}
+      ${site.pie.map((c) => `<div><h4>${e(c.titulo)}</h4>${c.enlaces.filter((l) => !ocultas.has(l.url)).map((l) => `<a href="${l.url}">${e(l.titulo)}</a>`).join('')}</div>`).join('')}
       <div><h4>Ligas</h4>${ligas.map((l) => `<a href="/ligas/${l.id}/">${e(l.nombre)}</a>`).join('')}</div>
     </div>
     <p class="legal"><strong>+18.</strong> Las apuestas son solo para mayores de edad. Juega con responsabilidad y solo en casas con permiso de la SEGOB. Los picks son opinión editorial, no garantizan resultados.</p>
@@ -597,8 +618,8 @@ for (const [id, sec] of Object.entries(site.secciones || {})) {
   const grupos = (sec.grupos || []).map((g) => [g, ls.filter((l) => l.grupo === g)]).filter(([, x]) => x.length);
   const principal = ns.find((n) => n.destacado) || ns[0];
   const vacio = (t) => `<p class="vacio">${t}</p>`;
-  const contenido = cabecera(e(sec.nombre), `Noticias, resultados, calendario y posiciones de ${e(sec.nombre.toLowerCase())}`) + `<div class="wrap">
-    <nav class="subnav">${['resultados', 'calendario', 'noticias', 'posiciones', 'estadisticas', 'ligas'].map((a) => `<a href="#${a}">${{ resultados: 'Resultados', calendario: 'Calendario', noticias: 'Noticias', posiciones: 'Posiciones', estadisticas: 'Estadísticas', ligas: 'Ligas' }[a]}</a>`).join('')}</nav>
+  const contenido = cabecera(e(sec.nombre), `Noticias y resultados de ${e(sec.nombre.toLowerCase())}`) + `<div class="wrap">
+    <nav class="subnav">${['resultados', 'calendario', 'noticias', 'posiciones', 'estadisticas', 'ligas'].filter((a) => !ocultas.has(`/${a}/`)).map((a) => `<a href="#${a}">${{ resultados: 'Resultados', calendario: 'Calendario', noticias: 'Noticias', posiciones: 'Posiciones', estadisticas: 'Estadísticas', ligas: 'Ligas' }[a]}</a>`).join('')}</nav>
     ${principal ? `<div class="hero-main sec">${tarjetaNota(principal, true)}</div>` : ''}
     <div class="dos">
       <div>
@@ -608,9 +629,9 @@ for (const [id, sec] of Object.entries(site.secciones || {})) {
         <div id="resultados">${seccion('Resultados', finales.length ? `<div class="scores col">${finales.map((j) => marcador(j)).join('')}</div>` : vacio('Sin resultados recientes.'), '/juegos/')}</div>
       </aside>
     </div>
-    <div id="calendario">${seccion('Calendario', prox.length ? `<table class="cal"><tbody>${prox.map((j) => `<tr><td class="hr">${e(j.hora || '')}</td><td>${badge(j.liga)}</td><td class="izq"><b>${e(j.visita.nombre)}</b> @ <b>${e(j.local.nombre)}</b><small>${fechaLarga(j.fecha)}${j.fase ? ' · ' + e(j.fase) : ''}</small></td></tr>`).join('')}</tbody></table>` : vacio('Sin partidos programados por ahora.'), '/calendario/')}</div>
-    <div id="posiciones">${seccion('Posiciones', tablas.length ? tablas.map((t) => `<h3 class="sub">${e(ligaById[t.liga]?.nombre)}</h3><div class="tablas">${tablaPosiciones(t)}</div>`).join('') : vacio('Muy pronto: tablas con datos oficiales.'), '/posiciones/')}</div>
-    <div id="estadisticas">${seccion('Estadísticas', lid.length ? `<div class="lideres">${lid.map(bloqueLideres).join('')}</div>` : vacio('Muy pronto: líderes estadísticos con datos oficiales.'), '/estadisticas/')}</div>
+    ${ocultas.has('/calendario/') ? '' : `<div id="calendario">${seccion('Calendario', prox.length ? `<table class="cal"><tbody>${prox.map((j) => `<tr><td class="hr">${e(j.hora || '')}</td><td>${badge(j.liga)}</td><td class="izq"><b>${e(j.visita.nombre)}</b> @ <b>${e(j.local.nombre)}</b><small>${fechaLarga(j.fecha)}${j.fase ? ' · ' + e(j.fase) : ''}</small></td></tr>`).join('')}</tbody></table>` : vacio('Sin partidos programados por ahora.'), '/calendario/')}</div>`}
+    ${ocultas.has('/posiciones/') ? '' : `<div id="posiciones">${seccion('Posiciones', tablas.length ? tablas.map((t) => `<h3 class="sub">${e(ligaById[t.liga]?.nombre)}</h3><div class="tablas">${tablaPosiciones(t)}</div>`).join('') : vacio('Muy pronto: tablas con datos oficiales.'), '/posiciones/')}</div>`}
+    ${ocultas.has('/estadisticas/') ? '' : `<div id="estadisticas">${seccion('Estadísticas', lid.length ? `<div class="lideres">${lid.map(bloqueLideres).join('')}</div>` : vacio('Muy pronto: líderes estadísticos con datos oficiales.'), '/estadisticas/')}</div>`}
     <div id="ligas">${seccion('Ligas', grupos.map(([g, xs]) => `<h3 class="sub">${e(g)}</h3><div class="ligas">${xs.map((l) => `<a class="liga" href="/ligas/${l.id}/" style="--c:${l.color}"><b>${e(l.nombre)}</b><span>${e(l.nombreLargo)}</span></a>`).join('')}</div>`).join(''))}</div>
   </div>`;
   escribir(`/${id}/`, layout({ titulo: sec.nombre, descripcion: `${sec.nombre}: noticias, resultados y posiciones.`, contenido, ruta: `/${id}/` }));
@@ -788,7 +809,7 @@ if (!ADS_ID) avisos.push('AdSense sin configurar (site.config.json → adsense.c
 // Sitemap y robots
 {
   const rutas = ['/', '/juegos/', '/calendario/', '/ver/', '/noticias/', '/estadisticas/', '/posiciones/', '/ligas/', '/jugadores/', '/picks/', '/podcast/',
-    ...ligas.map((l) => `/ligas/${l.id}/`), ...noticias.map(urlNota), ...paginas.map((p) => `/${p.slug}/`), ...(agencia ? ['/servicios/'] : []), ...Object.keys(site.secciones || {}).map((x) => `/${x}/`)];
+    ...ligas.map((l) => `/ligas/${l.id}/`), ...noticias.map(urlNota), ...paginas.map((p) => `/${p.slug}/`), ...(agencia ? ['/servicios/'] : []), ...Object.keys(site.secciones || {}).map((x) => `/${x}/`)].filter((r) => !sinIndice.has(r));
   fs.writeFileSync(path.join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${rutas.map((r) => `<url><loc>${site.url}${r}</loc></url>`).join('\n')}\n</urlset>`);
   fs.writeFileSync(path.join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${site.url}/sitemap.xml\n`);
 }
