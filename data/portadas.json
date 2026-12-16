@@ -1084,5 +1084,33 @@
     "kicker": "NBA · Miami",
     "titulo": "El Heat frena a los Knicks",
     "pie": "Heat 104-98 Knicks"
+  },
+  "cedric-coward-44-puntos-grizzlies-warriors-curry": {
+    "tipo": "dato",
+    "numero": "44",
+    "etiqueta": "puntos de Cedric Coward",
+    "color": "#5d76a9",
+    "kicker": "NBA · Grizzlies vs Warriors",
+    "titulo": "Coward supera los 40 de Curry",
+    "pie": "Grizzlies 135-129 Warriors"
+  },
+  "knicks-vencen-a-rockets-mikal-bridges-30": {
+    "tipo": "vs",
+    "a": "NYK",
+    "b": "HOU",
+    "colorA": "#006bb6",
+    "colorB": "#ce1141",
+    "kicker": "NBA · Houston",
+    "titulo": "Bridges rescata a los Knicks",
+    "pie": "Knicks 113-107 Rockets"
+  },
+  "devin-booker-record-tiros-de-campo-suns-hawks": {
+    "tipo": "dato",
+    "numero": "6502",
+    "etiqueta": "canastas de Devin Booker",
+    "color": "#e56020",
+    "kicker": "NBA · Récord de los Suns",
+    "titulo": "Booker supera a Walter Davis",
+    "pie": "Suns 124-106 Hawks"
   }
 }
