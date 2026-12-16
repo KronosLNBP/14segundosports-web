@@ -2,7 +2,7 @@
 titulo: "Capitanes pierde dos veces seguidas ante los Vipers en la Arena CDMX y cae a 4-8"
 fecha: 2026-12-10
 liga: g-league
-resumen: Rio Grande Valley ganó 127-94 el lunes y 116-107 el martes en la Ciudad de México. Zeke Mayo metió 32 puntos en el segundo juego, pero las pérdidas de balón volvieron a pesar.
+resumen: Rio Grande Valley ganó con claridad el lunes y 116-107 el martes en la Ciudad de México. Zeke Mayo metió 32 puntos en el segundo juego, pero las pérdidas de balón volvieron a pesar.
 autor: Redacción 14 Segundos
 categoria: Resultados
 destacado: true
@@ -12,8 +12,8 @@ fuente: EFE (vía Infobae), OurSports Central, Sports Illustrated México
 ---
 Semana complicada para los **Capitanes de la Ciudad de México** en la **NBA G League**: recibieron dos veces a los **Rio Grande Valley Vipers**, filial de los Houston Rockets, en la **Arena CDMX** y perdieron los dos partidos.
 
-## Lunes 7 de diciembre: Vipers 127, Capitanes 94
-Fue la derrota más amplia de Capitanes en casa en lo que va de la temporada, según EFE. Por los Vipers, **Bruce Thornton** anotó 27 puntos, **Omer Yurtseven** sumó 24 puntos y 8 rebotes, y **Julian Phillips** agregó 18.
+## Lunes 7 de diciembre: paliza de los Vipers
+Fue la derrota más amplia de Capitanes en casa en lo que va de la temporada, según EFE. Por los Vipers, **Bruce Thornton** anotó 27 puntos y **Julian Phillips** agregó 18.
 
 ## Martes 8 de diciembre: Vipers 116, Capitanes 107
 El segundo juego fue más parejo. Capitanes se fue al descanso arriba 57-56, con un tiro sobre la chicharra de **Daniel Rivera**, pero no pudo sostener la ventaja.

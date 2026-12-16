@@ -6,6 +6,7 @@ resumen: Miami sumó 10 triunfos seguidos en casa y es segundo del Este. Los Kni
 autor: Redacción 14 Segundos
 categoria: Resultados
 destacado: true
+borrador: true
 hora: "07:32"
 imagen: /img/portadas/heat-vencen-knicks-giannis-triple-clave.png
 fuente: AP, CBS Sports, TalkBasket, Yahoo Sports

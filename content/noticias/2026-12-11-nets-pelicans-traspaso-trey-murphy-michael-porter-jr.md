@@ -6,7 +6,6 @@ resumen: Según reportó Shams Charania (ESPN), Nueva Orleans recibe a Porter Jr
 autor: Redacción 14 Segundos
 categoria: Traspasos
 destacado: true
-principal: true
 hora: "07:32"
 imagen: /img/portadas/nets-pelicans-traspaso-trey-murphy-michael-porter-jr.png
 fuente: NBA.com, Yahoo Sports

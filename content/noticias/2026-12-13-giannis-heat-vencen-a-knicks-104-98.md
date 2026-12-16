@@ -6,7 +6,6 @@ resumen: Antetokounmpo terminó con 23 puntos y 7 asistencias, Miami ganó por 1
 autor: Redacción 14 Segundos
 categoria: Resultados
 destacado: true
-principal: true
 hora: "07:32"
 imagen: /img/portadas/giannis-heat-vencen-a-knicks-104-98.png
 fuente: AP, Miami Herald, Heat On SI

@@ -6,7 +6,6 @@ resumen: El escolta de segundo año nunca había pasado de 28 puntos en la NBA. 
 autor: Redacción 14 Segundos
 categoria: Resultados
 destacado: true
-principal: true
 hora: "07:32"
 imagen: /img/portadas/cedric-coward-44-puntos-grizzlies-warriors-curry.png
 fuente: AP, ESPN, NBA.com, CBS Sports

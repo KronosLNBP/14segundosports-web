@@ -11,9 +11,7 @@ fuente: Sports Illustrated México, NBA G League, La Lista
 El arranque de la temporada 2026-27 se le complicó a **Capitanes de la Ciudad de México**. Tras dos derrotas seguidas ante **Rio Grande Valley Vipers**, la segunda por **116-107** el martes 8 de diciembre en la Arena CDMX, el equipo quedó con marca de **4-8** en el **Tip-Off Tournament** de la NBA G League, sexto de la División Sur.
 
 ## De 3-0 a 4-8
-Capitanes empezó con tres triunfos seguidos, el tercero por 97-93 ante Texas Legends en casa. Luego vinieron **seis derrotas en fila**, todas con menos de 100 puntos anotados, cortadas el 2 de diciembre con un **114-97 sobre Laketown Squadron**. En el primero de los dos duelos ante los Vipers perdió **127-94**.
-
-Según el conteo de SI México, en sus primeros tres partidos el equipo promediaba 99.3 puntos a favor y 87.7 en contra; en los nueve siguientes, **92 a favor y 108.3 en contra**.
+Capitanes empezó con tres triunfos seguidos, el tercero por 97-93 ante Texas Legends en casa. Luego vinieron **seis derrotas en fila**, todas con menos de 100 puntos anotados, cortadas el 2 de diciembre con un **114-97 sobre Laketown Squadron**.
 
 ## Las bajas pesan
 - **Rafael Castro**, centro dominicano, firmó un contrato de dos vías con los **Atlanta Hawks** el 15 de noviembre. Promediaba 11.8 puntos.

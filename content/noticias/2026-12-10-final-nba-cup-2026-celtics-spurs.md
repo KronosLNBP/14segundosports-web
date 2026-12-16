@@ -6,7 +6,6 @@ resumen: Boston le ganó 111-97 a Atlanta y San Antonio venció 109-91 a Memphis
 autor: Redacción 14 Segundos
 categoria: NBA Cup
 destacado: true
-principal: true
 hora: "07:32"
 imagen: /img/portadas/final-nba-cup-2026-celtics-spurs.png
 fuente: ESPN, Yahoo Sports, The Boston Globe

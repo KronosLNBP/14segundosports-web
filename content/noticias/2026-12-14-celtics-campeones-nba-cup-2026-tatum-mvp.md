@@ -6,7 +6,7 @@ resumen: Boston ganó su primera NBA Cup en el histórico Hinkle Fieldhouse de I
 autor: Redacción 14 Segundos
 categoria: NBA Cup
 destacado: true
-principal: true
+borrador: true
 hora: "07:30"
 imagen: /img/portadas/celtics-campeones-nba-cup-2026-tatum-mvp.png
 fuente: CBS Sports, AP, Sports Illustrated, NBA.com, 92.1 The Ticket

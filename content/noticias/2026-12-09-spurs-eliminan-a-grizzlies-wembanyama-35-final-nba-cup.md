@@ -6,7 +6,6 @@ resumen: San Antonio nunca estuvo abajo en Memphis y será el primer equipo con 
 autor: Redacción 14 Segundos
 categoria: NBA Cup
 destacado: true
-principal: true
 hora: "07:32"
 imagen: /img/portadas/spurs-eliminan-a-grizzlies-wembanyama-35-final-nba-cup.png
 fuente: NBA.com, Yahoo Sports, DAZN

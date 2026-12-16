@@ -13,7 +13,7 @@ fuente: AP, ESPN, Denver Sports, Yahoo Sports, TalkBasket
 ---
 **Nikola Jokic** y **Ja Morant** no terminaron el partido. Los dos fueron expulsados a 2:45 del final, tras un altercado junto a la banca de Portland, en la victoria de los **Denver Nuggets** por **120-111 sobre los Trail Blazers** el martes 15 de diciembre en el Moda Center.
 
-Denver ganaba 115-103 cuando la tensión subió en una jugada de saque. Según Yahoo Sports, Jokic cayó al piso y golpeó con la pierna a Morant por debajo de la cintura; después, los dos se enredaron hasta llegar a la banca local. Los árbitros revisaron la acción y marcaron falta técnica a ambos.
+Denver ganaba 115-103 cuando la tensión subió en una jugada de saque. Los dos se enredaron y el pleito llegó hasta la banca local. Había un antecedente: según Yahoo Sports, en una jugada anterior Jokic cayó al piso y golpeó con la pierna a Morant por debajo de la cintura. Los árbitros revisaron la acción y marcaron falta técnica a ambos.
 
 "Cuando la repetición llegue a la liga, será interesante ver qué deciden", dijo el entrenador de Denver, **David Adelman**, según Denver Sports. Las fuentes que consultamos no reportaban ninguna sanción de la NBA.
 

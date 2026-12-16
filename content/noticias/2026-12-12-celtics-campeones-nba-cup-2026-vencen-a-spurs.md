@@ -6,7 +6,6 @@ resumen: Paul George metió 15 de sus 22 puntos en el último cuarto, Jayson Tat
 autor: Redacción 14 Segundos
 categoria: Resultados
 destacado: true
-principal: true
 hora: "07:32"
 imagen: /img/portadas/celtics-campeones-nba-cup-2026-vencen-a-spurs.png
 fuente: Yahoo Sports, CBS Boston, Sports Illustrated, NBA.com
