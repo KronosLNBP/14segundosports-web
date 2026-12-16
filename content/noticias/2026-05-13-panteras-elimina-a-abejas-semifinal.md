@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Las campeonas ganaron 90-73 el tercer juego de la semifinal, con 28 puntos y 7 rebotes de Kaleena Lewis, y recibirán a El Calor de Cancún."
 autor: Redacción 14 Segundos
 categoria: Playoffs LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/da5a5e7d-9b3b-4896-afc2-222b7a77e743
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/panteras-elimina-a-abejas-semifinal.png
 fuente: Prensa LNBP
 ---
 **Panteras de Aguascalientes** superó la prueba más exigente de sus playoffs hasta ahora. En el tercer y decisivo juego de la semifinal, disputado en el CODE de Guanajuato, el líder general de la LNBP Femenil venció **90-73 a Abejas de León** y se metió a la final de la Zona Caliente. El partido se rompió en el último cuarto.

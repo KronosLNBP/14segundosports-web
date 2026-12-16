@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Chihuahua ganó 83-60 en el Poliforum con 26 puntos de Adams y se llevó los dos juegos de la serie 5 de la LNBP Femenil."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/79fa9b66-a807-443e-b772-6878445bc059
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/adelitas-barre-a-el-calor-en-cancun.png
 fuente: Prensa LNBP
 ---
 **Adelitas de Chihuahua** completó la barrida en Cancún. En el segundo juego de la serie 5, disputado en el Poliforum, las de Santiago Belza vencieron **83-60 a El Calor de Cancún Femenil**, que sufrió su tercera derrota de la temporada.

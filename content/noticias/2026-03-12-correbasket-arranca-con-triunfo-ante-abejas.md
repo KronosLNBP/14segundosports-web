@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Las universitarias de la UAT vencieron 82-60 a Abejas de León ante un gimnasio lleno en Ciudad Victoria."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/436df222-6bda-43b2-bed7-cdff6df36833
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/correbasket-arranca-con-triunfo-ante-abejas.png
 fuente: Prensa LNBP
 ---
 CorreBasket Femenil abrió su temporada 2026 con una victoria contundente. En la jornada 1 de la LNBP Femenil, el equipo de Jordi Vizcaíno superó 82-60 a Abejas de León en un Gimnasio Multidisciplinario de la UAT lleno, en Ciudad Victoria, Tamaulipas.

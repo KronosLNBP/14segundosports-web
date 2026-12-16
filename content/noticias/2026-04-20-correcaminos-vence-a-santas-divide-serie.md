@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Las universitarias de Tamaulipas se impusieron 72-68 en San Luis Potosí; Dorie Harrison y Jillian Hollingshead anotaron 22 puntos por bando."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/40c7d737-336d-43cf-86b1-550cf7736305
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/correcaminos-vence-a-santas-divide-serie.png
 fuente: Prensa LNBP
 ---
 **Correcaminos** se llevó el segundo juego de su serie ante **Santas del Potosí** al ganar **72-68** en el Auditorio Miguel Barragán, con lo que ambos equipos dividieron los dos partidos.

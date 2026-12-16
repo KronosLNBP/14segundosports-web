@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La gobernadora Tere Jiménez reconoció el bicampeonato de Panteras en la LNBP Femenil con la entrega de los anillos."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/39c449df-4381-4fc8-8748-b2092966a28a
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/panteras-anillos-gobernadora.png
 fuente: Prensa LNBP
 ---
 Dos días después de asegurar el bicampeonato de la LNBP Femenil, Panteras de Aguascalientes recibió sus anillos de campeonas de manos de la gobernadora Tere Jiménez.

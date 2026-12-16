@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Las cancunenses se impusieron 81-71 en el Módulo Comudaj tras despegarse en el tercer cuarto; Destiny Harden anotó 26 puntos por Freseras."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/fbe35265-a4a1-4c5f-9be0-781384090fdc
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/el-calor-vence-a-freseras-en-irapuato.png
 fuente: Prensa LNBP
 ---
 **El Calor de Cancún Femenil** abrió con triunfo su serie como visitante ante **Freseras de Irapuato**. En el Módulo Comudaj, las cancunenses ganaron **81-71** en partido de la cuarta jornada de la LNBP Femenil.

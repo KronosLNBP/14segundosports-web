@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Las regias ganaron 96-90 en el MBA con 25 puntos de Morgan Jones y le propinaron a Chihuahua su primera derrota en casa de la temporada."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/56817286-ace6-45f6-9600-cb5829ff0b07
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/fuerza-regia-corta-racha-de-adelitas.png
 fuente: Prensa LNBP
 ---
 **Fuerza Regia Femenil** se cobró revancha en el clásico. Un día después de caer en el Gimnasio Manuel Bernardo Aguirre, las regias vencieron **96-90 a Adelitas de Chihuahua** en la jornada 14 de la LNBP Femenil y terminaron con una racha de 11 victorias consecutivas de las locales, que sufrieron su primera derrota en casa.

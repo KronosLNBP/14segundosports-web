@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Chihuahua ganó 92-83 el segundo juego en el MBA, cerró la semifinal 2-0 y enfrentará a Fuerza Regia Femenil por el título de zona."
 autor: Redacción 14 Segundos
 categoria: Playoffs LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/d78e0598-db13-4ee9-9545-9f5507356bbc
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/adelitas-barre-a-freseras-semifinal.png
 fuente: Prensa LNBP
 ---
 **Adelitas de Chihuahua** cumplió en casa. En el Gimnasio Manuel Bernardo Aguirre, el equipo de Santiago Belza venció **92-83 a Freseras de Irapuato**, completó la barrida 2-0 en la semifinal y aseguró su **quinta final de zona consecutiva**.

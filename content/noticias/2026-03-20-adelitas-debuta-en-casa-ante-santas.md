@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Tras un inédito 0-2, Chihuahua recibe a Santas del Potosí en el Gimnasio Manuel Bernardo Aguirre el 21 y 22 de marzo."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/2e322142-3d84-4e7c-ae3d-764bb5a837ce
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/adelitas-debuta-en-casa-ante-santas.png
 fuente: Prensa LNBP
 ---
 Adelitas de Chihuahua jugará por fin ante su gente. Después de abrir la temporada de visita, el equipo del argentino Santiago Belza recibirá a Santas del Potosí en las jornadas 3 y 4 de la LNBP Femenil, el sábado 21 y el domingo 22 de marzo en el Gimnasio Manuel Bernardo Aguirre.

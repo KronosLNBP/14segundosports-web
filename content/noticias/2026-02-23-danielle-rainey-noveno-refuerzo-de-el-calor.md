@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La escolta estadounidense de 27 años, con paso por Serbia, Finlandia y Turquía, es la novena refuerzo del equipo."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/6d274302-fb83-4d0e-b406-a0394bfd17dc
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/danielle-rainey-noveno-refuerzo-de-el-calor.png
 fuente: Prensa LNBP
 ---
 El Calor de Cancún Femenil anunció a la escolta estadounidense Danielle Rainey como su novena incorporación para la temporada 2026 de la LNBP Femenil. Será su primera experiencia en el baloncesto mexicano.

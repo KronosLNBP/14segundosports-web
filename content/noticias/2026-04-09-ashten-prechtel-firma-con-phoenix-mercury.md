@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La ala-pívot estadounidense, titular en seis de los ocho juegos de Cancún en la primera mitad de la temporada, fue fichada por el equipo de Phoenix."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/b0878274-c34a-4aa0-b6fb-0f92582a8ea5
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/ashten-prechtel-firma-con-phoenix-mercury.png
 fuente: Prensa LNBP
 ---
 **El Calor de Cancún Femenil** despide a una de sus piezas interiores. La ala-pívot estadounidense **Ashten Prechtel**, originaria de Filadelfia, fue fichada por **Phoenix Mercury** y regresa a la WNBA.

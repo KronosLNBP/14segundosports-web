@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Chihuahua ganó 88-58 en el MBA con cinco jugadoras en dobles dígitos y el debut de Sydney Wallace, que anotó 13 puntos."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/0b54848c-9b37-4c71-a73c-47e058b177ed
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/adelitas-vence-a-abejas-quinta-victoria.png
 fuente: Prensa LNBP
 ---
 **Adelitas de Chihuahua** mantuvo su paso perfecto en casa. En la jornada 7 de la LNBP Femenil, las de Santiago Belza vencieron **88-58 a Abejas de León Femenil** en el Gimnasio Manuel Bernardo Aguirre, su tercer triunfo en igual número de juegos como local.

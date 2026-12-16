@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La pívot estadounidense de 1.96 metros llega desde el Maccabi Haifa para la LNBP Femenil 2026."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/db892865-2821-4cd6-a8cf-b11488790cd5
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/kristina-higgins-firma-con-adelitas.png
 fuente: Prensa LNBP
 ---
 Adelitas de Chihuahua reforzó la pintura con Kristina Higgins, pívot estadounidense de 1.96 metros nacida en Columbus, Carolina del Sur, el 4 de febrero de 1994.

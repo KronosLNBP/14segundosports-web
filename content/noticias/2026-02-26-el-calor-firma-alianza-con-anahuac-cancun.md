@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "El convenio abre puertas a prácticas, servicio social, becas y uso de instalaciones universitarias."
 autor: Redacción 14 Segundos
 categoria: Comunidad
-imagen: https://lnbp-cms-production.up.railway.app/assets/7b422c25-3ca0-4e27-a683-e4ba7c239fd6
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/el-calor-firma-alianza-con-anahuac-cancun.png
 fuente: Prensa LNBP
 ---
 El Calor de Cancún y la Universidad Anáhuac Cancún firmaron un convenio de colaboración y cooperación académica en el Salón Sutton del campus. Lo suscribieron Roberto Alvarado, director general del club, y el Dr. Tomasz Bogdanski, vicerrector académico de la universidad.

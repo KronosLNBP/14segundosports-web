@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La jugadora de El Calor de Cancún ganó por segundo año seguido el premio de MVP mexicana tras disputar los 16 partidos de la fase regular."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/9281b68f-720e-4a67-89bc-b2785f4b69cc
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/alexia-lagunas-repite-mvp-mexicana.png
 fuente: Prensa LNBP
 ---
 **Alexia Lagunas** volvió a ser elegida la **MVP mexicana** de la LNBP Femenil. La jugadora de **El Calor de Cancún**, que porta el número 14, conquista el premio por segundo año consecutivo.

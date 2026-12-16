@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La alera de 1.86 metros llega desde la liga española y ya conoce la LNBP Femenil."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/7aa0735b-29c0-4a76-98e7-2f80dfe1307b
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/jannon-otto-seleccionada-de-uganda-a-correbasket.png
 fuente: Prensa LNBP
 ---
 CorreBasket Femenil, de Ciudad Victoria, firmó a la alera Jannon Otto, seleccionada de Uganda, como una de sus extranjeras para la temporada 2026 de la LNBP Femenil bajo el mando de Jordi Vizcaíno.

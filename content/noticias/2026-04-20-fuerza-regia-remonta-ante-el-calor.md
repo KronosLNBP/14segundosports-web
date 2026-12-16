@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Las regias se llevaron el cuarto periodo 29-17 para ganar 84-77 en la Arena Mobil y llegar a marca de 9-2."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/56216cb7-6285-4299-9eff-b9958e7d8ef8
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/fuerza-regia-remonta-ante-el-calor.png
 fuente: Prensa LNBP
 ---
 **Fuerza Regia Femenil** necesitó de un gran último cuarto para sacar adelante el primer juego de su serie ante **El Calor de Cancún** en la Arena Mobil. Las regias ganaron **84-77** tras ir abajo en el marcador durante tres periodos.

@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La alera estadounidense de 23 años es la octava incorporación de las cancunenses y debutará en México."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/62d77cde-a7a8-4dc9-9c70-7348b8ecc08f
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/jerkaila-jordan-octavo-refuerzo-de-el-calor.png
 fuente: Prensa LNBP
 ---
 El Calor de Cancún Femenil presentó a la alera estadounidense Jerkaila Breonne Jordan como su octavo refuerzo para la temporada 2026 de la LNBP Femenil. Será su primera experiencia en el baloncesto mexicano.

@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Chihuahua, segunda con 8-2 y la mejor defensa de la liga, juega las jornadas 11 y 12 en el Inforum ante Freseras (2-8)."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/a8e1d8f8-5347-4f39-96c4-b049b52501a1
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/adelitas-visita-a-freseras-previa.png
 fuente: Prensa LNBP
 ---
 **Adelitas de Chihuahua** sale a la carretera en su mejor momento. Con ocho victorias consecutivas y marca de 8-2, segunda de la LNBP Femenil, visitará a **Freseras de Irapuato** (2-8) en las jornadas 11 y 12 en el Inforum, donde las locales regresan después de jugar en el Módulo Comudaj.

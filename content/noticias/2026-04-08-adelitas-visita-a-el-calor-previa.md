@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Chihuahua (6-2), segunda mejor ofensiva de la liga, visita en las jornadas 9 y 10 a El Calor de Cancún (7-1), dueño de la mejor defensa."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/75872b3c-a54e-46b5-a17e-f1e2a1512e69
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/adelitas-visita-a-el-calor-previa.png
 fuente: Prensa LNBP
 ---
 **Adelitas de Chihuahua** emprende un viaje exigente. Tercera de la LNBP Femenil con marca de 6-2, seis triunfos seguidos y tres series ganadas al hilo, visitará en el Poliforum de Cancún a **El Calor de Cancún Femenil**, sublíder con 7-1. Solo Panteras de Aguascalientes (8-0) está por encima en la tabla. La liga eligió el primer partido como el Juego de la Semana.

@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La alera estadounidense, exjugadora de la WNBA, se reincorpora a Chihuahua tras promediar 18.1 puntos en Israel."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/2c66ff84-cfc7-4bf9-9d7d-f337aba53e49
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/alisia-jenkins-vuelve-a-adelitas.png
 fuente: Prensa LNBP
 ---
 Adelitas de Chihuahua recupera a una pieza conocida. La alera estadounidense Alisia Jenkins, de 1.86 metros, se integra al equipo del argentino Santiago Belza para su segunda campaña en la LNBP Femenil.

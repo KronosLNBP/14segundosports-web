@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La pívot de 1.90 metros, mundialista en 2018, debutará en México con Chihuahua en la LNBP Femenil."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/e0809e75-5dab-42ba-a85e-5d04dbe8bc4e
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/anete-steinberga-firma-con-adelitas.png
 fuente: Prensa LNBP
 ---
 Adelitas de Chihuahua hizo una de las contrataciones más llamativas del mercado: la pívot letona Anete Steinberga, de 1.90 metros, capitana de la selección de su país, jugará la temporada 2026 de la LNBP Femenil.

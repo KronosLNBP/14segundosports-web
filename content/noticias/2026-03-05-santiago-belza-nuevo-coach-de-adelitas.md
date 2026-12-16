@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "El argentino, con 375 juegos en la organización entre Dorados y Adelitas, será el head coach en la temporada 2026."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/0a99efd0-fe31-432c-8568-f4564d38e60d
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/santiago-belza-nuevo-coach-de-adelitas.png
 fuente: Prensa LNBP
 ---
 Adelitas de Chihuahua ya tiene timonel para la temporada 2026 de la LNBP Femenil: el argentino Santiago Belza, nacido en Mar del Plata el 3 de agosto de 1988.

@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Chihuahua ganó 89-76 el tercer juego de la Final de Zona en el MBA, cerró la serie 2-1 y enfrentará a Panteras de Aguascalientes por el título."
 autor: Redacción 14 Segundos
 categoria: Playoffs LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/35fdf326-28a4-40da-af17-fb742da6d174
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/adelitas-elimina-a-fuerza-regia-quinta-final.png
 fuente: Prensa LNBP
 ---
 Las **Adelitas de Chihuahua** siguen escribiendo historia en la LNBP Femenil. En el juego decisivo de la Final de Zona, disputado en el Gimnasio Manuel Bernardo Aguirre, vencieron **89-76 a Fuerza Regia Femenil**, cerraron la serie 2-1 y aseguraron su **quinta final consecutiva**. Según la liga, son el único equipo que ha estado presente en todas las series por el campeonato desde que existe el circuito.

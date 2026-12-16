@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La liga femenil jugará del 12 de marzo al 30 de mayo; la varonil, con 14 equipos, volverá el 23 de julio tras el Mundial."
 autor: Redacción 14 Segundos
 categoria: LNBP
-imagen: https://lnbp-cms-production.up.railway.app/assets/c2110c4d-7962-4e31-85a3-55dfd09e33aa
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/lnbp-anuncia-fechas-2026-femenil-y-varonil.png
 fuente: Prensa LNBP
 ---
 La Liga Nacional de Baloncesto Profesional dio a conocer el calendario de su temporada 2026 en una conferencia encabezada por su presidente, Sergio Ganem. Entre ambas ramas, la actividad durará ocho meses, con una pausa durante las semanas del Mundial.

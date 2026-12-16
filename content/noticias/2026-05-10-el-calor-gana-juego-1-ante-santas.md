@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Las cancunenses ganaron 80-74 en el Poliforum tras ir abajo casi todo el partido, con 22 puntos de Jerkaila Jordan y 21 de Iimar'I Thomas."
 autor: Redacción 14 Segundos
 categoria: Playoffs LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/87967fbc-51b5-4dd4-93b6-a494017efa0c
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/el-calor-gana-juego-1-ante-santas.png
 fuente: Prensa LNBP
 ---
 **El Calor de Cancún Femenil** se llevó el primer juego de la semifinal de zona ante **Santas del Potosí**. En el Poliforum de Cancún, las locales ganaron **80-74** después de remar contra la corriente durante tres cuartos.

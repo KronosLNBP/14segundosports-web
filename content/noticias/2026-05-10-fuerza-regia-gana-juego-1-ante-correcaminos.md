@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Las regias vencieron 109-90 a Correcaminos UAT en la Arena Mobil, con 25 puntos de su capitana Delicia Washington, y tomaron ventaja de 1-0."
 autor: Redacción 14 Segundos
 categoria: Playoffs LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/d47a12ec-cab0-44a6-991e-a09db58bbcd9
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/fuerza-regia-gana-juego-1-ante-correcaminos.png
 fuente: Prensa LNBP
 ---
 **Fuerza Regia Femenil** abrió con triunfo su semifinal de zona. Ante una gran entrada en la Arena Mobil, el equipo de Carlos Alonso venció **109-90 a Correcaminos UAT** y se puso 1-0 en la serie al mejor de tres.

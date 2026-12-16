@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Las potosinas ganaron 83-76 en el Auditorio Miguel Barragán y dividieron la serie; Kaia Harrison anotó 19 puntos."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/20501fcf-1819-427a-9ff8-0d09c07a5f29
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/santas-vence-a-freseras-divide-serie.png
 fuente: Prensa LNBP
 ---
 **Santas del Potosí** volvió a sonreír. En el Auditorio Miguel Barragán, las potosinas vencieron **83-76 a Freseras de Irapuato**, cortaron una racha negativa y dividieron la serie 1-1.

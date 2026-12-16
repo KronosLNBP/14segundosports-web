@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La ala-pívot estadounidense, que impuso récords con Rojas de Veracruz, firma con Chihuahua para 2026."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/5d1a9d02-9c7f-49ff-9859-94d6a044a216
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/stasha-carey-regresa-a-mexico-con-adelitas.png
 fuente: Prensa LNBP
 ---
 Adelitas de Chihuahua firmó a la ala-pívot estadounidense Stasha Carey, de 1.88 metros, nacida en Cleveland, Ohio, el 16 de noviembre de 1995. Es su regreso a la LNBP Femenil.

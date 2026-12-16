@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Las regias ganaron 78-62 en Irapuato en el primer duelo de la última serie de la fase regular; Batabe Zempare encabezó a las locales con 14 puntos."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/3330b86c-1205-43c6-8a03-ead251a0722c
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/fuerza-regia-vence-a-freseras-en-irapuato.png
 fuente: Prensa LNBP
 ---
 **Fuerza Regia Femenil** se llevó el primer partido de su serie en Irapuato al vencer **78-62 a Freseras** en el Inforum.

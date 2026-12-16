@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Las dos jugadoras que llevaron al equipo a sus primeros playoffs repiten en Ciudad Victoria para 2026."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/6ba6ff8f-34dd-4f4f-aec4-c1582579b68c
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/cryor-y-reeves-regresan-a-correbasket.png
 fuente: Prensa LNBP
 ---
 CorreBasket Femenil recupera a dos piezas de su primera clasificación a playoffs. La guardia estadounidense Ciani Cryor y la pívot Brittany Reeves, de 1.96 metros, regresan para una segunda etapa con el equipo de la UAT en la temporada 2026 de la LNBP Femenil.

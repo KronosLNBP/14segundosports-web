@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Las cancunenses vencieron 64-37 a la selección femenil de la Universidad Modelo en el Poliforum Cancún."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/c979972e-b87b-4a56-8897-c863e6d07a8a
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/el-calor-gana-su-primer-partido-de-preparacion.png
 fuente: Prensa LNBP
 ---
 El Calor de Cancún Femenil tuvo su primer partido de preparación rumbo a la temporada 2026 y lo resolvió con autoridad: 64-37 sobre la selección femenil de la Universidad Modelo, en el Poliforum Cancún.

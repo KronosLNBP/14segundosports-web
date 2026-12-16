@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Las cancunenses ganaron 80-61 en el Poliforum, dividieron la serie con las potosinas y llegan a los playoffs con 17 puntos de Shae Kelley."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/3657603a-db05-42d6-8719-ee24a5fa5cb1
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/el-calor-cierra-fase-regular-ante-santas.png
 fuente: Prensa LNBP
 ---
 **El Calor de Cancún Femenil** se despidió de la fase regular con un triunfo claro. En el segundo juego de la serie 8, disputado en el Poliforum de Cancún, venció **80-61 a Santas del Potosí** y emparejó la serie.

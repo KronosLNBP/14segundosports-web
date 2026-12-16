@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La estadounidense, campeona de liga y copa en Bielorrusia con BK Gorizont, llega como refuerzo para la temporada 2026 de la LNBP Femenil."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/e1feaa59-2d95-4cae-a501-9a622fcfce2f
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/el-calor-firma-a-antwainette-walker.png
 fuente: Prensa LNBP
 ---
 **El Calor de Cancún Femenil** presentó a la estadounidense **Antwainette Walker**, originaria de Lisle, Illinois, como nueva refuerzo para la temporada 2026 de la LNBP Femenil.

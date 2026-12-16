@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La guardia de 23 años, Novata del Año 2025 en Puerto Rico, es el quinto refuerzo de las cancunenses."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/1dfaf099-06d0-48bc-b18c-42fb1436da94
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/nina-de-leon-quinto-refuerzo-de-el-calor.png
 fuente: Prensa LNBP
 ---
 El Calor de Cancún Femenil anunció a la guardia puertorriqueña Nina de León Negrón como su quinto refuerzo para la temporada 2026 de la LNBP Femenil.

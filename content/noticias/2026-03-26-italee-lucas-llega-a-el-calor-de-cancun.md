@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La base de 37 años, seleccionada de Angola, llega desde el Líbano para reforzar a las cancunenses en la LNBP Femenil."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/82961b39-d0c0-4217-ad19-10a3f7103adf
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/italee-lucas-llega-a-el-calor-de-cancun.png
 fuente: Prensa LNBP
 ---
 El Calor de Cancún Femenil anunció la contratación de Italee Malina Lucas, base de 37 años que se integra al plantel para lo que resta de la temporada 2026 de la Liga Caliente.mx LNBP Femenil.

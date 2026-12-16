@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La seleccionada mexicana, Mexicana Más Valiosa en la temporada debut del equipo, vuelve a Cancún."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/2640fa2a-0c9e-43a0-97cc-bd2426a61482
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/alexia-lagunas-primer-refuerzo-de-el-calor.png
 fuente: Prensa LNBP
 ---
 El Calor de Cancún Femenil arrancó la conformación de su plantel 2026 con una cara conocida: la seleccionada mexicana Carmen Alexia González Lagunas, conocida como Alexia Lagunas, es su primer refuerzo confirmado.

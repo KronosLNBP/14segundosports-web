@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Las cancunenses ganaron 97-78 en el Poliforum con 22 puntos de Kiara Leslie y ligaron su cuarta victoria."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/3dd50d76-5d2c-45fa-a929-61e4195448d0
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/el-calor-barre-a-correcaminos-y-suma-cuatro.png
 fuente: Prensa LNBP
 ---
 El Calor de Cancún Femenil cerró su primera serie en casa con barrida. En el Poliforum Cancún, el equipo de Giovanni Rivera venció 97-78 a Correcaminos Femenil y llegó a cuatro triunfos seguidos, sin derrotas, en la temporada 2026 de la LNBP Femenil.

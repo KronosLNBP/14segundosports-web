@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Las cancunenses (7-5) reciben a las campeonas Panteras de Aguascalientes, que llegan con marca perfecta de 12-0, el 23 y 24 de abril."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/2633a73b-8577-455d-81ed-be1ba50b3df0
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/el-calor-recibe-a-panteras-invictas.png
 fuente: Prensa LNBP
 ---
 **El Calor de Cancún Femenil** regresa a casa con un reto mayúsculo. En la serie 7 de la LNBP Femenil, el equipo de Giovani Rivera recibe en el Poliforum de Cancún a **Panteras de Aguascalientes**, campeonas vigentes y líderes invictas con marca de 12-0.

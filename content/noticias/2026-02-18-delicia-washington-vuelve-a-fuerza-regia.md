@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La guardia, líder anotadora del AfroBasket 2025 con Sudán del Sur, vuelve a las regias para la temporada 2026."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/923e6271-02a6-45bf-896f-a1c23e5be99c
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/delicia-washington-vuelve-a-fuerza-regia.png
 fuente: Prensa LNBP
 ---
 Fuerza Regia Femenil anunció el regreso de la guardia Delicia Washington para la temporada 2026 de la LNBP Femenil. En 2024 fue campeona con las regias y MVP de la final.

@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Las campeonas ganaron 94-75 en Monterrey con 25 puntos de Kaleena Lewis y siguen perfectas en la LNBP Femenil."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/03c8118c-3d4a-4c55-87db-036716700d1c
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/panteras-barre-a-fuerza-regia-en-monterrey.png
 fuente: Prensa LNBP
 ---
 Panteras de Aguascalientes completó la barrida de visita en Monterrey. Las campeonas vencieron 94-75 a Fuerza Regia en la Arena Mobil, se llevaron el segundo juego de la serie y quedaron con marca perfecta de 4-0 en la temporada 2026 de la LNBP Femenil.

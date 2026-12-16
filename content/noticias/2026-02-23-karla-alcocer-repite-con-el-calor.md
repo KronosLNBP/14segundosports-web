@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La base quintanarroense, primera mujer de Chetumal en jugar como profesional, es la refuerzo número 11."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/2e3a8a2b-2540-4ff4-bffb-09dd57c78aaf
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/karla-alcocer-repite-con-el-calor.png
 fuente: Prensa LNBP
 ---
 El Calor de Cancún Femenil apostó otra vez por el talento local: la base Karla Liduvina Alcocer Pinkney, de 28 años y nacida en Chetumal, fue confirmada como su refuerzo número 11 para la temporada 2026.

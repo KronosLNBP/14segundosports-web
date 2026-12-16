@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Chihuahua ganó 94-91 en la Arena Mobil en un duelo con 30 cambios de ventaja y empató 1-1 la Final de Zona de la LNBP Femenil."
 autor: Redacción 14 Segundos
 categoria: Playoffs LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/54bbcd53-a2b3-431c-876e-985f119836e8
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/adelitas-empata-final-de-zona-ante-fuerza-regia.png
 fuente: Prensa LNBP
 ---
 **Adelitas de Chihuahua** salvó la temporada en la Arena Mobil. En el segundo juego de la Final de Zona, el equipo de Santiago Belza venció **94-91 a Fuerza Regia Femenil** y empató la serie 1-1, en un partido que tuvo **30 cambios de ventaja**.
