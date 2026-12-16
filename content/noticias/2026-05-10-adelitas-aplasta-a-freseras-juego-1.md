@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Chihuahua ganó 95-47 en el MBA, con cinco jugadoras en dobles dígitos y 24 puntos de Sydney Wallace, y quedó a un triunfo de la final de zona."
 autor: Redacción 14 Segundos
 categoria: Playoffs LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/9d3164d5-b167-4def-9356-39eddfa22bf9
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/adelitas-aplasta-a-freseras-juego-1.png
 fuente: Prensa LNBP
 ---
 **Adelitas de Chihuahua** arrancó los playoffs de la LNBP Femenil con una exhibición. En el Gimnasio Manuel Bernardo Aguirre, las de Santiago Belza vencieron **95-47 a Freseras de Irapuato** en el primer juego de la semifinal de la Zona Punto CHG.

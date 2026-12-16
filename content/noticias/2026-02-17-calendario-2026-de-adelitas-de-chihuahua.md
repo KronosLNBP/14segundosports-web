@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Chihuahua debuta el 13 de marzo ante Panteras y jugará en casa en el Gimnasio Manuel Bernardo Aguirre."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/692e7111-6029-41c5-a415-dfe5fd8c20df
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/calendario-2026-de-adelitas-de-chihuahua.png
 fuente: Prensa LNBP
 ---
 Adelitas de Chihuahua comenzará la temporada 2026 de la LNBP Femenil el 13 de marzo, de visita ante Panteras de Aguascalientes en el Auditorio Hermanos Carreón. Será la quinta campaña del club, que ha jugado cuatro finales y ganó el título de 2023.

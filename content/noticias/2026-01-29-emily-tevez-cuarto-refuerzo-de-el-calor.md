@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La alera, con amplia trayectoria en Centroamérica, es la cuarta incorporación del equipo para 2026."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/a90bbf3a-6d9a-4292-8bec-ccd9cef19598
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/emily-tevez-cuarto-refuerzo-de-el-calor.png
 fuente: Prensa LNBP
 ---
 El Calor de Cancún Femenil sumó a la alera salvadoreña Emily Michelle Tevez Morán como su cuarto refuerzo para la temporada 2026 de la LNBP Femenil, en la que hará su debut en el baloncesto mexicano.

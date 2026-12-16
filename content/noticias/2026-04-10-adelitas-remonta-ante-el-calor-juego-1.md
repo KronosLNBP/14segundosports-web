@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Chihuahua se repuso de un primer cuarto adverso de 31-23 y venció 80-77 a El Calor de Cancún Femenil en el Poliforum, con 20 puntos de Zaay Green."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/d19dccd0-1d03-4d29-a5d1-59f7cabf4680
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/adelitas-remonta-ante-el-calor-juego-1.png
 fuente: Prensa LNBP
 ---
 **Adelitas de Chihuahua** se llevó un partido de alta intensidad en el Poliforum de Cancún. En el primer juego de la serie 5 de la LNBP Femenil, las chihuahuenses vencieron **80-77 a El Calor de Cancún Femenil**.

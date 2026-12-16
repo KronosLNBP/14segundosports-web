@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Las potosinas vencieron 71-67 a El Calor de Cancún Femenil en el Poliforum y empataron 1-1 la semifinal de zona; el juego decisivo será en San Luis Potosí."
 autor: Redacción 14 Segundos
 categoria: Playoffs LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/0401d52a-0b46-4485-a74b-2fb08ae3c104
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/santas-empata-semifinal-ante-el-calor.png
 fuente: Prensa LNBP
 ---
 La semifinal entre **El Calor de Cancún Femenil** y **Santas del Potosí** se irá al límite. En el segundo juego, disputado en el Poliforum de Cancún, las potosinas se impusieron **71-67** y emparejaron la serie a un triunfo por bando.

@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Chihuahua venció 84-72 a Panteras de Aguascalientes en el MBA y terminó la temporada regular en tercer lugar con marca de 12-4."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/a75f5c0a-31e4-4ad1-87d9-d10d41009631
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/adelitas-vence-a-panteras-cierre-fase-regular.png
 fuente: Prensa LNBP
 ---
 **Adelitas de Chihuahua** cerró la fase regular de la LNBP Femenil con una victoria de **84-72 sobre Panteras de Aguascalientes**, líder general del torneo, en el Gimnasio Manuel Bernardo Aguirre.

@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La base estadounidense-puertorriqueña es la incorporación número 12 de las cancunenses para 2026."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/6b94833b-c35e-49fd-9439-38abea0612cd
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/charity-harris-refuerzo-de-el-calor.png
 fuente: Prensa LNBP
 ---
 El Calor de Cancún Femenil presentó a la base Charity Harris como su refuerzo número 12 para la temporada 2026 de la LNBP Femenil. Será su primera experiencia en México.

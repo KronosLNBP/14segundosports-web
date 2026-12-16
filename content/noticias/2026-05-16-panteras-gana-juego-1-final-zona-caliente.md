@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Aguascalientes ganó 103-83 en el Hermanos Carreón con 22 puntos de Kaleena Lewis y quedó a un triunfo de la Gran Final."
 autor: Redacción 14 Segundos
 categoria: Playoffs LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/0fd5a796-9aa6-4c59-9520-9534ee053903
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/panteras-gana-juego-1-final-zona-caliente.png
 fuente: Prensa LNBP
 ---
 **Panteras de Aguascalientes** abrió la final de la Zona Caliente con autoridad. En el Hermanos Carreón, el equipo de José Antonio Santaella venció **103-83 a El Calor de Cancún** y tomó ventaja de 1-0.

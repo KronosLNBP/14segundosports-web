@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Chihuahua ganó 85-61 en el Inforum gracias a un segundo cuarto de 26-7; Freseras se juega ahora la pelea por playoffs ante Correcaminos."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/ab4f1bad-edfa-43d6-a8f5-ecda53c86fd9
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/adelitas-vence-a-freseras-en-irapuato.png
 fuente: Prensa LNBP
 ---
 **Adelitas de Chihuahua** se llevó también el segundo juego de su serie en el Inforum de Irapuato al vencer **85-61 a Freseras**. La diferencia se marcó en el segundo cuarto, que las visitantes ganaron 26-7. Freseras reaccionó en el tercer periodo, pero Chihuahua sostuvo la ventaja hasta el final.

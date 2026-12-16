@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La guardia estadounidense promedió 35.6 puntos en Arabia Saudita y se suma al plantel de Chihuahua."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/3a44d764-cfbe-4263-a955-e304be443c01
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/kwanza-murray-firma-con-adelitas.png
 fuente: Prensa LNBP
 ---
 Adelitas de Chihuahua agregó poder ofensivo con la guardia estadounidense Kwanza Murray, de 1.70 metros, nacida en Summerville, Carolina del Sur, el 30 de junio de 1996.

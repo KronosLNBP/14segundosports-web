@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La ala-pívot estadounidense de 1.92 metros llega desde Taiwán para su primera temporada en México."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/e51ee420-0c3b-487a-9430-fdce66e66d1d
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/emily-maupin-decimo-refuerzo-de-el-calor.png
 fuente: Prensa LNBP
 ---
 El Calor de Cancún Femenil confirmó a la ala-pívot estadounidense Emily Maupin como su décimo refuerzo para la temporada 2026 de la LNBP Femenil. México será el cuarto país en su carrera.

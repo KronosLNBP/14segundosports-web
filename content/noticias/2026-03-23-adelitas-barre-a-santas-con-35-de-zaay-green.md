@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Chihuahua aplastó 91-56 a Santas del Potosí en el Gimnasio Manuel Bernardo Aguirre y emparejó su récord en 2-2."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/d30136ad-67a2-4d41-98bb-3435c8e325a4
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/adelitas-barre-a-santas-con-35-de-zaay-green.png
 fuente: Prensa LNBP
 ---
 Adelitas de Chihuahua aprovechó su primera serie en casa para enderezar el camino. En la jornada 4 de la LNBP Femenil, las chihuahuenses vencieron 91-56 a Santas del Potosí en el Gimnasio Manuel Bernardo Aguirre, completaron la barrida y dejaron su marca en 2-2.

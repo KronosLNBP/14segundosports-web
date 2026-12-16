@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La jugadora de 1.97 metros, con títulos de Superliga y Copa de Rusia, se suma al equipo femenil para el resto de la temporada 2026."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/5db2436c-c3fc-4631-a600-ed3bb954413f
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/el-calor-firma-a-elizaveta-shabanova.png
 fuente: Prensa LNBP
 ---
 **El Calor de Cancún Femenil** anunció la llegada de la pívot rusa **Elizaveta Shabanova** para lo que resta de la temporada 2026 de la LNBP Femenil. La jugadora, de 28 años y 1.97 metros de estatura, ya se reportó con el equipo y vivirá su primera experiencia profesional en México.

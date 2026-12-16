@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "El equipo mostró su roster y sus nuevos uniformes en el Poliforum Cancún, a días de iniciar su segunda temporada."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/ce73ffcb-93e7-4b92-b036-b0bc65869108
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/el-calor-presenta-plantel-y-uniforme-2026.png
 fuente: Prensa LNBP
 ---
 El Calor de Cancún Femenil hizo su presentación oficial rumbo a la temporada 2026 de la Liga Caliente.mx LNBP Femenil. En el centro de la duela del Poliforum Cancún, ante medios, autoridades, patrocinadores y aficionados, el club mostró a su plantel y sus nuevos uniformes.

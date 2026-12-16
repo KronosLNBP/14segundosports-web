@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La seleccionada mexicana de Puerto Vallarta, revelación del año con Freseras, llega a Aguascalientes."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/d004f794-6f63-4ca6-a8b2-f7bafada84b7
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/mayra-gil-primer-fichaje-de-panteras-femenil.png
 fuente: Prensa LNBP
 ---
 Panteras de Aguascalientes presentó a Mayra Gil Ramírez como su primera jugadora para la defensa del campeonato de la LNBP Femenil en 2026.

@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La ala-pívot estadounidense de 24 años, campeona con Stanford, es el refuerzo número 13 de las cancunenses."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/5af4627d-83f8-41a7-bd0a-57899668d94a
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/ashten-prechtel-refuerza-a-el-calor.png
 fuente: Prensa LNBP
 ---
 El Calor de Cancún Femenil anunció a la ala-pívot estadounidense Ashten Prechtel como su refuerzo número 13 para la temporada 2026 de la Liga Caliente.mx LNBP Femenil.

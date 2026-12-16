@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "León ganó 83-80 a Freseras en el Módulo COMUDAJ y dejó la primera serie entre ambas 1-1."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/b99649a0-fe55-4060-9bab-16a2d645579e
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/abejas-empata-el-clasico-del-bajio-en-irapuato.png
 fuente: Prensa LNBP
 ---
 Abejas de León Femenil se llevó el segundo duelo del Clásico del Bajío al vencer 83-80 a Freseras Basquetbol en el Módulo COMUDAJ de Irapuato. Con el resultado, la primera serie de 2026 entre ambos equipos quedó dividida 1-1.

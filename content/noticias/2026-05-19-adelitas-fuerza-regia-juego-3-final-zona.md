@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Con la Final de Zona empatada 1-1, Chihuahua y Monterrey disputan un tercer juego para definir al rival de Panteras de Aguascalientes."
 autor: Redacción 14 Segundos
 categoria: Playoffs LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/97b77cad-130d-4895-abee-98b68f42936c
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/adelitas-fuerza-regia-juego-3-final-zona.png
 fuente: Prensa LNBP
 ---
 La Final de Zona de la LNBP Femenil se resolverá en un solo partido. **Adelitas de Chihuahua** y **Fuerza Regia Femenil** se dividieron los dos primeros juegos en la Arena Mobil de Monterrey y ahora se miden en el **Gimnasio Manuel Bernardo Aguirre** el martes 19 de mayo a las 20:00 horas.

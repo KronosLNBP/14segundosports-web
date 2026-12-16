@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Chihuahua y Monterrey llegan empatadas con marca de 10-2 y en racha a una serie de dos juegos que puede definir los primeros lugares."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/7cb18eee-007b-4c74-869d-1f3bca0ae5fa
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/previa-clasico-adelitas-fuerza-regia.png
 fuente: Prensa LNBP
 ---
 La rivalidad más intensa de la LNBP Femenil vuelve a la duela. **Adelitas de Chihuahua** y **Fuerza Regia Femenil** se enfrentan en el Gimnasio Manuel Bernardo Aguirre en las jornadas 13 y 14, ambas con marca de 10-2: las locales con 10 victorias seguidas y las regias con ocho. Solo Panteras de Aguascalientes, invicta con 12-0, está por encima en la tabla general.

@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "El entrenador de Celaya, con más de 22 años en el baloncesto internacional, dirigirá la segunda temporada del equipo."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/7cffe279-c97a-4d80-b158-2376e8dd5bfb
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/giovanni-rivera-head-coach-de-el-calor-femenil.png
 fuente: Prensa LNBP
 ---
 El Calor de Cancún Femenil ya tiene head coach para la temporada 2026 de la LNBP Femenil: el guanajuatense Giovanni Rivera, originario de Celaya.

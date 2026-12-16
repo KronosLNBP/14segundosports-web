@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La alera estadounidense, MVP de la liga finlandesa, refuerza a Chihuahua para la LNBP Femenil 2026."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/62012ba2-91c8-4bb9-b0ce-e8c9cae17d2c
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/mia-loyd-firma-con-adelitas.png
 fuente: Prensa LNBP
 ---
 Adelitas de Chihuahua sumó a la alera estadounidense Mia Loyd, de 1.81 metros, nacida en Minneapolis el 1 de marzo de 1994 y formada en la Universidad de North Dakota.

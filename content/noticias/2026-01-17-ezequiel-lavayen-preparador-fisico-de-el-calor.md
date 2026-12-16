@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Campeón de la LNBP 2024 con Diablos Rojos, se integra al cuerpo técnico de Giovanni Rivera."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/f3f4341f-e80a-4f31-8f73-e0aa524ff03b
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/ezequiel-lavayen-preparador-fisico-de-el-calor.png
 fuente: Prensa LNBP
 ---
 El Calor de Cancún presentó al argentino Ezequiel Lavayen como preparador físico de su equipo femenil para la temporada 2026 de la LNBP Femenil.

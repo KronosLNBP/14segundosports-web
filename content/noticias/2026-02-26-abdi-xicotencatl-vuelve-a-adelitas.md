@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La base mexiquense, Mexicana Más Valiosa de 2023, vuelve al equipo con el que fue subcampeona en 2025."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/db88de2a-cd7a-4c13-88ee-4ed820dceceb
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/abdi-xicotencatl-vuelve-a-adelitas.png
 fuente: Prensa LNBP
 ---
 La base Abdi Jahdai Xicoténcatl, de 27 años y 1.65 metros, vuelve a Adelitas de Chihuahua para la temporada 2026 de la LNBP Femenil.

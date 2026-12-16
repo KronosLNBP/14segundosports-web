@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La escolta estadounidense, que ya jugó en la LNBP Femenil con Fuerza Regia, es el sexto refuerzo cancunense."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/242e1099-7437-4324-9948-8e8c62111cf4
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/alexis-jones-sexto-refuerzo-de-el-calor.png
 fuente: Prensa LNBP
 ---
 El Calor de Cancún Femenil confirmó a la escolta estadounidense Alexis Michelle Jones como su sexto refuerzo para la temporada 2026 de la LNBP Femenil.

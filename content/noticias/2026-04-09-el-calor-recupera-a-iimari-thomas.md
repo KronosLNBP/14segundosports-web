@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La ala-pívot estadounidense vuelve a Cancún para la segunda mitad de la temporada de la LNBP Femenil tras promediar 15.1 puntos el año pasado."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/1f0049f4-3b64-4d90-8d07-c20830003c8a
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/el-calor-recupera-a-iimari-thomas.png
 fuente: Prensa LNBP
 ---
 **El Calor de Cancún Femenil** anunció el regreso de la estadounidense **Iimar'I Thomas** para reforzar al equipo en la segunda mitad de la temporada 2026. Será su segunda etapa con el club.

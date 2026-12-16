@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Las campeonas vencieron 89-74 a Freseras en el Gimnasio Hermanos Carreón y llegaron a 6-0 en la LNBP Femenil."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/56fd8ef5-1cd7-47c2-ae6c-23e8c4527939
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/panteras-barren-a-freseras-y-siguen-invictas.png
 fuente: Prensa LNBP
 ---
 Panteras de Aguascalientes sigue sin conocer la derrota en la temporada 2026 de la LNBP Femenil. Las monarcas defensoras se impusieron 89-74 a Freseras de Irapuato en el Gimnasio Hermanos Carreón, completaron la barrida de la serie y pusieron su marca en 6-0, la única sin derrotas de la liga.

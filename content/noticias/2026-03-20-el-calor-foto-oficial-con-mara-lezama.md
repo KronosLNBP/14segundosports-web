@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Mara Lezama acompañó al equipo femenil en el Poliforum Cancún antes de su serie en casa ante Correcaminos."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/8827167f-93aa-4bc9-b10e-0dc23746e191
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/el-calor-foto-oficial-con-mara-lezama.png
 fuente: Prensa LNBP
 ---
 La gobernadora de Quintana Roo, Mara Lezama Espinosa, posó con jugadoras y cuerpo técnico de El Calor de Cancún Femenil para la foto oficial de la temporada 2026, tomada en el centro de la duela del Poliforum Cancún.

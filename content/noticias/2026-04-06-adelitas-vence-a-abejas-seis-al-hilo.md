@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Chihuahua ganó 78-53 en el MBA, con 16 puntos de Danielle Adams y nueve jugadoras en la hoja de anotación, y llegó a marca de 6-2."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/1b6465a6-0f21-4a3f-be91-e6d2740506b2
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/adelitas-vence-a-abejas-seis-al-hilo.png
 fuente: Prensa LNBP
 ---
 **Adelitas de Chihuahua** completó la serie ante **Abejas de León Femenil** con otra victoria clara en el Gimnasio Manuel Bernardo Aguirre: **78-53** en la jornada 8 de la LNBP Femenil. Nueve jugadoras de Chihuahua anotaron y el equipo tiró 48% de campo, contra 29% de León.

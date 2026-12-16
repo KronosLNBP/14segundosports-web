@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La alera nayarita, tricampeona de Zona con Chihuahua, renueva para la LNBP Femenil 2026."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/38adbc9f-3d43-440f-a7bf-4a2cd0200733
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/saide-peraza-cuarta-temporada-con-adelitas.png
 fuente: Prensa LNBP
 ---
 Saide Peraza Vargas seguirá vistiendo la camiseta de Adelitas de Chihuahua. La alera nacida en Tecuala, Nayarit, el 9 de junio de 1997, jugará su cuarta temporada con el club en la LNBP Femenil.

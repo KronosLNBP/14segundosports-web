@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La armadora estadounidense de 1.88 metros, elegida en el Draft de la WNBA, llega desde Chipre."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/02b6cab8-3945-437b-a416-b5fddbb2620a
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/zaay-green-firma-con-adelitas.png
 fuente: Prensa LNBP
 ---
 Adelitas de Chihuahua sumó a la base armadora estadounidense Zaay Green, de 1.88 metros, nacida en Duncanville, Texas, el 25 de marzo de 2000, para la temporada 2026 de la LNBP Femenil.

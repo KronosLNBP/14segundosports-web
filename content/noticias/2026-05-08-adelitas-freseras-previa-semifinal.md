@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La mejor defensa de la liga, Chihuahua, abre la semifinal de zona en el MBA ante Irapuato, que llega como sexto lugar."
 autor: Redacción 14 Segundos
 categoria: Playoffs LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/ce1c36ec-5ff0-4e99-b1b1-ac7b2584ea4b
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/adelitas-freseras-previa-semifinal.png
 fuente: Prensa LNBP
 ---
 Los playoffs de la LNBP Femenil arrancan en Chihuahua. **Adelitas**, tercer lugar de la fase regular con marca de 12-4, se mide a **Freseras de Irapuato** (4-12) en la semifinal de la Zona Punto CHG, al mejor de tres juegos con formato 2-1. Irapuato se quedó con el sexto puesto tras un desempate con Correcaminos de la UAT Femenil.

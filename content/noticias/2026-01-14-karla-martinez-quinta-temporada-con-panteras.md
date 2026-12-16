@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La alera zacatecana, seleccionada mexicana y medallista de plata en Centrobasket 2022, repite con las campeonas."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/45805875-037b-4afe-a9c9-87d6d5fe0a1b
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/karla-martinez-quinta-temporada-con-panteras.png
 fuente: Prensa LNBP
 ---
 Panteras de Aguascalientes confirmó a la alera Karla Alejandra Martínez Hidalgo para la temporada 2026 de la LNBP Femenil, que será su quinta con el club.

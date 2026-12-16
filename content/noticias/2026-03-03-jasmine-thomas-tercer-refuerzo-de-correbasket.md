@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La base estadounidense llega desde la liga turca para reforzar al equipo de la UAT."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/8b29dbf6-e287-4859-8ea7-e8e0e3e129a5
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/jasmine-thomas-tercer-refuerzo-de-correbasket.png
 fuente: Prensa LNBP
 ---
 CorreBasket Femenil, que representa a la Universidad Autónoma de Tamaulipas, anunció a la base estadounidense Jasmine Thomas como su tercer refuerzo para la temporada 2026 de la LNBP Femenil.

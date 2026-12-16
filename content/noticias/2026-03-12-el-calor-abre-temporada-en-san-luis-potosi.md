@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Las cancunenses abren la LNBP Femenil 2026 ante Santas del Potosí, que vuelve a la liga tras un año de ausencia."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/fcfa3c1f-0739-4599-937d-486d8dffc697
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/el-calor-abre-temporada-en-san-luis-potosi.png
 fuente: Prensa LNBP
 ---
 El Calor de Cancún Femenil inicia su segunda temporada en la Liga Caliente.mx LNBP Femenil con una serie de visita en el Auditorio Miguel Barragán de San Luis Potosí. Los juegos ante Santas del Potosí serán el jueves 12 y el viernes 13 de marzo a las 20:00 (21:00 en Quintana Roo).

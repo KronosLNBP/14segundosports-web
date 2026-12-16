@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Las campeonas superaron 85-55 a Abejas, con 19 puntos de Kaleena Lewis, y mantienen su arranque perfecto en la temporada 2026."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/24e295e6-274b-429d-aef7-551539568b58
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/panteras-12-victorias-sin-perder.png
 fuente: Prensa LNBP
 ---
 **Panteras de Aguascalientes** sigue sin conocer la derrota. Las campeonas vencieron **85-55 a Abejas de León** y estiraron a **12-0** su marca en la temporada 2026 de la LNBP Femenil.

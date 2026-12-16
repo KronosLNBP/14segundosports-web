@@ -1141,5 +1141,917 @@
     "kicker": "G League · Arena CDMX",
     "titulo": "Capitanes barre al Hustle",
     "pie": "124-120 y 99-94"
+  },
+  "mayra-gil-primer-fichaje-de-panteras-femenil": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Mayra Gil, primera contratación de Panteras para defender el título",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "giovanni-rivera-head-coach-de-el-calor-femenil": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Giovanni Rivera toma el banquillo de El Calor de Cancún Femenil",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "karla-martinez-quinta-temporada-con-panteras": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Karla Martínez seguirá con Panteras por quinta temporada",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "ezequiel-lavayen-preparador-fisico-de-el-calor": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "El argentino Ezequiel Lavayen será preparador físico de El Calor Femenil",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "alexia-lagunas-primer-refuerzo-de-el-calor": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Alexia Lagunas, la primera confirmada de El Calor de Cancún para 2026",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "dulce-perez-repite-con-el-calor": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "La cancunense Dulce Pérez renueva con El Calor",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "emily-tevez-cuarto-refuerzo-de-el-calor": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "La salvadoreña Emily Tevez se suma a El Calor de Cancún",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "lnbp-anuncia-fechas-2026-femenil-y-varonil": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "La LNBP define fechas 2026: Femenil arranca en marzo y Varonil en julio",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "nina-de-leon-quinto-refuerzo-de-el-calor": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "La puertorriqueña Nina de León llega a El Calor de Cancún",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "alexis-jones-sexto-refuerzo-de-el-calor": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Alexis Jones, campeona de la WNBA, refuerza a El Calor de Cancún",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "zaay-green-firma-con-adelitas": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Zaay Green, ex Alabama, firma con Adelitas de Chihuahua",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "maritza-espinoza-septimo-refuerzo-de-el-calor": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "La pívot jalisciense Maritza Espinoza se une a El Calor de Cancún",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "calendario-2026-de-adelitas-de-chihuahua": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Adelitas abrirá su quinta temporada en Aguascalientes",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "calendario-2026-de-el-calor-de-cancun": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "El Calor de Cancún ya tiene calendario para la LNBP Femenil 2026",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "jerkaila-jordan-octavo-refuerzo-de-el-calor": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Jerkaila Jordan, de Mississippi State a El Calor de Cancún",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "panteras-abre-temporada-ante-adelitas": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Panteras arrancará la defensa del título recibiendo a Adelitas",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "delicia-washington-vuelve-a-fuerza-regia": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Delicia Washington, MVP de la final 2024, regresa a Fuerza Regia",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "destiny-pitts-regresa-a-fuerza-regia": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Destiny Pitts vuelve a Fuerza Regia Femenil",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "jordi-vizcaino-nuevo-coach-de-correcaminos": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "El español Jordi Vizcaíno dirigirá a Correcaminos Femenil",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "stasha-carey-regresa-a-mexico-con-adelitas": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Stasha Carey regresa a México para jugar con Adelitas",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "danielle-rainey-noveno-refuerzo-de-el-calor": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Danielle Rainey llega a El Calor de Cancún con experiencia europea",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "emily-maupin-decimo-refuerzo-de-el-calor": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Emily Maupin, décima incorporación de El Calor de Cancún",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "karla-alcocer-repite-con-el-calor": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "La chetumaleña Karla Alcocer repite con El Calor de Cancún",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "kristina-higgins-firma-con-adelitas": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Kristina Higgins, ex Baylor, debutará en México con Adelitas",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "llegan-las-refuerzos-de-el-calor-de-cancun": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Llegan a Cancún las primeras refuerzos de El Calor Femenil",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "anete-steinberga-firma-con-adelitas": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "La capitana de Letonia, Anete Steinberga, jugará con Adelitas",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "saide-peraza-cuarta-temporada-con-adelitas": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Saide Peraza Vargas va por su cuarta temporada con Adelitas",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "abdi-xicotencatl-vuelve-a-adelitas": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Abdi Xicoténcatl regresa a Adelitas de Chihuahua",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "el-calor-firma-alianza-con-anahuac-cancun": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "El Calor de Cancún firma alianza académica con la Anáhuac Cancún",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "el-calor-inicia-pretemporada-2026": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "El Calor de Cancún Femenil arranca su pretemporada",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "karina-ortiz-regresa-a-adelitas": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "La michoacana Karina Ortiz repite con Adelitas",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "charity-harris-refuerzo-de-el-calor": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Charity Harris, bicampeona de Centrobasket, refuerza a El Calor",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "mia-loyd-firma-con-adelitas": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Mia Loyd llega a Adelitas en su primera aventura en México",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "cryor-y-reeves-regresan-a-correbasket": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Ciani Cryor y Brittany Reeves vuelven a CorreBasket",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "jasmine-thomas-tercer-refuerzo-de-correbasket": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Jasmine Thomas, tercera contratación de CorreBasket",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "amarah-coleman-llega-a-abejas": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Abejas de León Femenil incorpora a la guardia Amarah Coleman",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "hazel-ramirez-firma-con-correbasket": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "La seleccionada mexicana Hazel Ramírez se une a CorreBasket",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "jannon-otto-seleccionada-de-uganda-a-correbasket": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "CorreBasket suma a Jannon Otto, seleccionada de Uganda",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "el-calor-gana-su-primer-partido-de-preparacion": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "El Calor de Cancún gana su primer ensayo de pretemporada",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "kwanza-murray-firma-con-adelitas": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Kwanza Murray, anotadora prolífica, jugará con Adelitas en 2026",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "santiago-belza-nuevo-coach-de-adelitas": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Santiago Belza asume el mando de Adelitas de Chihuahua",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "ashten-prechtel-refuerza-a-el-calor": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Ashten Prechtel, exjugadora de la WNBA, llega a El Calor de Cancún",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "el-calor-presenta-plantel-y-uniforme-2026": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "El Calor de Cancún Femenil presenta plantel y uniformes para 2026",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "esmery-martinez-firma-con-panteras": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Panteras ficha a la dominicana Esmery Martínez, ex New York Liberty",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "alisia-jenkins-vuelve-a-adelitas": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Alisia Jenkins regresa a Adelitas para su segunda temporada",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "correbasket-arranca-con-triunfo-ante-abejas": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "CorreBasket Femenil estrena la temporada con paliza a Abejas",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "el-calor-abre-temporada-en-san-luis-potosi": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "El Calor de Cancún arranca su segunda temporada de visita en San Luis Potosí",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "el-calor-gana-en-su-visita-a-santas": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "El Calor de Cancún abre la temporada con triunfo en San Luis Potosí",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "correbasket-gana-por-uno-y-se-queda-la-serie": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "CorreBasket gana por un punto y se queda con la serie ante Abejas",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "panteras-gana-la-serie-ante-adelitas": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Kaleena Lewis guía a Panteras a la barrida ante Adelitas",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "abejas-empata-el-clasico-del-bajio-en-irapuato": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Abejas responde en Irapuato y empata la serie del Clásico del Bajío",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "adelitas-debuta-en-casa-ante-santas": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Adelitas busca reaccionar en su primera serie en casa ante Santas",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "el-calor-barre-a-correcaminos-y-suma-cuatro": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "El Calor de Cancún barre a Correcaminos y sigue invicto",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "el-calor-foto-oficial-con-mara-lezama": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "El Calor de Cancún se toma la foto oficial 2026 con la gobernadora",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "el-calor-gana-su-debut-en-el-poliforum": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "El Calor remonta ante Correcaminos en su estreno en el Poliforum",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "freseras-gana-el-primer-clasico-del-bajio": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Freseras pega primero en el Clásico del Bajío ante Abejas",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "adelitas-barre-a-santas-con-35-de-zaay-green": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Zaay Green firma 35 puntos y Adelitas barre a Santas en casa",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "panteras-barre-a-fuerza-regia-en-monterrey": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Panteras barre a Fuerza Regia en la Arena Mobil y llega a 4-0",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "italee-lucas-llega-a-el-calor-de-cancun": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "El Calor de Cancún suma a la veterana Italee Lucas",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "fuerza-regia-vence-a-santas-en-san-luis": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Fuerza Regia se impone a Santas del Potosí en el Miguel Barragán",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "panteras-barren-a-freseras-y-siguen-invictas": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Panteras barre a Freseras y se mantiene como el único invicto",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "el-calor-vence-a-freseras-en-irapuato": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "El Calor de Cancún gana en casa de Freseras en el arranque de la serie",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "adelitas-vence-a-abejas-quinta-victoria": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Adelitas despacha a Abejas de León y suma su quinta victoria",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "panteras-barre-a-santas-8-0": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Panteras barre a Santas del Potosí y llega a 8-0",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "adelitas-vence-a-abejas-seis-al-hilo": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Adelitas vuelve a vencer a Abejas de León y suma seis triunfos seguidos",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "adelitas-visita-a-el-calor-previa": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Adelitas viaja a Cancún para medirse con el sublíder El Calor",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "el-calor-firma-a-antwainette-walker": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "El Calor de Cancún suma a Antwainette Walker, goleadora de Eastern Kentucky",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "ashten-prechtel-firma-con-phoenix-mercury": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Ashten Prechtel deja El Calor de Cancún para volver a la WNBA con Phoenix Mercury",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "el-calor-recupera-a-iimari-thomas": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "El Calor de Cancún recupera a Iimar'I Thomas, su mejor anotadora de 2025",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "adelitas-remonta-ante-el-calor-juego-1": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Adelitas remonta en Cancún y gana un duelo intenso ante El Calor",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "freseras-vence-a-santas-en-san-luis": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Freseras de Irapuato le gana a Santas del Potosí en duelo de muchos puntos",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "panteras-vence-a-correbasket-9-0": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Panteras aplasta a Correbasket UAT y se mantiene perfecta con 9-0",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "adelitas-barre-a-el-calor-en-cancun": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Danielle Adams lidera a Adelitas en la barrida sobre El Calor de Cancún",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "panteras-barre-a-correbasket-10-0": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Kaleena Lewis anota 32 y Panteras llega a 10-0 tras barrer a Correbasket",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "santas-vence-a-freseras-divide-serie": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Santas del Potosí rompe su mala racha con triunfo sobre Freseras",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "adelitas-visita-a-freseras-previa": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Adelitas visita a Freseras en Irapuato con ocho triunfos al hilo",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "panteras-golea-a-abejas-11-0": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Panteras golea a Abejas de León y llega a 11-0, nuevo récord de la franquicia",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "panteras-12-victorias-sin-perder": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Panteras llega a 12 victorias sin derrota tras vencer a Abejas de León",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "santas-vence-a-correcaminos": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Santas del Potosí abre con triunfo su serie ante Correcaminos",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "adelitas-vence-a-freseras-en-irapuato": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Adelitas completa la barrida en Irapuato; Freseras apunta a la serie clave ante Correcaminos",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "correcaminos-vence-a-santas-divide-serie": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Correcaminos le gana a Santas del Potosí y divide la serie en el Miguel Barragán",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "fuerza-regia-remonta-ante-el-calor": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Fuerza Regia Femenil remonta en el último cuarto y vence a El Calor de Cancún",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "panteras-van-por-record-de-13-triunfos": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Panteras busca en Cancún un récord histórico de 13 triunfos sin derrota",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "previa-clasico-adelitas-fuerza-regia": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Adelitas y Fuerza Regia renuevan el clásico de la LNBP Femenil en el MBA",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "adelitas-vence-a-fuerza-regia-11-al-hilo": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Adelitas domina el clásico ante Fuerza Regia y suma 11 victorias seguidas",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "el-calor-recibe-a-panteras-invictas": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "El Calor de Cancún vuelve al Poliforum para recibir a las invictas Panteras",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "el-calor-firma-a-elizaveta-shabanova": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "El Calor de Cancún se refuerza con la pívot rusa Elizaveta Shabanova",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "el-calor-le-quita-el-invicto-a-panteras": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "El Calor de Cancún le quita el invicto a Panteras",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "fuerza-regia-corta-racha-de-adelitas": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Fuerza Regia Femenil le corta a Adelitas una racha de 11 triunfos en Chihuahua",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "el-calor-recibe-a-santas-ultima-serie": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "El Calor de Cancún recibe a Santas del Potosí en la última serie antes de playoffs",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "el-calor-cierra-fase-regular-ante-santas": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "El Calor de Cancún cierra la fase regular con paliza a Santas del Potosí",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "fuerza-regia-vence-a-freseras-en-irapuato": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Fuerza Regia Femenil se impone a Freseras en el Inforum",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "panteras-vence-a-adelitas-en-la-chicharra": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Kostowicz da el triunfo a Panteras sobre la chicharra en Chihuahua",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "adelitas-vence-a-panteras-cierre-fase-regular": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Adelitas se despide de la fase regular con triunfo sobre las líderes Panteras",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "adelitas-freseras-previa-semifinal": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Adelitas recibe a Freseras en el arranque de los playoffs femeniles",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "alexia-lagunas-repite-mvp-mexicana": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Alexia Lagunas repite como la mejor jugadora mexicana de la LNBP Femenil",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "premios-lo-mejor-de-lo-mejor-lnbp-femenil": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Panteras arrasa en los premios de la LNBP Femenil 2026",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "saide-peraza-revelacion-del-ano": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Saide Peraza, de Adelitas, es la Revelación del Año en la LNBP Femenil",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "abejas-empata-semifinal-ante-panteras": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Abejas de León vence a Panteras en tiempo extra y empata la semifinal",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "adelitas-aplasta-a-freseras-juego-1": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Adelitas aplasta a Freseras en el primer juego de la semifinal",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "adelitas-barre-a-freseras-semifinal": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Adelitas barre a Freseras y se mete a su quinta final de zona seguida",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "el-calor-gana-juego-1-ante-santas": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "El Calor de Cancún remonta a Santas del Potosí en el arranque de playoffs",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "fuerza-regia-gana-juego-1-ante-correcaminos": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Fuerza Regia remonta ante Correcaminos y queda a un paso de la final de zona",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "panteras-gana-juego-1-ante-abejas": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Panteras pasa por encima de Abejas en el arranque de la semifinal",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "santas-empata-semifinal-ante-el-calor": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Santas del Potosí gana en Cancún y lleva la semifinal a un tercer juego",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "panteras-elimina-a-abejas-semifinal": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Panteras elimina a Abejas en León y avanza a la final de la Zona Caliente",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "fuerza-regia-gana-juego-1-final-zona": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Fuerza Regia Femenil pega primero en la Final de Zona ante Adelitas",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "panteras-gana-juego-1-final-zona-caliente": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Panteras golea a El Calor de Cancún en el arranque de la final de la Zona Caliente",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "adelitas-empata-final-de-zona-ante-fuerza-regia": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Steinberga firma 37 puntos y Adelitas fuerza el tercer juego ante Fuerza Regia",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "panteras-campeonas-zona-caliente": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Panteras arrolla a El Calor y se corona en la Zona Caliente",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "adelitas-fuerza-regia-juego-3-final-zona": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Adelitas y Fuerza Regia se juegan el pase a la final en el MBA",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "adelitas-elimina-a-fuerza-regia-quinta-final": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Adelitas despacha a Fuerza Regia y llega a su quinta final consecutiva",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "adelitas-iguala-final-femenil-juego-4": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Adelitas resiste en el MBA y manda la Final Femenil a un quinto juego",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
+  },
+  "panteras-anillos-gobernadora": {
+    "tipo": "dato",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil",
+    "titulo": "Gobierno de Aguascalientes entrega anillos de campeonas a Panteras",
+    "numero": "LNBP",
+    "etiqueta": "FEMENIL 2026"
   }
 }

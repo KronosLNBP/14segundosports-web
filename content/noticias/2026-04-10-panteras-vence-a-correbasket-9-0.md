@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Las campeonas ganaron 84-50 en Tamaulipas con 22 puntos y seis triples de Caroline Littlefield, elegida la MVP del partido."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/9062a285-16b9-44b2-96a3-269ab95b8cf5
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/panteras-vence-a-correbasket-9-0.png
 fuente: Prensa LNBP
 ---
 **Panteras de Aguascalientes** sumó su noveno triunfo sin derrota en la LNBP Femenil al vencer **84-50 a Correbasket UAT** en el Gimnasio Multidisciplinario, en el primer juego de la serie.

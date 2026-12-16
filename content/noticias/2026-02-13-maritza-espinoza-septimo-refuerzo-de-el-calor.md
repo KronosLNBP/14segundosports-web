@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La experimentada mexicana de 1.96 metros, exjugadora de Panteras, es el séptimo refuerzo del equipo."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/62a30816-1b21-443a-90a2-149e153efd2c
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/maritza-espinoza-septimo-refuerzo-de-el-calor.png
 fuente: Prensa LNBP
 ---
 El Calor de Cancún Femenil anunció a la pívot mexicana Maritza Noemi Espinoza Rodríguez, de 1.96 metros y originaria de Jalisco, como su séptimo refuerzo para la temporada 2026.

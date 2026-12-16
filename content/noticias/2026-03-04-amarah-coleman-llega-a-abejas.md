@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Exjugadora de DePaul y elegida en el Draft de la WNBA 2018 por Chicago Sky, llega con experiencia internacional."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/5859e41c-7653-4cc6-92eb-31c5c91e6152
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/amarah-coleman-llega-a-abejas.png
 fuente: Prensa LNBP
 ---
 Abejas de León Femenil anunció la llegada de Amarah Coleman, guardia de 1.80 metros originaria de Bolingbrook, Illinois, para la temporada 2026 de la LNBP Femenil.

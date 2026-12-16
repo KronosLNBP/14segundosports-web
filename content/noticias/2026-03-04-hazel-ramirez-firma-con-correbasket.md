@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La base, campeona de la LMBPF en 2023, es la primera mexicana que firma el equipo de la UAT para 2026."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/6cc10133-0637-4234-9e8c-099014b79e11
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/hazel-ramirez-firma-con-correbasket.png
 fuente: Prensa LNBP
 ---
 CorreBasket Femenil anunció a la base Hazel Ramírez como su primera jugadora mexicana para la temporada 2026 de la LNBP Femenil.

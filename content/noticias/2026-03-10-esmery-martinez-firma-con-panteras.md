@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La ala-pívot de 25 años, primera nacida en República Dominicana en jugar en la WNBA, busca el bicampeonato con Aguascalientes."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/77670c38-b49d-4b44-94be-dd99a7e50dcd
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/esmery-martinez-firma-con-panteras.png
 fuente: Prensa LNBP
 ---
 Panteras de Aguascalientes Femenil sumó a la ala-pívot dominicana Esmery Martínez para la temporada 2026 de la Liga Caliente.mx LNBP Femenil, en la que el club defiende el título.

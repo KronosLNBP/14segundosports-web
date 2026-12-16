@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Chihuahua ganó 93-81 en el MBA con 25 puntos de Sydney Wallace y un triple-doble de Yvonne Turner, y cortó la racha de ocho triunfos de las regias."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/8927e0cd-832e-4e61-9215-c740167ef695
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/adelitas-vence-a-fuerza-regia-11-al-hilo.png
 fuente: Prensa LNBP
 ---
 **Adelitas de Chihuahua** no suelta el paso. En la jornada 13 de la LNBP Femenil, las de Santiago Belza vencieron **93-81 a Fuerza Regia Femenil** en el Gimnasio Manuel Bernardo Aguirre, alcanzaron **11 triunfos consecutivos** y le cortaron a Monterrey una racha de ocho victorias.

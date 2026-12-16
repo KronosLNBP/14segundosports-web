@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Las campeonas ganaron 102-66 el segundo juego de la serie en el Hermanos Carreón, con 18 puntos de Roxanna Barahman."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/b1135d59-0f71-4d07-a167-a402148d3213
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/panteras-barre-a-santas-8-0.png
 fuente: Prensa LNBP
 ---
 **Panteras de Aguascalientes** completó la barrida ante **Santas del Potosí** con una actuación arrolladora en el Hermanos Carreón. Las de José Antonio Santaella ganaron **102-66** el segundo juego de la serie y siguen invictas con marca de **8-0**.

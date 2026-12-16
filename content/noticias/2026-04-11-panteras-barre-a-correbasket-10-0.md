@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Las campeonas ganaron 84-78 en casa de Correbasket UAT y mantienen el paso perfecto en la LNBP Femenil 2026."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/e60b92a9-961d-47ae-be51-e8c43b2c16bd
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/panteras-barre-a-correbasket-10-0.png
 fuente: Prensa LNBP
 ---
 **Panteras de Aguascalientes** sigue invicta. Las campeonas vigentes se llevaron también el segundo juego de su serie en casa de **Correbasket UAT**, esta vez por **84-78**, y alcanzaron **10 victorias consecutivas** desde el arranque de la temporada.

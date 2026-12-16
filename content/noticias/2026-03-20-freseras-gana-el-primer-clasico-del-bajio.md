@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Las irapuatenses vencieron 94-76 a Abejas de León en el Módulo COMUDAJ y tomaron ventaja en la serie."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/b544f9ff-3067-457e-bd1a-f40f4804b99f
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/freseras-gana-el-primer-clasico-del-bajio.png
 fuente: Prensa LNBP
 ---
 Freseras Basquetbol se quedó con el primer capítulo del Clásico del Bajío en la temporada 2026 de la LNBP Femenil. En el Módulo COMUDAJ de Irapuato, las locales derrotaron 94-76 a Abejas de León Femenil.

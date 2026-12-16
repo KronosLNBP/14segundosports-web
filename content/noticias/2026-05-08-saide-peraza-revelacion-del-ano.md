@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La alera nayarita, en su cuarta temporada con Chihuahua, recibió el premio tras una campaña regular de 16 partidos."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/968e9899-19c3-4e8e-bce0-06adc08a62ab
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/saide-peraza-revelacion-del-ano.png
 fuente: Prensa LNBP
 ---
 **Saide Peraza Vargas**, alera de **Adelitas de Chihuahua**, fue reconocida como la **Revelación del Año** de la LNBP Femenil 2026, dentro de los premios "Lo Mejor de lo Mejor".

@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Kaleena Mosqueda-Lewis fue la MVP extranjera, José Antonio Santaella el Entrenador del Año y Mariana Rodríguez la Novata del Año; Alexia Lagunas repitió como MVP mexicana."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/71b1ab1f-648c-486d-997e-bb39168cc03d
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/premios-lo-mejor-de-lo-mejor-lnbp-femenil.png
 fuente: Prensa LNBP
 ---
 La LNBP Femenil dio a conocer a las ganadoras de los premios **"Lo Mejor de lo Mejor" 2026**, que reconocen lo más destacado de la temporada regular. **Panteras de Aguascalientes**, líder general del torneo, se llevó tres de las cinco distinciones.

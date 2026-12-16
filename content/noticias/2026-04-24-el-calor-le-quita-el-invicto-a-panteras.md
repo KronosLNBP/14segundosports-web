@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Las cancunenses vencieron 93-83 a las campeonas en el Poliforum, con 23 puntos, 9 rebotes y 7 asistencias de Shae Kelley, y les propinaron su primera derrota de la temporada."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/90ef58d5-eb1b-4835-bc8c-82fe0df31df2
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/el-calor-le-quita-el-invicto-a-panteras.png
 fuente: Prensa LNBP
 ---
 El paso perfecto de **Panteras de Aguascalientes** terminó en Cancún. En el primer juego de la serie 7 de la LNBP Femenil, **El Calor de Cancún** venció **93-83** a las campeonas vigentes en el Poliforum y las dejó con marca de 12-1.

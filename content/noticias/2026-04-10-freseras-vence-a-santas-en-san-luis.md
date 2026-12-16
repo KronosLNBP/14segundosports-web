@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Irapuato se impuso 98-92 en el Auditorio Miguel Barragán; Selena Lott anotó 23 puntos para las visitantes y Tylor Jones 24 para las locales."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/52db44e3-f8e1-4af5-8eb1-3124291370a1
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/freseras-vence-a-santas-en-san-luis.png
 fuente: Prensa LNBP
 ---
 **Freseras de Irapuato** se llevó el primer juego de su serie en el Auditorio Miguel Barragán al vencer **98-92 a Santas del Potosí** en un partido de alta anotación.

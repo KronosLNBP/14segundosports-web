@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La pívot mexicana vuelve a Chihuahua para su segunda temporada en la LNBP Femenil."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/ec72e4b8-1726-4350-b870-d8395b520209
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/karina-ortiz-regresa-a-adelitas.png
 fuente: Prensa LNBP
 ---
 Adelitas de Chihuahua confirmó el regreso de la pívot michoacana Karina Ortiz García, de 1.83 metros, para la temporada 2026 de la LNBP Femenil.

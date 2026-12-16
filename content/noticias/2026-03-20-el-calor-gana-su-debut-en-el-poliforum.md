@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Las cancunenses vencieron 84-67 tras ir abajo al medio tiempo y llegaron a 3-0 en la LNBP Femenil."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/c91f3386-299b-4aad-9f76-43460a941dca
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/el-calor-gana-su-debut-en-el-poliforum.png
 fuente: Prensa LNBP
 ---
 El Calor de Cancún Femenil se presentó ante su afición con triunfo. En el primer juego de la serie 2, el equipo de Giovanni Rivera superó 84-67 a Correcaminos en el Poliforum Cancún y puso su marca en 3-0.

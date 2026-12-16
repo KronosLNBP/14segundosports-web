@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Con pruebas físicas y trabajo táctico en el Poliforum Cancún, el equipo inició la preparación para su segunda temporada."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/d5b9e7dd-cb5c-4e45-869e-bebd65b8ac0b
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/el-calor-inicia-pretemporada-2026.png
 fuente: Prensa LNBP
 ---
 El Calor de Cancún Femenil tuvo su primer entrenamiento oficial rumbo a la temporada 2026 de la Liga Caliente.mx LNBP Femenil. En el Poliforum Cancún, el plantel hizo pruebas físicas, calentamiento, una reunión en media cancha y ejercicios tácticos.

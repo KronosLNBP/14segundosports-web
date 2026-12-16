@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Las campeonas vencieron 91-77 en el Gimnasio Hermanos Carreón y abrieron la defensa del título con dos triunfos."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/d144f467-bf66-4175-88d7-bfc693461145
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/panteras-gana-la-serie-ante-adelitas.png
 fuente: Prensa LNBP
 ---
 Panteras de Aguascalientes arrancó la defensa de su corona con la serie en la bolsa. En el Gimnasio Hermanos Carreón, las campeonas superaron 91-77 a Adelitas de Chihuahua, en una reedición de la final pasada.

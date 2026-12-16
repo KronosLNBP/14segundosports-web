@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Abejas ganó 88-85 en el Hermanos Carreón después de un tiempo extra y forzó un tercer juego en León."
 autor: Redacción 14 Segundos
 categoria: Playoffs LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/3bf449cb-3beb-4949-ae56-babe827185d6
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/abejas-empata-semifinal-ante-panteras.png
 fuente: Prensa LNBP
 ---
 La semifinal entre **Panteras de Aguascalientes** y **Abejas de León** se irá a un tercer juego. En el Hermanos Carreón, Abejas se impuso **88-85 en tiempo extra** y emparejó la serie.

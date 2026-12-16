@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Aguascalientes ganó 107-71 el segundo juego, barrió la serie a Cancún y quedó a la espera de su rival en la Gran Final de la LNBP Femenil."
 autor: Redacción 14 Segundos
 categoria: Playoffs LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/c7d197c7-5a80-4cc0-b0f5-53cf6eff60ea
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/panteras-campeonas-zona-caliente.png
 fuente: Prensa LNBP
 ---
 **Panteras de Aguascalientes** ya es campeona de la Zona Caliente. Ante su gente, el equipo de José Santaella venció **107-71 a El Calor de Cancún** y cerró la serie sin perder, un paso más en su búsqueda del bicampeonato.

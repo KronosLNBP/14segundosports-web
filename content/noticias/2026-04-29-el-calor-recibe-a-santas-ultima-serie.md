@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Las cancunenses, cuartas con marca de 8-6, cierran la fase regular en el Poliforum el 30 de abril y el 1 de mayo ante las potosinas, quintas."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/9d408bf5-b3c7-4c68-af15-bd8dcc7a3400
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/el-calor-recibe-a-santas-ultima-serie.png
 fuente: Prensa LNBP
 ---
 **El Calor de Cancún Femenil** cierra la temporada regular en casa. Las dirigidas por Giovani Rivera, cuartas de la tabla con marca de 8-6, reciben en el Poliforum de Cancún a **Santas del Potosí**, quintas con 4-10, en la serie 8 del calendario.

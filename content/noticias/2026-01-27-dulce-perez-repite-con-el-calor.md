@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "La base, que debutó como profesional en 2025, es la tercera confirmada del equipo para la nueva temporada."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/e7ae2e1b-b382-40bf-9dca-9ebb7c6a31eb
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/dulce-perez-repite-con-el-calor.png
 fuente: Prensa LNBP
 ---
 El Calor de Cancún Femenil confirmó a la base Dulce Rocío Pérez Juárez como su tercer refuerzo para la temporada 2026 de la Liga Caliente.mx LNBP Femenil. Será su segundo ciclo con el equipo.

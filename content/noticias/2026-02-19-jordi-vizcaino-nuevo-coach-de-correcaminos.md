@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "El entrenador, tres veces premiado como mejor coach por la asociación catalana, toma el banquillo de la UAT."
 autor: Redacción 14 Segundos
 categoria: Movimientos
-imagen: https://lnbp-cms-production.up.railway.app/assets/75c086e4-e9a4-4cbb-b95e-c9f8423ac883
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/jordi-vizcaino-nuevo-coach-de-correcaminos.png
 fuente: Prensa LNBP
 ---
 Correcaminos Femenil de la UAT, en Ciudad Victoria, presentó al español Jordi Vizcaíno Teira como su nuevo entrenador para la temporada 2026 de la LNBP Femenil.

@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Monterrey venció 81-76 a Chihuahua en la Arena Mobil, con 22 puntos de Morgan Green y un doble-doble de Delicia Washington."
 autor: Redacción 14 Segundos
 categoria: Playoffs LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/1934afc8-cb59-4996-8011-66c4546aa921
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/fuerza-regia-gana-juego-1-final-zona.png
 fuente: Prensa LNBP
 ---
 **Fuerza Regia Femenil** tomó ventaja en la Final de Zona. En la Arena Mobil de Monterrey, las regias vencieron **81-76 a Adelitas de Chihuahua** en el primer juego de la serie y quedaron a un triunfo de la Gran Final.

@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Las campeonas vencieron 98-68 a Abejas de León en el Hermanos Carreón, con 20 puntos de Kaleena Lewis y un doble-doble de Feyonda Fitzgerald."
 autor: Redacción 14 Segundos
 categoria: Playoffs LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/1c996c73-4def-46cd-9139-c10458fc2688
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/panteras-gana-juego-1-ante-abejas.png
 fuente: Prensa LNBP
 ---
 **Panteras de Aguascalientes** inició la defensa de su título con un triunfo contundente. En el Hermanos Carreón, las campeonas vencieron **98-68 a Abejas de León** en el primer juego de la semifinal de zona.

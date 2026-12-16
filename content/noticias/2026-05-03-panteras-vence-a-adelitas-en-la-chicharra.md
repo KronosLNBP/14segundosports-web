@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Las líderes vencieron 85-83 a Adelitas en el MBA con una bandeja de Stephanie Kostowicz en la última jugada, en un duelo con 29 cambios de ventaja."
 autor: Redacción 14 Segundos
 categoria: LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/b3903d44-2ce4-42de-976a-995160e6d5c0
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/panteras-vence-a-adelitas-en-la-chicharra.png
 fuente: Prensa LNBP
 ---
 **Panteras de Aguascalientes** se llevó un final de película en el Gimnasio Manuel Bernardo Aguirre. En la jornada 15 de la LNBP Femenil, las líderes vencieron **85-83 a Adelitas de Chihuahua** con una bandeja de **Stephanie Kostowicz** al sonar la chicharra, segundos después de que un triple de Zaay Green empatara el juego 83-83.

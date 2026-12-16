@@ -5,8 +5,7 @@ liga: lnbp-femenil
 resumen: "Chihuahua venció 86-82 a Panteras de Aguascalientes, igualó la serie 2-2 y obligó a un juego decisivo en el Auditorio Hermanos Carreón."
 autor: Redacción 14 Segundos
 categoria: Final LNBP Femenil
-imagen: https://lnbp-cms-production.up.railway.app/assets/7f06560c-047c-4fe9-a522-74adabc03f9f
-pie_imagen: "Foto: LNBP"
+imagen: /img/portadas/adelitas-iguala-final-femenil-juego-4.png
 fuente: Prensa LNBP
 ---
 Las **Adelitas de Chihuahua** no se dejaron eliminar en casa. En el cuarto juego de la Gran Final de la LNBP Femenil 2026, el equipo de Santiago Belza superó **86-82 a Panteras de Aguascalientes** en el Gimnasio Manuel Bernardo Aguirre y empató la serie a dos victorias por bando.
