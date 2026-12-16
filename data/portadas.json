@@ -341,5 +341,578 @@
     "color": "#7a3cff",
     "kicker": "Torneo 3x3 Elite · Aguascalientes",
     "titulo": "Jassitos, campeón"
+  },
+  "cibacopa-2026-arranca-11-equipos-toros-laguna": {
+    "tipo": "dato",
+    "numero": "11",
+    "etiqueta": "equipos · 220 partidos",
+    "color": "#0e7490",
+    "kicker": "CIBACOPA · Temporada 2026",
+    "titulo": "Arranca el CIBACOPA con Toros Laguna",
+    "pie": "Nace la CibaCup"
+  },
+  "halcones-obregon-campeones-cibacup-2026": {
+    "tipo": "vs",
+    "a": "OBR",
+    "b": "CDMX",
+    "colorA": "#0e7490",
+    "colorB": "#1f2937",
+    "kicker": "CIBACOPA · Final CibaCup",
+    "titulo": "Halcones, primer campeón de la CibaCup",
+    "pie": "104-94 en La Paz"
+  },
+  "astros-jalisco-38-2-record-historico-cibacopa": {
+    "tipo": "dato",
+    "numero": "38-2",
+    "etiqueta": "récord de temporada regular",
+    "color": "#0e7490",
+    "kicker": "CIBACOPA · Astros de Jalisco",
+    "titulo": "El mejor récord en la historia",
+    "pie": "Líder general 2026"
+  },
+  "angeles-eliminan-zonkeys-juego-7-cibacopa": {
+    "tipo": "vs",
+    "a": "CDMX",
+    "b": "TIJ",
+    "colorA": "#1f2937",
+    "colorB": "#0e7490",
+    "kicker": "CIBACOPA · Primera ronda, juego 7",
+    "titulo": "Ángeles elimina a Zonkeys en tiempo extra",
+    "pie": "80-78"
+  },
+  "frayles-guasave-barren-halcones-final-cibacopa": {
+    "tipo": "dato",
+    "numero": "4-0",
+    "etiqueta": "barrida en semifinales",
+    "color": "#0e7490",
+    "kicker": "CIBACOPA · Frayles de Guasave",
+    "titulo": "Guasave vuelve a la final tras 18 años",
+    "pie": "101-81 en el cuarto juego"
+  },
+  "astros-eliminan-angeles-final-cibacopa": {
+    "tipo": "vs",
+    "a": "JAL",
+    "b": "CDMX",
+    "colorA": "#0e7490",
+    "colorB": "#1f2937",
+    "kicker": "CIBACOPA · Semifinal, juego 5",
+    "titulo": "Astros, a la final por el bicampeonato",
+    "pie": "96-76 · serie 4-1"
+  },
+  "astros-jalisco-bicampeones-cibacopa-2026": {
+    "tipo": "vs",
+    "a": "JAL",
+    "b": "GSV",
+    "colorA": "#0e7490",
+    "colorB": "#7c2d12",
+    "kicker": "CIBACOPA · Final 2026",
+    "titulo": "Astros de Jalisco, bicampeón",
+    "pie": "76-61 · serie 4-1"
+  },
+  "arsalan-jamil-entrenador-del-ano-cibacopa": {
+    "tipo": "texto",
+    "color": "#0e7490",
+    "kicker": "CIBACOPA · Premios 2026",
+    "titulo": "Arsalan Jamil, Entrenador del Año",
+    "pie": "Frayles de Guasave"
+  },
+  "udem-troyanas-campeonas-nacional-dii-abe": {
+    "tipo": "vs",
+    "a": "UDEM",
+    "b": "ANS",
+    "colorA": "#0a7d3b",
+    "colorB": "#ea580c",
+    "kicker": "Liga ABE · Nacional DII femenil",
+    "titulo": "Troyanas UDEM, campeonas y a la DI",
+    "pie": "56-52 en Ciudad Juárez"
+  },
+  "borregos-cem-campeonas-ocho-grandes-femenil-2026": {
+    "tipo": "vs",
+    "a": "CEM",
+    "b": "MTY",
+    "colorA": "#0a7d3b",
+    "colorB": "#1e3a8a",
+    "kicker": "Liga ABE · Ocho Grandes femenil",
+    "titulo": "Borregos CEM, primer título nacional",
+    "pie": "63-58 en Puebla"
+  },
+  "borregos-toluca-campeones-ocho-grandes-2026": {
+    "tipo": "vs",
+    "a": "TOL",
+    "b": "UPAEP",
+    "colorA": "#0a7d3b",
+    "colorB": "#ea580c",
+    "kicker": "Liga ABE · Ocho Grandes varonil",
+    "titulo": "Borregos Toluca, campeón nacional",
+    "pie": "68-60 · MVP Brandon Robles"
+  },
+  "abe-congreso-nacional-2026-calendario-arbitraje": {
+    "tipo": "texto",
+    "color": "#0a7d3b",
+    "kicker": "Liga ABE · Congreso Nacional 2026",
+    "titulo": "Nuevo calendario y reforma arbitral",
+    "pie": "Ocho Grandes: 2 al 8 de mayo de 2027"
+  },
+  "arranca-liga-abe-2026-27": {
+    "tipo": "texto",
+    "color": "#0a7d3b",
+    "kicker": "Liga ABE · Temporada 2026-27",
+    "titulo": "Arranca la Liga ABE 2026-27",
+    "pie": "Tec Toluca y Tec CEM defienden"
+  },
+  "upaep-cierra-2026-doble-triunfo-liga-abe": {
+    "tipo": "dato",
+    "numero": "73-64",
+    "etiqueta": "varonil · 64-61 femenil (TE)",
+    "color": "#0a7d3b",
+    "kicker": "Liga ABE · UPAEP",
+    "titulo": "Doble triunfo de UPAEP en Michoacán",
+    "pie": "Cierre del primer semestre"
+  },
+  "panathinaikos-monaco-play-in-euroliga-2026": {
+    "tipo": "vs",
+    "a": "MON",
+    "b": "BAR",
+    "colorA": "#c8102e",
+    "colorB": "#004d98",
+    "kicker": "Euroliga · Final del play-in",
+    "titulo": "Mónaco elimina al Barça: 79-70",
+    "pie": "Panathinaikos ganó 87-79 el séptimo lugar"
+  },
+  "vezenkov-mvp-euroliga-2025-26": {
+    "tipo": "dato",
+    "numero": "2",
+    "etiqueta": "MVP de Euroliga para Vezenkov",
+    "color": "#ea580c",
+    "kicker": "Euroliga · Premios 2025-26",
+    "titulo": "Vezenkov iguala a Anthony Parker",
+    "pie": "19.4 puntos y 23.1 de valoración"
+  },
+  "olympiacos-real-madrid-fenerbahce-final-four-euroliga": {
+    "tipo": "texto",
+    "color": "#ea580c",
+    "kicker": "Euroliga · Playoffs 2026",
+    "titulo": "Olympiacos, Madrid y Fenerbahçe, a Atenas",
+    "pie": "3-0 a Mónaco, 3-1 a Hapoel y 3-1 a Žalgiris"
+  },
+  "valencia-remonta-panathinaikos-primer-final-four": {
+    "tipo": "vs",
+    "a": "VAL",
+    "b": "PAO",
+    "colorA": "#f47c20",
+    "colorB": "#007a33",
+    "kicker": "Euroliga · Cuartos de final",
+    "titulo": "Valencia remonta un 0-2 y va al Final Four",
+    "pie": "Juego 5: 81-64 · Montero, MVP de playoffs"
+  },
+  "semifinales-final-four-euroliga-2026": {
+    "tipo": "vs",
+    "a": "OLY",
+    "b": "RMA",
+    "colorA": "#c8102e",
+    "colorB": "#5b2d8e",
+    "kicker": "Euroliga · Final Four Atenas",
+    "titulo": "Olympiacos y Real Madrid, a la final",
+    "pie": "79-61 a Fenerbahçe · 105-90 a Valencia"
+  },
+  "olympiacos-campeon-euroliga-2026": {
+    "tipo": "dato",
+    "numero": "92-85",
+    "etiqueta": "Olympiacos vence al Real Madrid",
+    "color": "#c8102e",
+    "kicker": "Euroliga · Final 2026",
+    "titulo": "Olympiacos, campeón de Europa",
+    "pie": "Cuarto título · Fournier, MVP del Final Four"
+  },
+  "montero-ficha-olympiacos": {
+    "tipo": "dato",
+    "numero": "3",
+    "etiqueta": "años firma Montero con Olympiacos",
+    "color": "#c8102e",
+    "kicker": "Euroliga · Fichajes",
+    "titulo": "Montero deja Valencia por el campeón",
+    "pie": "MVP de playoffs de Euroliga y de la final ACB"
+  },
+  "arranca-euroliga-2026-27-dubai-real-madrid": {
+    "tipo": "vs",
+    "a": "DUB",
+    "b": "RMA",
+    "colorA": "#1a1a1a",
+    "colorB": "#5b2d8e",
+    "kicker": "Euroliga 2026-27 · Jornada 1",
+    "titulo": "Dubái sorprende al Madrid: 78-77",
+    "pie": "20 equipos y 38 jornadas"
+  },
+  "olympiacos-lider-euroliga-jornada-15": {
+    "tipo": "dato",
+    "numero": "12-3",
+    "etiqueta": "Olympiacos, líder tras 15 jornadas",
+    "color": "#ea580c",
+    "kicker": "Euroliga 2026-27 · Clasificación",
+    "titulo": "El campeón manda en la Euroliga",
+    "pie": "Panathinaikos y Valencia, 11-4"
+  },
+  "baskonia-campeon-copa-del-rey-2026": {
+    "tipo": "vs",
+    "a": "BKN",
+    "b": "RMA",
+    "colorA": "#0f4c81",
+    "colorB": "#5b2d8e",
+    "kicker": "ACB · Final de Copa del Rey",
+    "titulo": "Baskonia gana la Copa: 100-89",
+    "pie": "Primera Copa desde 2009 · Forrest, MVP"
+  },
+  "hezonja-mvp-liga-endesa-2025-26": {
+    "tipo": "dato",
+    "numero": "17.5",
+    "etiqueta": "puntos por partido · 18.8 de valoración",
+    "color": "#003da5",
+    "kicker": "Liga Endesa · Premios 2025-26",
+    "titulo": "Hezonja, MVP de la Liga Endesa",
+    "pie": "Montero y DeJulius completan el podio"
+  },
+  "tenerife-elimina-real-madrid-cuartos-acb": {
+    "tipo": "vs",
+    "a": "TEN",
+    "b": "RMA",
+    "colorA": "#00205b",
+    "colorB": "#5b2d8e",
+    "kicker": "Liga Endesa · Cuartos de final",
+    "titulo": "Tenerife elimina al Real Madrid",
+    "pie": "107-95 en Madrid · serie 2-1"
+  },
+  "valencia-basket-campeon-liga-endesa-2026": {
+    "tipo": "vs",
+    "a": "VAL",
+    "b": "BAR",
+    "colorA": "#f47c20",
+    "colorB": "#004d98",
+    "kicker": "Liga Endesa · Final 2026",
+    "titulo": "Valencia, campeón: 3-1 al Barça",
+    "pie": "Segunda liga de su historia · Montero, MVP"
+  },
+  "pedro-martinez-nuevo-entrenador-real-madrid": {
+    "tipo": "texto",
+    "color": "#003da5",
+    "kicker": "Liga Endesa · Banquillos",
+    "titulo": "Pedro Martínez, nuevo técnico del Madrid",
+    "pie": "Firma por tres temporadas tras salir de Valencia"
+  },
+  "joventut-campeon-supercopa-endesa-2026": {
+    "tipo": "dato",
+    "numero": "101-87",
+    "etiqueta": "Joventut vence al Barça",
+    "color": "#00843d",
+    "kicker": "ACB · Supercopa Endesa 2026",
+    "titulo": "La Penya gana la Supercopa",
+    "pie": "Laprovittola, MVP con 31 puntos"
+  },
+  "arranca-liga-endesa-2026-27-lleida-sorprende-valencia": {
+    "tipo": "vs",
+    "a": "VAL",
+    "b": "LLE",
+    "colorA": "#f47c20",
+    "colorB": "#003da5",
+    "kicker": "Liga Endesa 2026-27 · Jornada 1",
+    "titulo": "Lleida sorprende al campeón Valencia",
+    "pie": "100-105 en el Roig Arena"
+  },
+  "real-madrid-invicto-lider-liga-endesa": {
+    "tipo": "dato",
+    "numero": "11-0",
+    "etiqueta": "Real Madrid, único invicto",
+    "color": "#003da5",
+    "kicker": "Liga Endesa 2026-27 · Clasificación",
+    "titulo": "El Madrid de Pedro Martínez no pierde",
+    "pie": "Clásico en el Palau: 27 de diciembre"
+  },
+  "mac-mcclung-maximo-anotador-historia-g-league": {
+    "tipo": "dato",
+    "numero": "5,335",
+    "etiqueta": "puntos · máximo anotador histórico",
+    "color": "#c8102e",
+    "kicker": "G League · Récord",
+    "titulo": "McClung, el rey de los puntos en la G League",
+    "pie": "59 puntos ante Birmingham · 24 mar 2026"
+  },
+  "capitanes-primeros-playoffs-galvani-coach-del-ano": {
+    "tipo": "dato",
+    "numero": "24-12",
+    "etiqueta": "récord · 2.º del Oeste",
+    "color": "#c8102e",
+    "kicker": "G League · Capitanes CDMX",
+    "titulo": "Primeros playoffs y Coach del Año",
+    "pie": "Vitor Galvani · Temporada 2025-26"
+  },
+  "mac-mcclung-mvp-g-league-premios-2025-26": {
+    "tipo": "dato",
+    "numero": "31.8",
+    "etiqueta": "puntos por partido · líder de la liga",
+    "color": "#c8102e",
+    "kicker": "G League · Premios 2025-26",
+    "titulo": "McClung, primer doble MVP de la liga",
+    "pie": "Windy City Bulls"
+  },
+  "greensboro-swarm-campeon-g-league-2026": {
+    "tipo": "vs",
+    "a": "GSO",
+    "b": "STO",
+    "colorA": "#00788C",
+    "colorB": "#5A2D81",
+    "kicker": "G League · Finales 2026",
+    "titulo": "Greensboro Swarm, campeón por primera vez",
+    "pie": "Barrida 2-0 · MVP: Tosan Evbuomwan"
+  },
+  "g-league-united-campeon-copa-intercontinental-fiba": {
+    "tipo": "dato",
+    "numero": "89-86",
+    "etiqueta": "a Rytas Vilnius en la final",
+    "color": "#c8102e",
+    "kicker": "G League United · Copa Intercontinental",
+    "titulo": "Campeones en Pekín tras 52 años",
+    "pie": "MVP: Eric Dixon · 27 sep 2026"
+  },
+  "capitanes-tip-off-tournament-4-8-bajas": {
+    "tipo": "dato",
+    "numero": "4-8",
+    "etiqueta": "récord en el Tip-Off Tournament",
+    "color": "#c8102e",
+    "kicker": "G League · Capitanes CDMX",
+    "titulo": "Capitanes se complica antes de Orlando",
+    "pie": "Ocho derrotas en nueve partidos"
+  },
+  "wnba-contrato-colectivo-2026-2032": {
+    "tipo": "dato",
+    "numero": "7 años",
+    "etiqueta": "de contrato colectivo · 2026-2032",
+    "color": "#f57b20",
+    "kicker": "WNBA · Contrato colectivo",
+    "titulo": "Nuevo acuerdo histórico para las jugadoras",
+    "pie": "Tope salarial: 7 millones de dólares"
+  },
+  "wnba-draft-expansion-tempo-fire": {
+    "tipo": "vs",
+    "a": "POR",
+    "b": "TOR",
+    "colorA": "#C8102E",
+    "colorB": "#5B2C83",
+    "kicker": "WNBA · Draft de expansión",
+    "titulo": "Fire y Tempo eligen a 22 jugadoras",
+    "pie": "3 de abril de 2026"
+  },
+  "azzi-fudd-numero-1-draft-wnba-2026": {
+    "tipo": "dato",
+    "numero": "#1",
+    "etiqueta": "Azzi Fudd · Dallas Wings",
+    "color": "#f57b20",
+    "kicker": "WNBA · Draft 2026",
+    "titulo": "Fudd y Bueckers, juntas otra vez",
+    "pie": "13 de abril · Nueva York"
+  },
+  "gabriela-jaquez-mexicana-draft-wnba-chicago-sky": {
+    "tipo": "dato",
+    "numero": "#5",
+    "etiqueta": "selección · Chicago Sky",
+    "color": "#006847",
+    "kicker": "WNBA · Draft 2026",
+    "titulo": "Gabriela Jáquez hace historia para México",
+    "pie": "Primera de la selección femenil en la WNBA"
+  },
+  "toronto-tempo-portland-fire-debut-wnba": {
+    "tipo": "dato",
+    "numero": "19,335",
+    "etiqueta": "aficionados en el debut del Fire",
+    "color": "#f57b20",
+    "kicker": "WNBA · Temporada 2026",
+    "titulo": "Tempo y Fire debutan con llenos",
+    "pie": "8 y 9 de mayo de 2026"
+  },
+  "marina-mabrey-53-puntos-record-wnba": {
+    "tipo": "dato",
+    "numero": "53",
+    "etiqueta": "puntos · 9 de 18 en triples",
+    "color": "#5B2C83",
+    "kicker": "WNBA · Toronto Tempo",
+    "titulo": "Mabrey iguala el récord de la liga",
+    "pie": "Tempo 125-97 Sparks · 25 jun 2026"
+  },
+  "juego-estrellas-wnba-2026-jonquel-jones-mvp": {
+    "tipo": "dato",
+    "numero": "129-122",
+    "etiqueta": "Team Spoon vence a Team Coop",
+    "color": "#f57b20",
+    "kicker": "WNBA · Juego de Estrellas",
+    "titulo": "Jonquel Jones, MVP en Chicago",
+    "pie": "22 pts, 13 reb, 8 ast · 25 jul 2026"
+  },
+  "aja-wilson-quinto-mvp-wnba-record": {
+    "tipo": "dato",
+    "numero": "5",
+    "etiqueta": "MVP · récord de la WNBA",
+    "color": "#C8102E",
+    "kicker": "WNBA · Premios 2026",
+    "titulo": "A'ja Wilson, tres MVP seguidos",
+    "pie": "26.2 puntos y 9.4 rebotes por partido"
+  },
+  "premios-wnba-2026-olivia-miles-novata-del-ano": {
+    "tipo": "dato",
+    "numero": "19.8",
+    "etiqueta": "puntos · Novata del Año unánime",
+    "color": "#236192",
+    "kicker": "WNBA · Premios 2026",
+    "titulo": "Olivia Miles encabeza los premios",
+    "pie": "Reese, Salaün, Shepard y Reeve también ganan"
+  },
+  "golden-state-valkyries-campeonas-wnba-2026": {
+    "tipo": "vs",
+    "a": "GSV",
+    "b": "ATL",
+    "colorA": "#6F4CB1",
+    "colorB": "#C8102E",
+    "kicker": "WNBA · Finales 2026",
+    "titulo": "Valkyries, campeonas en su 2.º año",
+    "pie": "Juego 7: 68-63 · MVP: Gabby Williams"
+  },
+  "premios-lnbp-2026-pako-cruz-romeao-ferguson": {
+    "tipo": "texto",
+    "color": "#e4002b",
+    "kicker": "LNBP · Premios 2026",
+    "titulo": "Pako Cruz y Ferguson, los MVP de 2026",
+    "pie": "Pablo García (Soles), Coach del Año"
+  },
+  "phil-scrubb-mvp-gran-final-lnbp-2026": {
+    "tipo": "dato",
+    "numero": "23",
+    "etiqueta": "puntos · 6 reb · 6 ast",
+    "color": "#e4002b",
+    "kicker": "LNBP · Gran Final 2026",
+    "titulo": "Phil Scrubb, MVP de la Gran Final",
+    "pie": "Soles 77-76 Astros · Juego 6"
+  },
+  "feyonda-fitzgerald-repite-mvp-final-lnbp-femenil": {
+    "tipo": "dato",
+    "numero": "x2",
+    "etiqueta": "MVP de la Final seguida",
+    "color": "#d6006e",
+    "kicker": "LNBP Femenil · Final 2026",
+    "titulo": "Fitzgerald repite como MVP de la Final",
+    "pie": "Panteras 125-88 Adelitas · Juego 5"
+  },
+  "fecha-limite-traspasos-nba-2026-davis-harden": {
+    "tipo": "texto",
+    "color": "#1d428a",
+    "kicker": "NBA · Fecha límite 2026",
+    "titulo": "Davis a Washington, Harden a Cleveland",
+    "pie": "Los traspasos de febrero"
+  },
+  "juego-de-estrellas-2026-anthony-edwards-mvp": {
+    "tipo": "dato",
+    "numero": "47-21",
+    "etiqueta": "Stars vencen a Stripes en la final",
+    "color": "#1d428a",
+    "kicker": "NBA · Juego de Estrellas 2026",
+    "titulo": "Anthony Edwards, MVP en Los Ángeles",
+    "pie": "Intuit Dome · 15 de febrero"
+  },
+  "wembanyama-defensivo-del-ano-unanime": {
+    "tipo": "dato",
+    "numero": "100%",
+    "etiqueta": "de votos de primer lugar",
+    "color": "#000000",
+    "kicker": "NBA · Premios 2025-26",
+    "titulo": "Wembanyama, Defensivo del Año unánime",
+    "pie": "El primero en la historia"
+  },
+  "cooper-flagg-novato-del-ano-2026": {
+    "tipo": "dato",
+    "numero": "26",
+    "etiqueta": "puntos de diferencia sobre Knueppel",
+    "color": "#00538C",
+    "kicker": "NBA · Novato del Año",
+    "titulo": "Cooper Flagg gana un duelo cerradísimo",
+    "pie": "Mavericks · 21.0 puntos por juego"
+  },
+  "shai-gilgeous-alexander-mvp-2026-bicampeon": {
+    "tipo": "dato",
+    "numero": "31.1",
+    "etiqueta": "puntos por juego · 64-18 el Thunder",
+    "color": "#007AC1",
+    "kicker": "NBA · MVP 2025-26",
+    "titulo": "SGA repite como MVP",
+    "pie": "14º jugador con MVP consecutivos"
+  },
+  "spurs-eliminan-al-thunder-juego-7-final-oeste": {
+    "tipo": "vs",
+    "a": "SAS",
+    "b": "OKC",
+    "colorA": "#000000",
+    "colorB": "#007AC1",
+    "kicker": "NBA · Final del Oeste, Juego 7",
+    "titulo": "Spurs eliminan al campeón: 111-103",
+    "pie": "San Antonio vuelve a las Finales"
+  },
+  "knicks-campeones-nba-2026-brunson-mvp-finales": {
+    "tipo": "vs",
+    "a": "NYK",
+    "b": "SAS",
+    "colorA": "#006BB6",
+    "colorB": "#000000",
+    "kicker": "NBA · Finales 2026",
+    "titulo": "¡Knicks campeones! Primer título desde 1973",
+    "pie": "4-1 · Brunson, MVP de las Finales"
+  },
+  "draft-nba-2026-aj-dybantsa-numero-1-wizards": {
+    "tipo": "dato",
+    "numero": "#1",
+    "etiqueta": "AJ Dybantsa · BYU",
+    "color": "#002B5C",
+    "kicker": "NBA · Draft 2026",
+    "titulo": "Los Wizards eligen a AJ Dybantsa",
+    "pie": "Barclays Center · 23 de junio"
+  },
+  "karim-lopez-primer-mexicano-primera-ronda-draft-nba": {
+    "tipo": "dato",
+    "numero": "21",
+    "etiqueta": "selección del Draft 2026",
+    "color": "#5D76A9",
+    "kicker": "NBA · Mexicanos en la NBA",
+    "titulo": "Karim López hace historia",
+    "pie": "Primer mexicano en primera ronda"
+  },
+  "giannis-antetokounmpo-traspaso-heat-bucks": {
+    "tipo": "vs",
+    "a": "MIL",
+    "b": "MIA",
+    "colorA": "#00471B",
+    "colorB": "#98002E",
+    "kicker": "NBA · Traspaso del verano",
+    "titulo": "Giannis se va al Heat",
+    "pie": "Jaime Jáquez Jr. va a Milwaukee"
+  },
+  "lebron-james-firma-con-los-76ers": {
+    "tipo": "dato",
+    "numero": "24",
+    "etiqueta": "temporadas en la NBA, récord",
+    "color": "#006BB6",
+    "kicker": "NBA · Agencia libre 2026",
+    "titulo": "LeBron James se va a los 76ers",
+    "pie": "Dos años · 8 millones de dólares"
+  },
+  "knicks-anillos-76ers-ganan-arranque-temporada-2026-27": {
+    "tipo": "vs",
+    "a": "PHI",
+    "b": "NYK",
+    "colorA": "#006BB6",
+    "colorB": "#F58426",
+    "kicker": "NBA · Arranque 2026-27",
+    "titulo": "76ers arruinan la noche de anillos",
+    "pie": "106-100 en el Madison Square Garden"
+  },
+  "karim-lopez-debuta-en-la-nba-grizzlies": {
+    "tipo": "texto",
+    "color": "#5D76A9",
+    "kicker": "NBA · Mexicanos en la NBA",
+    "titulo": "Karim López debuta con Memphis",
+    "pie": "Grizzlies 124-103 Blazers · 29 de octubre"
   }
 }
