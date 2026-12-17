@@ -1,0 +1,6 @@
+{
+  "_nota": "Escenas genéricas para notas. Clave = slug de la nota. Nunca nombrar jugadores, equipos ni marcas. Se generan con scripts/imagenes-ia.mjs en GitHub Actions.",
+  "doncic-31-puntos-primer-cuarto-record-lakers-timberwolves": "Un balón de básquetbol entrando al aro con la red en movimiento, en una arena llena con luces moradas y doradas",
+  "nuggets-traspasan-aaron-gordon-clippers-hachimura": "Una banca de básquetbol vacía junto a la duela, con un balón y una toalla blanca lisa, luces azul marino y rojas al fondo",
+  "cooper-flagg-35-puntos-13-asistencias-mavericks-nets": "Un balón de básquetbol sobre la línea de tiros libres de una duela brillante, visto a ras de piso, luces azules de arena al fondo"
+}
