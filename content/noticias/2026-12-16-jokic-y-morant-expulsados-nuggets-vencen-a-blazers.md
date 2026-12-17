@@ -6,7 +6,6 @@ resumen: Denver ganó 120-111 con 30 puntos del serbio, que se fue a 2:45 del fi
 autor: Redacción 14 Segundos
 categoria: Resultados
 destacado: true
-principal: true
 hora: "07:32"
 imagen: /img/portadas/jokic-y-morant-expulsados-nuggets-vencen-a-blazers.png
 fuente: AP, ESPN, Denver Sports, Yahoo Sports, TalkBasket

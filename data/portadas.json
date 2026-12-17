@@ -2053,5 +2053,33 @@
     "titulo": "Gobierno de Aguascalientes entrega anillos de campeonas a Panteras",
     "numero": "LNBP",
     "etiqueta": "FEMENIL 2026"
+  },
+  "doncic-31-puntos-primer-cuarto-record-lakers-timberwolves": {
+    "tipo": "dato",
+    "numero": "31",
+    "etiqueta": "puntos en un cuarto",
+    "color": "#552583",
+    "kicker": "NBA · Lakers vs Timberwolves",
+    "titulo": "Doncic rompe la marca de Kobe",
+    "pie": "Lakers 121-118 Timberwolves"
+  },
+  "nuggets-traspasan-aaron-gordon-clippers-hachimura": {
+    "tipo": "vs",
+    "a": "DEN",
+    "b": "LAC",
+    "colorA": "#0e2240",
+    "colorB": "#c8102e",
+    "kicker": "NBA · Traspaso",
+    "titulo": "Aaron Gordon se va a los Clippers",
+    "pie": "Hachimura, Jones Jr. y Dunn, a Denver"
+  },
+  "cooper-flagg-35-puntos-13-asistencias-mavericks-nets": {
+    "tipo": "dato",
+    "numero": "35",
+    "etiqueta": "puntos y 13 asistencias",
+    "color": "#00538c",
+    "kicker": "NBA · Mavericks vs Nets",
+    "titulo": "Flagg brilla en Brooklyn",
+    "pie": "Mavericks 124-118 Nets"
   }
 }
