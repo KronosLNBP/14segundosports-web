@@ -8,8 +8,8 @@ categoria: Resultados
 destacado: true
 principal: true
 hora: "07:32"
-imagen: https://images.pexels.com/photos/37356516/pexels-photo-37356516.jpeg?auto=compress&cs=tinysrgb&w=1260&h=709&fit=crop
-pie_imagen: "Foto ilustrativa: Pexels"
+imagen: /img/ia/doncic-31-puntos-primer-cuarto-record-lakers-timberwolves.jpg
+pie_imagen: "Imagen ilustrativa generada con IA"
 fuente: ESPN, AP, Field Level Media, TalkBasket, Yahoo Sports
 ---
 **Luka Doncic** llevaba dos partidos sin jugar por un golpe en la pantorrilla derecha. Volvió el miércoles 16 de diciembre y metió **31 puntos en el primer cuarto**, la mayor cantidad de un jugador de los **Lakers** en un solo periodo. Los Angeles terminó ganando **121-118 a los Minnesota Timberwolves** en el Target Center.

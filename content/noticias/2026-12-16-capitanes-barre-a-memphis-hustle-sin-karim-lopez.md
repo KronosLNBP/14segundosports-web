@@ -7,7 +7,8 @@ autor: Redacción 14 Segundos
 categoria: Básquetbol mexicano
 destacado: true
 hora: "07:30"
-imagen: /img/portadas/capitanes-barre-a-memphis-hustle-sin-karim-lopez.png
+imagen: /img/ia/capitanes-barre-a-memphis-hustle-sin-karim-lopez.jpg
+pie_imagen: "Imagen ilustrativa generada con IA"
 fuente: EFE, Sports Illustrated México, Récord, ESPN, OurSports Central
 ---
 **Capitanes de la Ciudad de México** se despidió del Tip-Off Tournament de la NBA G League con dos victorias en casa. El martes 15 de diciembre venció **99-94 al Memphis Hustle** en la Arena CDMX, un día después de ganarle **124-120**.

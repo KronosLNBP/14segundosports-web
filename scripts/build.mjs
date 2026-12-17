@@ -565,7 +565,10 @@ function pickCard(p) {
     const social = `/img/portadas/${n.slug}-social.png`;
     // foto propia (local, no portada generada) → esa misma foto en redes; si no, la portada social con titular
     const fotoPropia = n.imagen && n.imagen.startsWith('/') && !n.imagen.startsWith('/img/portadas/');
-    const og = fotoPropia ? n.imagen : (fs.existsSync(path.join(ROOT, 'public', social)) ? social : '');
+    const haySocial = fs.existsSync(path.join(ROOT, 'public', social));
+    // imagen ilustrativa de IA (/img/ia/) → en redes se prefiere la portada social con titular, si existe
+    const esIA = fotoPropia && n.imagen.startsWith('/img/ia/');
+    const og = fotoPropia && !(esIA && haySocial) ? n.imagen : (haySocial ? social : '');
     escribir(urlNota(n), layout({ titulo: n.titulo, descripcion: n.resumen, contenido, ruta: urlNota(n), imagenOg: og }));
   }
 }

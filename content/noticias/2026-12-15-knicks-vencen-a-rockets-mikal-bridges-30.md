@@ -7,7 +7,8 @@ autor: Redacción 14 Segundos
 categoria: Resultados
 destacado: true
 hora: "07:31"
-imagen: /img/portadas/knicks-vencen-a-rockets-mikal-bridges-30.png
+imagen: /img/ia/knicks-vencen-a-rockets-mikal-bridges-30.jpg
+pie_imagen: "Imagen ilustrativa generada con IA"
 fuente: AP, SB Nation, ESPN, NerdSports
 ---
 Los **New York Knicks** necesitaban una victoria y la encontraron en una de las canchas más difíciles de la temporada. Con **30 puntos de Mikal Bridges**, su mejor marca de la campaña, vencieron **113-107 a los Houston Rockets** el lunes 14 de diciembre en el Toyota Center.
