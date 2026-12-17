@@ -7,7 +7,8 @@ autor: Redacción 14 Segundos
 categoria: Movimientos
 destacado: true
 hora: "07:31"
-imagen: /img/portadas/nuggets-traspasan-aaron-gordon-clippers-hachimura.png
+imagen: https://images.pexels.com/photos/34007020/pexels-photo-34007020.jpeg?auto=compress&cs=tinysrgb&w=1260&h=709&fit=crop
+pie_imagen: "Foto ilustrativa: Pexels"
 fuente: Denver Nuggets, NBA.com, AP, NBC Sports, Sports Illustrated, Hoops Rumors, Denver Sports
 ---
 **Aaron Gordon**, campeón con Denver en 2023, ya no es jugador de los **Nuggets**. El equipo anunció la noche del miércoles 16 de diciembre su traspaso a **Los Angeles Clippers**, un movimiento que le da tres veteranos y alivio en la nómina.

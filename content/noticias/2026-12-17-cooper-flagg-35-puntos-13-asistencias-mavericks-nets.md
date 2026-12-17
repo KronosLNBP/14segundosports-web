@@ -7,7 +7,8 @@ autor: Redacción 14 Segundos
 categoria: Resultados
 destacado: true
 hora: "07:30"
-imagen: /img/portadas/cooper-flagg-35-puntos-13-asistencias-mavericks-nets.png
+imagen: https://images.pexels.com/photos/4500123/pexels-photo-4500123.jpeg?auto=compress&cs=tinysrgb&w=1260&h=709&fit=crop
+pie_imagen: "Foto ilustrativa: Pexels"
 fuente: Dallas Mavericks, ESPN, Field Level Media, Dallas Morning News, Yahoo Sports
 ---
 **Cooper Flagg** cumple 20 años el lunes y sigue sumando marcas antes de dejar de ser adolescente. El miércoles 16 de diciembre hizo **35 puntos, 13 asistencias, 7 rebotes y 4 robos** en la victoria de los **Dallas Mavericks** por **124-118 sobre los Brooklyn Nets** en el Barclays Center.

@@ -8,7 +8,8 @@ import { markdown, parseFrontmatter, escapeHtml as e } from './lib/markdown.mjs'
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 // Prefijo de ruta: vacío con dominio propio; "/nombre-repo" si se sirve en usuario.github.io/nombre-repo
 const BASE = (process.env.BASE_PATH || '').replace(/\/$/, '');
-const conBase = (html) => (BASE ? html.replace(/(href|src|action)="\/(?!\/)/g, `$1="${BASE}/`) : html);
+// También las rutas de fondos en línea (--img:url('/img/...')): slider y mosaico.
+const conBase = (html) => (BASE ? html.replace(/(href|src|action)="\/(?!\/)/g, `$1="${BASE}/`).replace(/url\((['"]?)\/(?!\/)/g, `url($1${BASE}/`) : html);
 const DIST = path.join(ROOT, 'dist');
 const readJSON = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'));
 // Versión de archivos estáticos (evita que el navegador use CSS/JS viejos tras cada publicación)
