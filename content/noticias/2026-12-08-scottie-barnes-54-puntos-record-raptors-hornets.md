@@ -7,8 +7,8 @@ autor: Redacción 14 Segundos
 categoria: Récords
 destacado: true
 hora: "07:31"
-imagen: https://images.pexels.com/photos/34688570/pexels-photo-34688570.jpeg?auto=compress&cs=tinysrgb&w=1260&h=709&fit=crop
-pie_imagen: "Foto ilustrativa: Pexels"
+imagen: /img/ia/scottie-barnes-54-puntos-record-raptors-hornets.jpg
+pie_imagen: "Imagen ilustrativa generada con IA"
 fuente: AP (vía WHIO), Yahoo Sports, Bleacher Report
 ---
 **Scottie Barnes** tuvo la noche de su vida. El alero de los **Toronto Raptors** anotó **54 puntos**, la mejor marca de su carrera, y Toronto venció **117-111 a los Charlotte Hornets** el lunes 7 de diciembre en casa.

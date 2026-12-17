@@ -7,7 +7,8 @@ autor: Redacción 14 Segundos
 categoria: Resultados
 destacado: true
 hora: "07:30"
-imagen: /img/portadas/timberwolves-vencen-a-clippers-kuminga.png
+imagen: /img/ia/timberwolves-vencen-a-clippers-kuminga.jpg
+pie_imagen: "Imagen ilustrativa generada con IA"
 fuente: ESPN, Yahoo Sports, Field Level Media
 ---
 Por segunda vez en cinco días, los **Minnesota Timberwolves** le ganaron un final apretado a **LA Clippers**. Este domingo 6 de diciembre, en el Target Center, se impusieron **105-104** con una clavada de **Jonathan Kuminga** a **6.4 segundos** del final.

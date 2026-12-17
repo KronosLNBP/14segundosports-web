@@ -7,7 +7,8 @@ autor: Redacción 14 Segundos
 categoria: NBA Cup
 destacado: true
 hora: "07:32"
-imagen: /img/portadas/final-nba-cup-2026-celtics-spurs.png
+imagen: /img/ia/final-nba-cup-2026-celtics-spurs.jpg
+pie_imagen: "Imagen ilustrativa generada con IA"
 fuente: ESPN, Yahoo Sports, The Boston Globe
 ---
 Ya hay final de la **NBA Cup 2026**: los **Boston Celtics** y los **San Antonio Spurs** se medirán el **viernes 11 de diciembre** en Indianápolis, después de ganar con autoridad sus semifinales del martes 8 de diciembre como visitantes.

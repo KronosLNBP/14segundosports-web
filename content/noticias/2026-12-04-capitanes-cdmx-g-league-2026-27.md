@@ -5,8 +5,8 @@ liga: g-league
 resumen: Tras su primera clasificación a playoffs, el equipo capitalino juega 24 partidos en la Arena CDMX y se pone la meta más alta.
 autor: Redacción 14 Segundos
 categoria: Básquetbol mexicano
-imagen: /img/2026/capitanes-cdmx-2026-27.jpg
-pie_imagen: "Foto: Capitanes CDMX"
+imagen: /img/ia/capitanes-cdmx-g-league-2026-27.jpg
+pie_imagen: "Imagen ilustrativa generada con IA"
 fuente: Capitanes CDMX, Milenio, Mediotiempo, La Lista, Publimetro
 ---
 El equipo mexicano de la NBA ya está en marcha. **Capitanes de la Ciudad de México** inició el 6 de noviembre, de visita ante Oklahoma City Blue, su temporada 2026-27 de la **NBA G League**, una campaña especial porque la franquicia **cumple 10 años**.

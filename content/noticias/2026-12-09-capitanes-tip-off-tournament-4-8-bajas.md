@@ -5,7 +5,8 @@ liga: g-league
 resumen: Después de arrancar 3-0, el equipo de la Ciudad de México perdió ocho de sus últimos nueve partidos y quedó prácticamente fuera de la pelea por ir a Orlando.
 autor: Redacción 14 Segundos
 categoria: Básquetbol mexicano
-imagen: /img/portadas/capitanes-tip-off-tournament-4-8-bajas.png
+imagen: /img/ia/capitanes-tip-off-tournament-4-8-bajas.jpg
+pie_imagen: "Imagen ilustrativa generada con IA"
 fuente: Sports Illustrated México, NBA G League, La Lista
 ---
 El arranque de la temporada 2026-27 se le complicó a **Capitanes de la Ciudad de México**. Tras dos derrotas seguidas ante **Rio Grande Valley Vipers**, la segunda por **116-107** el martes 8 de diciembre en la Arena CDMX, el equipo quedó con marca de **4-8** en el **Tip-Off Tournament** de la NBA G League, sexto de la División Sur.

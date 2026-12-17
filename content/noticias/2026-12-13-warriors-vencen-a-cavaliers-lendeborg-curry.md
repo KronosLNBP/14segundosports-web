@@ -7,7 +7,8 @@ autor: Redacción 14 Segundos
 categoria: Resultados
 destacado: true
 hora: "07:31"
-imagen: /img/portadas/warriors-vencen-a-cavaliers-lendeborg-curry.png
+imagen: /img/ia/warriors-vencen-a-cavaliers-lendeborg-curry.jpg
+pie_imagen: "Imagen ilustrativa generada con IA"
 fuente: TalkBasket, ClutchPoints
 ---
 Los **Golden State Warriors** siguen enrachados desde que volvió **Stephen Curry**. El sábado 12 de diciembre remontaron una desventaja de 13 puntos y vencieron **116-106 a los Cleveland Cavaliers** en Cleveland, con el novato **Yaxel Lendeborg** como mejor anotador.

@@ -7,8 +7,8 @@ autor: Redacción 14 Segundos
 categoria: NBA Cup
 destacado: true
 hora: "07:30"
-imagen: https://images.pexels.com/photos/32965264/pexels-photo-32965264.jpeg?auto=compress&cs=tinysrgb&w=1260&h=709&fit=crop
-pie_imagen: "Foto ilustrativa: Pexels"
+imagen: /img/ia/spurs-eliminan-a-mavericks-wembanyama-40-nba-cup.jpg
+pie_imagen: "Imagen ilustrativa generada con IA"
 fuente: NBA.com, Yahoo Sports, Bleacher Report
 ---
 El cuarto de final más esperado de la **NBA Cup** cumplió. Los **San Antonio Spurs** vencieron **129-122 a los Dallas Mavericks** el viernes 4 de diciembre en el American Airlines Center y se metieron a las semifinales del torneo.

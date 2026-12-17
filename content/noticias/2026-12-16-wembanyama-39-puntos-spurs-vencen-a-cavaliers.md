@@ -7,8 +7,8 @@ autor: Redacción 14 Segundos
 categoria: Resultados
 destacado: true
 hora: "07:31"
-imagen: https://images.pexels.com/photos/34688570/pexels-photo-34688570.jpeg?auto=compress&cs=tinysrgb&w=1260&h=709&fit=crop
-pie_imagen: "Foto ilustrativa: Pexels"
+imagen: /img/ia/wembanyama-39-puntos-spurs-vencen-a-cavaliers.jpg
+pie_imagen: "Imagen ilustrativa generada con IA"
 fuente: ESPN, Citizen Digital, TalkBasket, NerdSports
 ---
 Los **Cleveland Cavaliers** ganaban por cuatro con menos de tres minutos y medio por jugar. Entonces apareció **Victor Wembanyama**: anotó nueve puntos seguidos y los **San Antonio Spurs** se llevaron el partido **117-113** el martes 15 de diciembre en la Rocket Arena.

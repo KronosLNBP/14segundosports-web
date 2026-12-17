@@ -6,8 +6,8 @@ resumen: Ocho equipos, cuatro duelos entre viernes y sábado y una final el 11 d
 autor: Redacción 14 Segundos
 categoria: NBA Cup
 destacado: true
-imagen: https://images.pexels.com/photos/4500123/pexels-photo-4500123.jpeg?auto=compress&cs=tinysrgb&w=1260&h=709&fit=crop
-pie_imagen: "Foto ilustrativa: Pexels"
+imagen: /img/ia/nba-cup-2026-cuartos-de-final-guia.jpg
+pie_imagen: "Imagen ilustrativa generada con IA"
 fuente: NBA.com, Blog de Basket, Basquetplus, ESPN
 ---
 La fase de eliminación directa de la **NBA Cup 2026** empieza este viernes 4 de diciembre. Quedan ocho equipos, cuatro de cada conferencia, y todos los partidos que restan se transmiten por Prime Video.

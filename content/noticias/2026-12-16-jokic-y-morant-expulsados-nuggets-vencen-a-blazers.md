@@ -7,8 +7,8 @@ autor: Redacción 14 Segundos
 categoria: Resultados
 destacado: true
 hora: "07:32"
-imagen: https://images.pexels.com/photos/15476801/pexels-photo-15476801.jpeg?auto=compress&cs=tinysrgb&w=1260&h=709&fit=crop
-pie_imagen: "Foto ilustrativa: Pexels"
+imagen: /img/ia/jokic-y-morant-expulsados-nuggets-vencen-a-blazers.jpg
+pie_imagen: "Imagen ilustrativa generada con IA"
 fuente: AP, ESPN, Denver Sports, Yahoo Sports, TalkBasket
 ---
 **Nikola Jokic** y **Ja Morant** no terminaron el partido. Los dos fueron expulsados a 2:45 del final, tras un altercado junto a la banca de Portland, en la victoria de los **Denver Nuggets** por **120-111 sobre los Trail Blazers** el martes 15 de diciembre en el Moda Center.

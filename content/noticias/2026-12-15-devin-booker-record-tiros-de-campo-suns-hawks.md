@@ -7,7 +7,8 @@ autor: Redacción 14 Segundos
 categoria: Récords
 destacado: true
 hora: "07:30"
-imagen: /img/portadas/devin-booker-record-tiros-de-campo-suns-hawks.png
+imagen: /img/ia/devin-booker-record-tiros-de-campo-suns-hawks.jpg
+pie_imagen: "Imagen ilustrativa generada con IA"
 fuente: Field Level Media, ClutchPoints, CBS Sports, Arizona Sports, ESPN
 ---
 **Devin Booker** ya tiene otro récord de los **Phoenix Suns**. El escolta anotó **33 puntos** en la victoria de **124-106 sobre los Atlanta Hawks**, el lunes 14 de diciembre en Phoenix, y se convirtió en el jugador con **más tiros de campo anotados en la historia de la franquicia**.

@@ -7,7 +7,8 @@ autor: Redacción 14 Segundos
 categoria: Resultados
 destacado: true
 hora: "07:30"
-imagen: /img/portadas/wizards-20-tapones-vencen-a-pacers-trae-young.png
+imagen: /img/ia/wizards-20-tapones-vencen-a-pacers-trae-young.jpg
+pie_imagen: "Imagen ilustrativa generada con IA"
 fuente: AP (vía ABC News), ESPN, DAZN
 ---
 Los **Washington Wizards** le ganaron **106-105** a los **Indiana Pacers** el jueves 10 de diciembre en el Capital One Arena con una noche histórica en defensa: **20 tapones**. Con la derrota, Indiana vio cortada su racha de tres victorias.

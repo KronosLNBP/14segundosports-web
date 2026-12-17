@@ -7,7 +7,8 @@ autor: Redacción 14 Segundos
 categoria: Resultados
 destacado: true
 hora: "07:32"
-imagen: /img/portadas/celtics-campeones-nba-cup-2026-vencen-a-spurs.png
+imagen: /img/ia/celtics-campeones-nba-cup-2026-vencen-a-spurs.jpg
+pie_imagen: "Imagen ilustrativa generada con IA"
 fuente: Yahoo Sports, CBS Boston, Sports Illustrated, NBA.com
 ---
 La NBA Cup ya tiene a su cuarto campeón distinto en cuatro ediciones. Los **Boston Celtics** vencieron **94-84 a los San Antonio Spurs** la noche del viernes 11 de diciembre en el histórico **Hinkle Fieldhouse** de la Universidad Butler, en Indianápolis, y se suman a los Lakers (2023), los Bucks (2024) y los Knicks (2025) en la lista de ganadores del torneo.

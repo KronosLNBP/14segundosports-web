@@ -7,7 +7,8 @@ autor: Redacción 14 Segundos
 categoria: Resultados
 destacado: true
 hora: "07:32"
-imagen: /img/portadas/cedric-coward-44-puntos-grizzlies-warriors-curry.png
+imagen: /img/ia/cedric-coward-44-puntos-grizzlies-warriors-curry.jpg
+pie_imagen: "Imagen ilustrativa generada con IA"
 fuente: AP, ESPN, NBA.com, CBS Sports
 ---
 **Stephen Curry** metió 40 puntos en Memphis y no fue el mejor anotador de la noche. Ese lugar lo ocupó **Cedric Coward**, escolta de segundo año, que firmó **44 puntos** para que los **Memphis Grizzlies** vencieran **135-129 a los Golden State Warriors** el lunes 14 de diciembre.

@@ -7,7 +7,8 @@ autor: Redacción 14 Segundos
 categoria: Resultados
 destacado: true
 hora: "07:30"
-imagen: /img/portadas/kings-remontan-a-timberwolves-woodson-acuff.png
+imagen: /img/ia/kings-remontan-a-timberwolves-woodson-acuff.jpg
+pie_imagen: "Imagen ilustrativa generada con IA"
 fuente: AP (vía KIMT), Sports Illustrated, Yahoo Sports
 ---
 Los **Sacramento Kings** no tenían mucho que perder y lo aprovecharon. Abajo por **14 puntos en el último cuarto**, remontaron para vencer **109-106 a los Minnesota Timberwolves** el jueves 10 de diciembre en el Golden 1 Center, cortaron una racha de **seis derrotas seguidas** y le dieron a **Mike Woodson** su primera victoria como entrenador interino, en el puesto que dejó Doug Christie tras ser despedido.
