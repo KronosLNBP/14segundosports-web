@@ -7,7 +7,8 @@ autor: Redacción 14 Segundos
 categoria: NBA Cup
 destacado: true
 hora: "07:30"
-imagen: /img/portadas/nba-cup-2026-semifinales-guia.png
+imagen: /img/ia/nba-cup-2026-semifinales-guia.jpg
+pie_imagen: "Imagen ilustrativa generada con IA"
 fuente: ESPN, NBA.com, Yahoo Sports
 ---
 Quedan cuatro. Tras los cuartos de final del viernes y el sábado, la **NBA Cup 2026** ya tiene sus semifinales: **Celtics contra Hawks** y **Spurs contra Grizzlies**, las dos el **martes 8 de diciembre**, con Atlanta y Memphis como locales.

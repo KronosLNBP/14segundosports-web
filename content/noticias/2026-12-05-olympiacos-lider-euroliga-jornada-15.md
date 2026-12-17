@@ -5,7 +5,8 @@ liga: euroliga
 resumen: El campeón suma 12-3 y lidera por un juego sobre Panathinaikos y Valencia. Baskonia es último con 3-12.
 autor: Redacción 14 Segundos
 categoria: Temporada 2026-27
-imagen: /img/portadas/olympiacos-lider-euroliga-jornada-15.png
+imagen: /img/ia/olympiacos-lider-euroliga-jornada-15.jpg
+pie_imagen: "Imagen ilustrativa generada con IA"
 fuente: Eurohoops
 ---
 El campeón defiende el trono desde lo más alto. Al cierre de la **jornada 15** de la **Euroliga 2026-27**, disputada el 3 y 4 de diciembre, el **Olympiacos** es líder con marca de **12-3**, un juego por delante de **Panathinaikos** y **Valencia Basket**.

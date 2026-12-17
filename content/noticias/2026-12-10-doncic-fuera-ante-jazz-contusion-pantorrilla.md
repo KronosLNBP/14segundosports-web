@@ -7,7 +7,8 @@ autor: Redacción 14 Segundos
 categoria: Lesiones
 destacado: true
 hora: "07:31"
-imagen: /img/portadas/doncic-fuera-ante-jazz-contusion-pantorrilla.png
+imagen: /img/ia/doncic-fuera-ante-jazz-contusion-pantorrilla.jpg
+pie_imagen: "Imagen ilustrativa generada con IA"
 fuente: TSN (AP), Yahoo Sports (LA Sports Report), Hoops Rumors
 ---
 Los **Los Angeles Lakers** descartaron a **Luka Dončić** para el partido de este **jueves 10 de diciembre** en casa contra el **Utah Jazz**. El esloveno tiene una **contusión en la pantorrilla derecha**.

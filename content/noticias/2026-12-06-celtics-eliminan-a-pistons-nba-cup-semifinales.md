@@ -7,7 +7,8 @@ autor: Redacción 14 Segundos
 categoria: NBA Cup
 destacado: true
 hora: "07:32"
-imagen: /img/portadas/celtics-eliminan-a-pistons-nba-cup-semifinales.png
+imagen: /img/ia/celtics-eliminan-a-pistons-nba-cup-semifinales.jpg
+pie_imagen: "Imagen ilustrativa generada con IA"
 fuente: NBA.com, Bleacher Report
 ---
 Los **Boston Celtics** están, por primera vez en la historia de la franquicia, en las semifinales de la **NBA Cup**. El sábado 5 de diciembre vencieron **117-103 a los Detroit Pistons** en Detroit, en el tercer cuarto de final del torneo.

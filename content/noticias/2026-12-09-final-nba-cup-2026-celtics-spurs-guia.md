@@ -7,7 +7,8 @@ autor: Redacción 14 Segundos
 categoria: NBA Cup
 destacado: true
 hora: "07:30"
-imagen: /img/portadas/final-nba-cup-2026-celtics-spurs-guia.png
+imagen: /img/ia/final-nba-cup-2026-celtics-spurs-guia.jpg
+pie_imagen: "Imagen ilustrativa generada con IA"
 fuente: Yahoo Sports, DAZN, NBA.com
 ---
 Ya está definida la final de la **NBA Cup 2026**: **Boston Celtics contra San Antonio Spurs**. Los dos ganaron sus semifinales el martes como visitantes, Boston 111-97 en Atlanta y San Antonio 109-91 en Memphis.

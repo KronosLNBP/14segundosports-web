@@ -7,7 +7,8 @@ autor: Redacción 14 Segundos
 categoria: Resultados
 destacado: true
 hora: "07:31"
-imagen: /img/portadas/lakers-vencen-a-thunder-doncic-reaves.png
+imagen: /img/ia/lakers-vencen-a-thunder-doncic-reaves.jpg
+pie_imagen: "Imagen ilustrativa generada con IA"
 fuente: NBC Los Angeles (AP), Bleacher Report, ESPN
 ---
 Los **Los Angeles Lakers** vencieron **117-113 al Oklahoma City Thunder** el domingo 6 de diciembre, de visita, en el primer duelo entre ambos desde el **11 de mayo**, cuando el Thunder los barrió en las semifinales de la Conferencia Oeste.

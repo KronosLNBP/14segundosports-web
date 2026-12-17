@@ -5,7 +5,8 @@ liga: 3x3
 resumen: Las finales se jugaron el domingo 29 de noviembre en el Gimnasio Roca; Jassitos ganó la categoría Libre 13-7 ante CARE.
 autor: Redacción 14 Segundos
 categoria: Torneos 3x3
-imagen: /img/portadas/torneo-3x3-elite-aguascalientes-jassitos.png
+imagen: /img/ia/torneo-3x3-elite-aguascalientes-jassitos.jpg
+pie_imagen: "Imagen ilustrativa generada con IA"
 fuente: Ags Sports
 ---
 El **Torneo de Basquetbol 3x3 Elite** de Aguascalientes cerró su edición 2026 el **domingo 29 de noviembre** con las finales en el **Gimnasio Roca**.

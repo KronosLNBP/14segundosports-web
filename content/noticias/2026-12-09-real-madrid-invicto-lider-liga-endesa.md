@@ -5,7 +5,8 @@ liga: acb
 resumen: Los blancos son el único equipo sin derrotas y tienen la mejor diferencia de puntos. Tenerife y Valencia los persiguen; el Clásico ante el Barça será el 27 de diciembre.
 autor: Redacción 14 Segundos
 categoria: Temporada 2026-27
-imagen: /img/portadas/real-madrid-invicto-lider-liga-endesa.png
+imagen: /img/ia/real-madrid-invicto-lider-liga-endesa.jpg
+pie_imagen: "Imagen ilustrativa generada con IA"
 fuente: ACB, Madrid Actual, Eurohoops
 ---
 Después de una temporada sin títulos, el **Real Madrid** se ha reinventado con **Pedro Martínez** en el banquillo. Tras su partido de la **jornada 11** ante el Leyma Coruña, el equipo blanco presume un récord perfecto de **11-0** en la **Liga Endesa 2026-27** y es el **único invicto** de la competición.

@@ -7,7 +7,8 @@ autor: Redacción 14 Segundos
 categoria: NBA Cup
 destacado: true
 hora: "07:31"
-imagen: /img/portadas/celtics-eliminan-a-hawks-tatum-33-final-nba-cup.png
+imagen: /img/ia/celtics-eliminan-a-hawks-tatum-33-final-nba-cup.jpg
+pie_imagen: "Imagen ilustrativa generada con IA"
 fuente: ESPN, NBA.com, Atlanta News First, WCVB, Yahoo Sports
 ---
 Por primera vez en las cuatro ediciones del torneo, los **Boston Celtics** jugarán la final de la **NBA Cup**. Con **33 puntos y 10 rebotes de Jayson Tatum**, Boston venció **111-97 a los Atlanta Hawks** el martes 8 de diciembre en Atlanta.

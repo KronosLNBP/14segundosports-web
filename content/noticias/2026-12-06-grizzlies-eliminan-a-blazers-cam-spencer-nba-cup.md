@@ -7,7 +7,8 @@ autor: Redacción 14 Segundos
 categoria: NBA Cup
 destacado: true
 hora: "07:31"
-imagen: /img/portadas/grizzlies-eliminan-a-blazers-cam-spencer-nba-cup.png
+imagen: /img/ia/grizzlies-eliminan-a-blazers-cam-spencer-nba-cup.jpg
+pie_imagen: "Imagen ilustrativa generada con IA"
 fuente: NBA.com, WSLS, Yahoo Sports
 ---
 Los **Memphis Grizzlies** completaron el cuadro de semifinales de la **NBA Cup**. El sábado 5 de diciembre vencieron **102-88 a los Portland Trail Blazers** en Portland, en el último cuarto de final del torneo.
