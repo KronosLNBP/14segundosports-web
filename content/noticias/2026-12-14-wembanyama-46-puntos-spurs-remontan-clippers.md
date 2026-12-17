@@ -7,7 +7,8 @@ autor: Redacción 14 Segundos
 categoria: Resultados
 destacado: true
 hora: "07:31"
-imagen: /img/portadas/wembanyama-46-puntos-spurs-remontan-clippers.png
+imagen: /img/ia/wembanyama-46-puntos-spurs-remontan-clippers.jpg
+pie_imagen: "Imagen ilustrativa generada con IA"
 fuente: AP, KTIK, VAVEL
 ---
 Dos días después de quedarse sin la NBA Cup, **Victor Wembanyama** se desquitó con los **LA Clippers**. El francés anotó **46 puntos** con 15 rebotes, 8 asistencias, 3 tapones y 3 robos, y los **San Antonio Spurs** ganaron **111-106 en tiempo extra** el domingo 13 de diciembre en San Antonio, tras estar 24 puntos abajo en la primera mitad.

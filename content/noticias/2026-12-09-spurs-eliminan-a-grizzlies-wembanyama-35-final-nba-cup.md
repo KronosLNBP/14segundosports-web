@@ -7,7 +7,8 @@ autor: Redacción 14 Segundos
 categoria: NBA Cup
 destacado: true
 hora: "07:32"
-imagen: /img/portadas/spurs-eliminan-a-grizzlies-wembanyama-35-final-nba-cup.png
+imagen: /img/ia/spurs-eliminan-a-grizzlies-wembanyama-35-final-nba-cup.jpg
+pie_imagen: "Imagen ilustrativa generada con IA"
 fuente: NBA.com, Yahoo Sports, DAZN
 ---
 Victor Wembanyama resolvió la semifinal casi desde el salto inicial. El francés anotó **35 puntos** con **14 rebotes** y **3 tapones**, y los **San Antonio Spurs** derrotaron **109-91 a los Memphis Grizzlies** el martes 8 de diciembre en el FedExForum para regresar a la final de la **NBA Cup**.

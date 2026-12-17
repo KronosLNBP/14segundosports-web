@@ -7,7 +7,8 @@ autor: Redacción 14 Segundos
 categoria: Lesiones
 destacado: true
 hora: "07:31"
-imagen: /img/portadas/cade-cunningham-fuera-dos-semanas-rodilla-pistons.png
+imagen: /img/ia/cade-cunningham-fuera-dos-semanas-rodilla-pistons.jpg
+pie_imagen: "Imagen ilustrativa generada con IA"
 fuente: ClickOnDetroit (WDIV), Yahoo Sports, TSN
 ---
 Los **Detroit Pistons** tendrán que seguir sin **Cade Cunningham** un rato más. El base, que no juega desde el 22 de noviembre ante los Hawks, tiene una **tendinopatía en la rodilla derecha** y será reevaluado dentro de **dos semanas**, alrededor del día de Navidad, según la actualización médica que dio el equipo el viernes 11 de diciembre.

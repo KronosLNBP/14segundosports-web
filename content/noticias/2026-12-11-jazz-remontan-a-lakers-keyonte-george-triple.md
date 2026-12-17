@@ -7,7 +7,8 @@ autor: Redacción 14 Segundos
 categoria: Resultados
 destacado: true
 hora: "07:31"
-imagen: /img/portadas/jazz-remontan-a-lakers-keyonte-george-triple.png
+imagen: /img/ia/jazz-remontan-a-lakers-keyonte-george-triple.jpg
+pie_imagen: "Imagen ilustrativa generada con IA"
 fuente: AP (vía ABC News), Yahoo Sports
 ---
 Los **Los Angeles Lakers** jugaron sin **Luka Dončić**, baja por una contusión en la pantorrilla derecha, y aun así tenían el partido en la bolsa. No les alcanzó: el **Utah Jazz** les ganó **120-119** el jueves 10 de diciembre en Los Ángeles con un triple de **Keyonte George** a **0.2 segundos** del final.

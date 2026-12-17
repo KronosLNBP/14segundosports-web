@@ -7,7 +7,8 @@ autor: Redacción 14 Segundos
 categoria: Resultados
 destacado: true
 hora: "07:32"
-imagen: /img/portadas/giannis-heat-vencen-a-knicks-104-98.png
+imagen: /img/ia/giannis-heat-vencen-a-knicks-104-98.jpg
+pie_imagen: "Imagen ilustrativa generada con IA"
 fuente: AP, Miami Herald, Heat On SI
 ---
 El **Miami Heat** sigue siendo uno de los equipos más encendidos del Este. Con un triple de **Giannis Antetokounmpo** a 2:01 del final para frenar la reacción rival, Miami venció **104-98 a los New York Knicks**, campeones defensores de la NBA, el sábado 12 de diciembre en el Kaseya Center.

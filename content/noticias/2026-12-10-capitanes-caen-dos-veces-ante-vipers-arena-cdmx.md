@@ -7,7 +7,8 @@ autor: Redacción 14 Segundos
 categoria: Resultados
 destacado: true
 hora: "07:30"
-imagen: /img/portadas/capitanes-caen-dos-veces-ante-vipers-arena-cdmx.png
+imagen: /img/ia/capitanes-caen-dos-veces-ante-vipers-arena-cdmx.jpg
+pie_imagen: "Imagen ilustrativa generada con IA"
 fuente: EFE (vía Infobae), OurSports Central, Sports Illustrated México
 ---
 Semana complicada para los **Capitanes de la Ciudad de México** en la **NBA G League**: recibieron dos veces a los **Rio Grande Valley Vipers**, filial de los Houston Rockets, en la **Arena CDMX** y perdieron los dos partidos.

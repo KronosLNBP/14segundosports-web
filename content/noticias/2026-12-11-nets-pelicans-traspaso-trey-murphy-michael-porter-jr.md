@@ -7,7 +7,8 @@ autor: Redacción 14 Segundos
 categoria: Traspasos
 destacado: true
 hora: "07:32"
-imagen: /img/portadas/nets-pelicans-traspaso-trey-murphy-michael-porter-jr.png
+imagen: /img/ia/nets-pelicans-traspaso-trey-murphy-michael-porter-jr.jpg
+pie_imagen: "Imagen ilustrativa generada con IA"
 fuente: NBA.com, Yahoo Sports
 ---
 Los **Brooklyn Nets** y los **New Orleans Pelicans** acordaron un traspaso de cuatro jugadores y cuatro selecciones del draft, de acuerdo con el reporte de **Shams Charania**, de ESPN, recogido por NBA.com. El movimiento se cerró justo después de que ambos equipos se vieran las caras el jueves 10 de diciembre en el Barclays Center.

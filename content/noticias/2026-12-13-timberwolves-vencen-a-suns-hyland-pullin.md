@@ -7,7 +7,8 @@ autor: Redacción 14 Segundos
 categoria: Resultados
 destacado: true
 hora: "07:30"
-imagen: /img/portadas/timberwolves-vencen-a-suns-hyland-pullin.png
+imagen: /img/ia/timberwolves-vencen-a-suns-hyland-pullin.jpg
+pie_imagen: "Imagen ilustrativa generada con IA"
 fuente: AP, SB Nation (Bright Side of the Sun), ESPN
 ---
 Los **Minnesota Timberwolves** dieron una exhibición de tiro en Phoenix: vencieron **131-119 a los Suns** el sábado 12 de diciembre y no estuvieron abajo en el marcador en ningún momento.
