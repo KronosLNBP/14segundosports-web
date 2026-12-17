@@ -60,6 +60,7 @@ Básquetbol abre un menú desplegable (estilo ESPN) con accesos (Portada, Result
 - Todo se activa desde `site.config.json` → `adsense.cliente` (ID `ca-pub-…`). Con eso se inserta el código de AdSense, la meta `google-adsense-account` y se genera `ads.txt`.
 - Bloques manuales opcionales en `adsense.bloques` (portada, nota, listado); si están vacíos se usan Anuncios automáticos desde el panel de AdSense.
 - `adsense.excluir`: rutas sin anuncios (por defecto `/picks/`, porque el contenido de apuestas tiene publicidad restringida en Google).
+- Indexación (`site.config.json` → `indexacion`): las notas de LNBP y LNBP Femenil con menos de 200 palabras llevan `noindex`, salen del sitemap y no muestran anuncios. Para indexar una, ampliarla o poner `indexar: true`. Calendario, Posiciones, Estadísticas y Jugadores se ocultan solas si no tienen datos; una página de `content/paginas/` se oculta con `ocultar: true`.
 - `ads.txt` solo es válido en la raíz de un dominio propio: poner `dominio` en `site.config.json` (genera `CNAME`) y apuntar el DNS a GitHub Pages.
 - Páginas legales: `/privacidad/` (incluye cookies y aviso de anuncios de terceros) y `/terminos/`. Si se agregan servicios (analítica, formularios), actualizar el aviso.
 

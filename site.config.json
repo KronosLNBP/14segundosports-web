@@ -167,6 +167,11 @@
       "/picks/"
     ]
   },
+  "indexacion": {
+    "_nota": "Notas de estas ligas con menos de minPalabras no salen en buscadores (noindex) ni llevan anuncios, pero siguen en el sitio. Para indexar una nota corta, agrega indexar: true en su encabezado. Las páginas vacías se ocultan solas y vuelven cuando tienen datos.",
+    "ligas": ["lnbp", "lnbp-femenil"],
+    "minPalabras": 200
+  },
   "dominio": "",
   "_nota_dominio": "Cuando el dominio apunte a GitHub Pages, escribe aquí 14segundosports.com.mx: se genera el archivo CNAME. ads.txt solo funciona en la raíz de un dominio propio."
 }
