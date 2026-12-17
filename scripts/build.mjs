@@ -337,11 +337,13 @@ const fondoNota = (n, img) => {
   // Carrusel: las 3 notas más recientes. En el mismo día van primero principal, luego destacado, luego por hora (HH:MM) más reciente.
   const peso = (n) => (n.principal ? 2 : 0) + (n.destacado ? 1 : 0);
   const delDia = [...noticias].sort((a, b) => b.fecha.localeCompare(a.fecha) || peso(b) - peso(a) || String(b.hora || '').localeCompare(String(a.hora || ''))).slice(0, 3);
-  // Slider principal: la LNBP (varonil y femenil) es la liga principal del sitio. Las 5 notas LNBP más recientes, primero las que tienen foto.
+  // Slider principal: cambia cada día. Abre con las 3 notas del día y completa 5 con lo más nuevo:
+  // primero LNBP (site.sliderLigas) si tiene notas de los 3 días previos a la nota más reciente; si no, las siguientes notas de cualquier liga.
   const LIGAS_SLIDER = site.sliderLigas || ['lnbp', 'lnbp-femenil'];
-  const lnbpNotas = noticias.filter((n) => LIGAS_SLIDER.includes(n.liga)).sort((a, b) => b.fecha.localeCompare(a.fecha) || peso(b) - peso(a));
-  const slides = [...lnbpNotas.filter((n) => imgsDe(n).length), ...lnbpNotas.filter((n) => !imgsDe(n).length)].slice(0, 5).sort((a, b) => b.fecha.localeCompare(a.fecha));
-  if (!slides.length) slides.push(...delDia);
+  const porFecha = [...noticias].sort((a, b) => b.fecha.localeCompare(a.fecha) || peso(b) - peso(a) || String(b.hora || '').localeCompare(String(a.hora || '')));
+  const limite = porFecha.length ? new Date(Date.parse(`${porFecha[0].fecha}T00:00:00Z`) - 3 * 864e5).toISOString().slice(0, 10) : '';
+  const lnbpNuevas = porFecha.filter((n) => LIGAS_SLIDER.includes(n.liga) && n.fecha >= limite);
+  const slides = [...new Set([...delDia, ...lnbpNuevas, ...porFecha])].slice(0, 5);
   const enMosaico = [...noticias].slice(0, 8);
   const finales = juegosData.juegos.filter((j) => j.estado === 'final').sort((a, b) => b.fecha.localeCompare(a.fecha));
   const marcadorTop = finales.find((j) => /final/i.test(j.fase || '')) || finales[0];
@@ -377,11 +379,11 @@ const fondoNota = (n, img) => {
   const secciones = Object.entries(site.secciones || {});
 
   const contenido = `
-<section class="carrusel" aria-roledescription="carrusel" aria-label="LNBP">
+<section class="carrusel" aria-roledescription="carrusel" aria-label="Noticias del día">
   ${slides.map((n, i) => {
     const img = imgsDe(n)[0];
     const l = ligaById[n.liga];
-    return `<article class="slide${i ? '' : ' on'}" ${fondoNota(n, img)} aria-hidden="${i ? 'true' : 'false'}">
+    return `<article class="slide${i ? '' : ' on'}${/^\/img\/portadas\//.test(img || '') ? ' slide-g' : ''}${n.titulo.length > 60 ? ' slide-largo' : ''}" ${fondoNota(n, img)} aria-hidden="${i ? 'true' : 'false'}">
       <div class="wrap slide-in">
         <div class="slide-txt">
           <p class="slide-k">${l ? `<span class="badge" style="--c:${l.color}">${e(l.nombre)}</span>` : ''}${n.categoria ? `<span>${e(n.categoria)}</span>` : ''}</p>
