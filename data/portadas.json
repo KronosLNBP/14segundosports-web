@@ -2081,5 +2081,34 @@
     "kicker": "NBA · Mavericks vs Nets",
     "titulo": "Flagg brilla en Brooklyn",
     "pie": "Mavericks 124-118 Nets"
+  },
+  "flagg-primer-triple-doble-76ers-vencen-mavericks": {
+    "tipo": "dato",
+    "numero": "19-13-13",
+    "etiqueta": "primer triple-doble de Flagg",
+    "color": "#00538c",
+    "kicker": "NBA · Mavericks vs 76ers",
+    "titulo": "Triple-doble de Flagg, triunfo de Filadelfia",
+    "pie": "76ers 111-108 Mavericks"
+  },
+  "hawks-remontan-17-puntos-vencen-nuggets-alexander-walker": {
+    "tipo": "vs",
+    "a": "ATL",
+    "b": "DEN",
+    "colorA": "#e03a3e",
+    "colorB": "#0e2240",
+    "kicker": "NBA · Hawks vs Nuggets",
+    "titulo": "Atlanta remonta 17 puntos en Denver",
+    "pie": "Hawks 122-115 Nuggets"
+  },
+  "blazers-vencen-pacers-morant-avdija-cortan-racha": {
+    "tipo": "vs",
+    "a": "POR",
+    "b": "IND",
+    "colorA": "#e03a3e",
+    "colorB": "#002d62",
+    "kicker": "NBA · Blazers vs Pacers",
+    "titulo": "Portland corta su mala racha",
+    "pie": "Blazers 108-100 Pacers"
   }
 }

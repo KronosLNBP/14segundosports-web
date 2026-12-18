@@ -6,7 +6,6 @@ resumen: El esloveno volvió de una lesión en la pantorrilla, superó la marca 
 autor: Redacción 14 Segundos
 categoria: Resultados
 destacado: true
-principal: true
 hora: "07:32"
 imagen: /img/ia/doncic-31-puntos-primer-cuarto-record-lakers-timberwolves.jpg
 pie_imagen: "Imagen ilustrativa generada con IA"
