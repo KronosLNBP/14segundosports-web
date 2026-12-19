@@ -2110,5 +2110,34 @@
     "kicker": "NBA · Blazers vs Pacers",
     "titulo": "Portland corta su mala racha",
     "pie": "Blazers 108-100 Pacers"
+  },
+  "jalen-suggs-45-puntos-magic-vencen-a-nets": {
+    "tipo": "dato",
+    "numero": "45",
+    "etiqueta": "puntos de Jalen Suggs, su récord personal",
+    "color": "#0077C0",
+    "kicker": "NBA · Magic vs Nets",
+    "titulo": "Suggs se echa a Orlando al hombro",
+    "pie": "Magic 101-97 Nets"
+  },
+  "celtics-28-triples-vencen-a-jazz-octava-victoria": {
+    "tipo": "vs",
+    "a": "BOS",
+    "b": "UTA",
+    "colorA": "#007A33",
+    "colorB": "#002B5C",
+    "kicker": "NBA · Celtics vs Jazz",
+    "titulo": "28 triples y ocho triunfos seguidos",
+    "pie": "Celtics 144-129 Jazz"
+  },
+  "bulls-vencen-a-spurs-powell-triple-final": {
+    "tipo": "vs",
+    "a": "CHI",
+    "b": "SAS",
+    "colorA": "#CE1141",
+    "colorB": "#000000",
+    "kicker": "NBA · Bulls vs Spurs",
+    "titulo": "Powell da el golpe en San Antonio",
+    "pie": "Bulls 111-107 Spurs"
   }
 }

@@ -6,7 +6,6 @@ resumen: El novato de Dallas terminó con 19 puntos, 13 rebotes y 13 asistencias
 autor: Redacción 14 Segundos
 categoria: Resultados
 destacado: true
-principal: true
 hora: "07:30"
 imagen: /img/portadas/flagg-primer-triple-doble-76ers-vencen-mavericks.png
 fuente: AP, ESPN, TalkBasket
