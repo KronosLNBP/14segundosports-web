@@ -2139,5 +2139,33 @@
     "kicker": "NBA · Bulls vs Spurs",
     "titulo": "Powell da el golpe en San Antonio",
     "pie": "Bulls 111-107 Spurs"
+  },
+  "flagg-48-puntos-mavericks-vencen-a-bulls": {
+    "tipo": "dato",
+    "numero": "48",
+    "etiqueta": "puntos de Cooper Flagg, su máximo de la temporada",
+    "color": "#00538C",
+    "kicker": "NBA · Mavericks vs Bulls",
+    "titulo": "Flagg cierra sus 19 años a lo grande",
+    "pie": "Mavericks 128-107 Bulls"
+  },
+  "lakers-vencen-a-nuggets-sin-doncic-reaves-27": {
+    "tipo": "vs",
+    "a": "LAL",
+    "b": "DEN",
+    "colorA": "#552583",
+    "colorB": "#0E2240",
+    "kicker": "NBA · Lakers vs Nuggets",
+    "titulo": "Sin Doncic, cuatro triunfos seguidos",
+    "pie": "Lakers 114-106 Nuggets"
+  },
+  "curry-supera-a-olajuwon-raptors-vencen-a-warriors": {
+    "tipo": "dato",
+    "numero": "15",
+    "etiqueta": "lugar de Stephen Curry entre los máximos anotadores",
+    "color": "#1D428A",
+    "kicker": "NBA · Warriors vs Raptors",
+    "titulo": "Curry rebasa a Olajuwon y DeRozan",
+    "pie": "Raptors 115-112 Warriors"
   }
 }
