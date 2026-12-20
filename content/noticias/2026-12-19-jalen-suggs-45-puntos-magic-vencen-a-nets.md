@@ -6,7 +6,6 @@ resumen: Con Orlando sin sus dos principales creadores de juego, Suggs firmó la
 autor: Redacción 14 Segundos
 categoria: Resultados
 destacado: true
-principal: true
 hora: "07:30"
 imagen: /img/portadas/jalen-suggs-45-puntos-magic-vencen-a-nets.png
 fuente: NBA.com (Orlando Magic), Orlando Sentinel, ClutchPoints
