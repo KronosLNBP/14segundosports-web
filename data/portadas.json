@@ -2139,5 +2139,33 @@
     "kicker": "NBA · Bulls vs Spurs",
     "titulo": "Powell da el golpe en San Antonio",
     "pie": "Bulls 111-107 Spurs"
+  },
+  "celtics-novena-victoria-tatum-35-vencen-a-pistons": {
+    "tipo": "dato",
+    "numero": "9",
+    "etiqueta": "victorias seguidas de los Celtics",
+    "color": "#007A33",
+    "kicker": "NBA · Celtics vs Pistons",
+    "titulo": "Tatum sostiene la racha verde",
+    "pie": "Celtics 118-115 Pistons"
+  },
+  "raptors-remontan-16-puntos-vencen-a-rockets-murray-boyles": {
+    "tipo": "dato",
+    "numero": "16",
+    "etiqueta": "puntos de desventaja que remontó Toronto",
+    "color": "#CE1141",
+    "kicker": "NBA · Raptors vs Rockets",
+    "titulo": "Murray-Boyles tumba a Houston",
+    "pie": "Raptors 108-106 Rockets"
+  },
+  "wembanyama-27-puntos-spurs-vencen-a-pelicans": {
+    "tipo": "vs",
+    "a": "SAS",
+    "b": "NOP",
+    "colorA": "#000000",
+    "colorB": "#0C2340",
+    "kicker": "NBA · Spurs vs Pelicans",
+    "titulo": "Wembanyama pone orden en Nueva Orleans",
+    "pie": "Spurs 109-96 Pelicans"
   }
 }
