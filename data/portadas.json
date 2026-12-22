@@ -2167,5 +2167,33 @@
     "kicker": "NBA · Spurs vs Pelicans",
     "titulo": "Wembanyama pone orden en Nueva Orleans",
     "pie": "Spurs 109-96 Pelicans"
+  },
+  "klay-thompson-3000-triples-heat-vencen-a-bulls": {
+    "tipo": "dato",
+    "numero": "3,000",
+    "etiqueta": "triples en la carrera de Klay Thompson",
+    "color": "#98002E",
+    "kicker": "NBA · Heat vs Bulls",
+    "titulo": "Klay entra al club de los 3,000",
+    "pie": "Heat 128-122 Bulls"
+  },
+  "nuggets-aplastan-clippers-hachimura-debut-gordon": {
+    "tipo": "vs",
+    "a": "DEN",
+    "b": "LAC",
+    "colorA": "#0E2240",
+    "colorB": "#C8102E",
+    "kicker": "NBA · Nuggets vs Clippers",
+    "titulo": "Hachimura castiga a su exequipo",
+    "pie": "Nuggets 126-88 Clippers"
+  },
+  "merrill-8-triples-cavaliers-vencen-a-knicks": {
+    "tipo": "dato",
+    "numero": "8",
+    "etiqueta": "triples de Sam Merrill",
+    "color": "#860038",
+    "kicker": "NBA · Cavaliers vs Knicks",
+    "titulo": "Merrill hunde a los Knicks desde lejos",
+    "pie": "Cavaliers 107-100 Knicks"
   }
 }

@@ -6,7 +6,6 @@ resumen: Jayson Tatum firmó 14 de los últimos 16 puntos de Boston y llegó a c
 autor: Redacción 14 Segundos
 categoria: Resultados
 destacado: true
-principal: true
 hora: "07:30"
 imagen: /img/portadas/celtics-novena-victoria-tatum-35-vencen-a-pistons.png
 fuente: AP (vía ABC News y Yahoo Sports), TalkBasket
