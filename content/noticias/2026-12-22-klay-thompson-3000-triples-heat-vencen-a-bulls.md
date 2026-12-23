@@ -6,7 +6,6 @@ resumen: Thompson se convirtió en el tercer jugador de la historia con 3,000 tr
 autor: Redacción 14 Segundos
 categoria: Resultados
 destacado: true
-principal: true
 hora: "07:30"
 imagen: /img/portadas/klay-thompson-3000-triples-heat-vencen-a-bulls.png
 fuente: AP (vía CBS Miami), ESPN, Sports Illustrated
