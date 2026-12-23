@@ -2195,5 +2195,34 @@
     "kicker": "NBA · Cavaliers vs Knicks",
     "titulo": "Merrill hunde a los Knicks desde lejos",
     "pie": "Cavaliers 107-100 Knicks"
+  },
+  "pistons-vencen-a-thunder-sin-cunningham-ni-duren": {
+    "tipo": "vs",
+    "a": "DET",
+    "b": "OKC",
+    "colorA": "#C8102E",
+    "colorB": "#007AC1",
+    "kicker": "NBA · Pistons vs Thunder",
+    "titulo": "Detroit gana en OKC sin sus estrellas",
+    "pie": "Pistons 127-117 Thunder"
+  },
+  "flagg-29-puntos-mavericks-vencen-a-warriors": {
+    "tipo": "dato",
+    "numero": "29",
+    "etiqueta": "puntos de Cooper Flagg",
+    "color": "#00538C",
+    "kicker": "NBA · Mavericks vs Warriors",
+    "titulo": "Flagg guía a Dallas en San Francisco",
+    "pie": "Mavericks 128-118 Warriors"
+  },
+  "wizards-remontan-vencen-a-raptors-quickley-40": {
+    "tipo": "vs",
+    "a": "WAS",
+    "b": "TOR",
+    "colorA": "#002B5C",
+    "colorB": "#CE1141",
+    "kicker": "NBA · Wizards vs Raptors",
+    "titulo": "Washington remonta en el cierre",
+    "pie": "Wizards 109-102 Raptors"
   }
 }
