@@ -6,7 +6,6 @@ resumen: Detroit metió 20 triples y superó a un Thunder también mermado; Isai
 autor: Redacción 14 Segundos
 categoria: Resultados
 destacado: true
-principal: true
 hora: "07:30"
 imagen: /img/portadas/pistons-vencen-a-thunder-sin-cunningham-ni-duren.png
 fuente: ESPN, Sky Sports
