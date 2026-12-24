@@ -2224,5 +2224,34 @@
     "kicker": "NBA · Wizards vs Raptors",
     "titulo": "Washington remonta en el cierre",
     "pie": "Wizards 109-102 Raptors"
+  },
+  "celtics-decima-victoria-seguida-vencen-a-blazers-en-tiempo-extra": {
+    "tipo": "dato",
+    "numero": "10",
+    "etiqueta": "victorias seguidas de Boston",
+    "color": "#007A33",
+    "kicker": "NBA · Celtics vs Trail Blazers",
+    "titulo": "Boston remonta en tiempo extra",
+    "pie": "Celtics 107-104 Trail Blazers (TE)"
+  },
+  "murray-39-puntos-nuggets-aplastan-a-lakers-doncic-lesionado": {
+    "tipo": "vs",
+    "a": "DEN",
+    "b": "LAL",
+    "colorA": "#0E2240",
+    "colorB": "#552583",
+    "kicker": "NBA · Nuggets vs Lakers",
+    "titulo": "Murray y 22 triples hunden a L.A.",
+    "pie": "Nuggets 132-110 Lakers"
+  },
+  "bulls-arrollan-al-heat-hield-25-fin-racha-en-casa": {
+    "tipo": "vs",
+    "a": "CHI",
+    "b": "MIA",
+    "colorA": "#CE1141",
+    "colorB": "#98002E",
+    "kicker": "NBA · Bulls vs Heat",
+    "titulo": "Chicago corta la racha de Miami",
+    "pie": "Bulls 143-110 Heat"
   }
 }
