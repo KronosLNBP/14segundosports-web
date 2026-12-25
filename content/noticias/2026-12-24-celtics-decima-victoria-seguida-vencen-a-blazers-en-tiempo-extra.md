@@ -6,7 +6,6 @@ resumen: Boston perdía 95-90 en el tiempo extra y respondió con 11 puntos segu
 autor: Redacción 14 Segundos
 categoria: Resultados
 destacado: true
-principal: true
 hora: "07:30"
 imagen: /img/portadas/celtics-decima-victoria-seguida-vencen-a-blazers-en-tiempo-extra.png
 fuente: AP, NBA.com
