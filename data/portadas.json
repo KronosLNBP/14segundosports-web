@@ -2253,5 +2253,34 @@
     "kicker": "NBA · Bulls vs Heat",
     "titulo": "Chicago corta la racha de Miami",
     "pie": "Bulls 143-110 Heat"
+  },
+  "wembanyama-25-y-16-spurs-remontan-a-nets-antes-de-navidad": {
+    "tipo": "vs",
+    "a": "SAS",
+    "b": "BKN",
+    "colorA": "#C4CED4",
+    "colorB": "#000000",
+    "kicker": "NBA · Spurs vs Nets",
+    "titulo": "Wemby rescata a San Antonio",
+    "pie": "Spurs 94-90 Nets"
+  },
+  "sengun-triple-casi-rockets-arrollan-a-76ers-sin-lebron-ni-embiid": {
+    "tipo": "vs",
+    "a": "HOU",
+    "b": "PHI",
+    "colorA": "#CE1141",
+    "colorB": "#006BB6",
+    "kicker": "NBA · Rockets vs 76ers",
+    "titulo": "Houston arrolla a Filadelfia",
+    "pie": "Rockets 124-97 76ers"
+  },
+  "dort-27-hawks-aplastan-a-pistons-mejor-tiro-temporada": {
+    "tipo": "dato",
+    "numero": "59.5%",
+    "etiqueta": "de tiro de campo de Atlanta",
+    "color": "#E03A3E",
+    "kicker": "NBA · Hawks vs Pistons",
+    "titulo": "Atlanta no falla ante Detroit",
+    "pie": "Hawks 129-102 Pistons"
   }
 }
