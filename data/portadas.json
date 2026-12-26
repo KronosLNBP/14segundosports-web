@@ -2282,5 +2282,34 @@
     "kicker": "NBA · Hawks vs Pistons",
     "titulo": "Atlanta no falla ante Detroit",
     "pie": "Hawks 129-102 Pistons"
+  },
+  "lebron-enfrenta-a-bronny-76ers-vencen-a-lakers-en-navidad": {
+    "tipo": "vs",
+    "a": "PHI",
+    "b": "LAL",
+    "colorA": "#006BB6",
+    "colorB": "#552583",
+    "kicker": "NBA · Navidad · 76ers vs Lakers",
+    "titulo": "LeBron frente a Bronny",
+    "pie": "76ers 126-104 Lakers"
+  },
+  "wembanyama-41-spurs-vencen-a-knicks-revancha-navidad": {
+    "tipo": "dato",
+    "numero": "41",
+    "color": "#C4CED4",
+    "etiqueta": "puntos de Wembanyama en el Garden",
+    "kicker": "NBA · Navidad · Spurs vs Knicks",
+    "titulo": "Wemby se cobra la Final",
+    "pie": "Spurs 93-91 Knicks"
+  },
+  "celtics-aplastan-al-heat-131-85-undecima-victoria-seguida": {
+    "tipo": "vs",
+    "a": "BOS",
+    "b": "MIA",
+    "colorA": "#007A33",
+    "colorB": "#98002E",
+    "kicker": "NBA · Navidad · Celtics vs Heat",
+    "titulo": "Boston arrolla a Miami",
+    "pie": "Celtics 131-85 Heat"
   }
 }

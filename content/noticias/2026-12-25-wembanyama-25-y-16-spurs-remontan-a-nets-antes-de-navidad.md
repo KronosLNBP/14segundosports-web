@@ -6,7 +6,6 @@ resumen: San Antonio anotó solo 9 puntos en el primer cuarto, pero Wembanyama (
 autor: Redacción 14 Segundos
 categoria: Resultados
 destacado: true
-principal: true
 hora: "07:30"
 imagen: /img/portadas/wembanyama-25-y-16-spurs-remontan-a-nets-antes-de-navidad.png
 fuente: AP (vía CBS Sports), TalkBasket, ESPN
