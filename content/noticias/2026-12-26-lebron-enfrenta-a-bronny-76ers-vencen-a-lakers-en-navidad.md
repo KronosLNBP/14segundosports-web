@@ -6,7 +6,6 @@ resumen: En su regreso a Los Ángeles, LeBron James firmó 24 puntos, 12 rebotes
 autor: Redacción 14 Segundos
 categoria: Resultados
 destacado: true
-principal: true
 hora: "07:30"
 imagen: /img/portadas/lebron-enfrenta-a-bronny-76ers-vencen-a-lakers-en-navidad.png
 fuente: NBA.com, Yahoo Sports, Sky Sports, ABC News (Australia)

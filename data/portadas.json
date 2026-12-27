@@ -2311,5 +2311,34 @@
     "kicker": "NBA · Navidad · Celtics vs Heat",
     "titulo": "Boston arrolla a Miami",
     "pie": "Celtics 131-85 Heat"
+  },
+  "flagg-41-puntos-15-asistencias-mavericks-remontan-a-suns": {
+    "tipo": "dato",
+    "numero": "41",
+    "color": "#00538C",
+    "etiqueta": "puntos y 15 asistencias de Flagg",
+    "kicker": "NBA · Mavericks vs Suns",
+    "titulo": "Flagg, el más joven con 40 y 15",
+    "pie": "Mavericks 117-109 Suns"
+  },
+  "trey-murphy-27-nets-vencen-a-pelicans-ex-equipo": {
+    "tipo": "vs",
+    "a": "BKN",
+    "b": "NOP",
+    "colorA": "#000000",
+    "colorB": "#0C2340",
+    "kicker": "NBA · Nets vs Pelicans",
+    "titulo": "Murphy castiga a su ex equipo",
+    "pie": "Nets 113-110 Pelicans"
+  },
+  "naz-reid-31-hornets-vencen-a-hawks": {
+    "tipo": "vs",
+    "a": "CHA",
+    "b": "ATL",
+    "colorA": "#00788C",
+    "colorB": "#E03A3E",
+    "kicker": "NBA · Hornets vs Hawks",
+    "titulo": "Naz Reid decide en Atlanta",
+    "pie": "Hornets 111-107 Hawks"
   }
 }
