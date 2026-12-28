@@ -2340,5 +2340,33 @@
     "kicker": "NBA · Hornets vs Hawks",
     "titulo": "Naz Reid decide en Atlanta",
     "pie": "Hornets 111-107 Hawks"
+  },
+  "lendeborg-28-warriors-vencen-a-timberwolves-curry-resonancia-rodilla": {
+    "tipo": "vs",
+    "a": "GSW",
+    "b": "MIN",
+    "colorA": "#1D428A",
+    "colorB": "#0C2340",
+    "kicker": "NBA · Warriors vs Timberwolves",
+    "titulo": "Lendeborg decide; Curry, a resonancia",
+    "pie": "Warriors 105-104 Timberwolves"
+  },
+  "reaves-40-puntos-enfermo-lakers-vencen-a-grizzlies": {
+    "tipo": "dato",
+    "numero": "40",
+    "color": "#552583",
+    "etiqueta": "puntos de Reaves, con fiebre",
+    "kicker": "NBA · Lakers vs Grizzlies",
+    "titulo": "Reaves rescata a los Lakers",
+    "pie": "Lakers 110-98 Grizzlies"
+  },
+  "maxey-39-puntos-76ers-vencen-a-clippers": {
+    "tipo": "dato",
+    "numero": "39",
+    "color": "#006BB6",
+    "etiqueta": "puntos y 7 triples de Maxey",
+    "kicker": "NBA · 76ers vs Clippers",
+    "titulo": "Maxey recupera la puntería",
+    "pie": "76ers 119-117 Clippers"
   }
 }

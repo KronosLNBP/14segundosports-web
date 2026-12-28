@@ -6,7 +6,6 @@ resumen: A sus 20 años, Flagg se convirtió en el jugador más joven de la NBA 
 autor: Redacción 14 Segundos
 categoria: Resultados
 destacado: true
-principal: true
 hora: "07:30"
 imagen: /img/portadas/flagg-41-puntos-15-asistencias-mavericks-remontan-a-suns.png
 fuente: AP, Yahoo Sports, Fox Sports
