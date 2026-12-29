@@ -2368,5 +2368,33 @@
     "kicker": "NBA · 76ers vs Clippers",
     "titulo": "Maxey recupera la puntería",
     "pie": "76ers 119-117 Clippers"
+  },
+  "celtics-vencen-a-cavaliers-duodecima-victoria-seguida-pritchard-28": {
+    "tipo": "dato",
+    "numero": "12",
+    "color": "#007A33",
+    "etiqueta": "victorias seguidas de los Celtics",
+    "kicker": "NBA · Celtics vs Cavaliers",
+    "titulo": "Boston no se detiene",
+    "pie": "Celtics 134-120 Cavaliers"
+  },
+  "booker-32-suns-resisten-ante-warriors-sin-curry": {
+    "tipo": "vs",
+    "a": "PHX",
+    "b": "GSW",
+    "colorA": "#1D1160",
+    "colorB": "#1D428A",
+    "kicker": "NBA · Suns vs Warriors",
+    "titulo": "Booker y los Suns aguantan",
+    "pie": "Suns 110-107 Warriors"
+  },
+  "gobert-20-rebotes-timberwolves-cortan-racha-de-nuggets": {
+    "tipo": "dato",
+    "numero": "20",
+    "color": "#0C2340",
+    "etiqueta": "rebotes de Rudy Gobert",
+    "kicker": "NBA · Timberwolves vs Nuggets",
+    "titulo": "Gobert frena a Denver",
+    "pie": "Timberwolves 113-101 Nuggets"
   }
 }

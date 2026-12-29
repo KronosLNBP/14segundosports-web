@@ -6,7 +6,6 @@ resumen: El novato de Golden State metió el triple y los dos tiros libres que v
 autor: Redacción 14 Segundos
 categoria: Resultados
 destacado: true
-principal: true
 hora: "07:30"
 imagen: /img/portadas/lendeborg-28-warriors-vencen-a-timberwolves-curry-resonancia-rodilla.png
 fuente: AP, ESPN, Yahoo Sports
