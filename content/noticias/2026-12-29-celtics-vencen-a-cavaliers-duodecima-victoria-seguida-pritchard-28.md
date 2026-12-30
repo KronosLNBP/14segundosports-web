@@ -6,7 +6,6 @@ resumen: Payton Pritchard metió siete triples desde la banca y Boston se despeg
 autor: Redacción 14 Segundos
 categoria: Resultados
 destacado: true
-principal: true
 hora: "07:30"
 imagen: /img/portadas/celtics-vencen-a-cavaliers-duodecima-victoria-seguida-pritchard-28.png
 fuente: AFP, Field Level Media, MassLive
