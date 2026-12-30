@@ -2396,5 +2396,33 @@
     "kicker": "NBA · Timberwolves vs Nuggets",
     "titulo": "Gobert frena a Denver",
     "pie": "Timberwolves 113-101 Nuggets"
+  },
+  "flagg-39-triple-doble-mavericks-vencen-al-heat": {
+    "tipo": "vs",
+    "a": "DAL",
+    "b": "MIA",
+    "colorA": "#00538C",
+    "colorB": "#98002E",
+    "kicker": "NBA · Mavericks vs Heat",
+    "titulo": "Flagg cierra diciembre con triple-doble",
+    "pie": "Mavericks 115-99 Heat"
+  },
+  "lebron-triple-doble-vispera-42-anos-76ers-aplastan-a-kings": {
+    "tipo": "dato",
+    "numero": "16-10-11",
+    "etiqueta": "puntos, rebotes y asistencias de LeBron James",
+    "color": "#006BB6",
+    "kicker": "NBA · 76ers vs Kings",
+    "titulo": "LeBron, triple-doble a los 41",
+    "pie": "76ers 128-85 Kings"
+  },
+  "doncic-40-regreso-lakers-vencen-a-rockets": {
+    "tipo": "dato",
+    "numero": "40",
+    "etiqueta": "puntos de Luka Doncic en su regreso",
+    "color": "#552583",
+    "kicker": "NBA · Lakers vs Rockets",
+    "titulo": "Doncic vuelve a lo grande",
+    "pie": "Lakers 131-113 Rockets"
   }
 }
