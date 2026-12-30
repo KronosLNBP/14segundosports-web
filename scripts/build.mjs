@@ -236,14 +236,36 @@ const anuncio = (clave, ruta) => {
   return `<aside class="anuncio" aria-label="Publicidad"><span class="anuncio-k">Publicidad</span><ins class="adsbygoogle" style="display:block" data-ad-client="${e(ADS_ID)}" data-ad-slot="${e(slot)}" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></aside>`;
 };
 
-// ---------- Layout ----------
-function layout({ titulo, descripcion, contenido, ruta = '/', clase = '', imagenOg = '' }) {
-  const t = titulo ? `${titulo} | ${site.nombre}` : `${site.nombre} · ${site.lema}`;
-  const ticker = juegosData.juegos
+// Íconos de redes (SVG en línea, sin dependencias)
+const ICONOS_RED = {
+  Instagram: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></svg>',
+  Facebook: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.9v3h2.6V21z"/></svg>',
+  TikTok: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 3c.4 2.2 1.8 3.6 4 3.8v3.1c-1.5 0-2.8-.4-4-1.2v6.1c0 3.4-2.6 5.9-5.8 5.9S5 18.2 5 15c0-3.4 2.9-6 6.4-5.6v3.2c-1.5-.4-3.2.6-3.2 2.4 0 1.5 1.1 2.6 2.6 2.6 1.6 0 2.6-1.1 2.6-2.9V3z"/></svg>',
+  YouTube: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.6 7.2c-.2-.9-.9-1.6-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4c-.9.2-1.6.9-1.8 1.8C2 8.8 2 12 2 12s0 3.2.4 4.8c.2.9.9 1.6 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4c.9-.2 1.6-.9 1.8-1.8.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15.2V8.8l5.2 3.2z"/></svg>',
+};
+const redesIconos = (clase = 'redes-top') => `<div class="${clase}">${site.redes.map((r) => `<a href="${r.url}" target="_blank" rel="noopener" aria-label="${e(r.red)} ${e(r.usuario || '')}" title="${e(r.red)}">${ICONOS_RED[r.red] || e(r.red)}</a>`).join('')}</div>`;
+const redesBanda = () => `<section class="siguenos" aria-label="Redes sociales">
+  <div class="sig-h"><h2>Síguenos</h2><p>Noticias, highlights y entrevistas todos los días.</p></div>
+  <div class="sig-redes">${site.redes.map((r) => `<a class="sig-${r.red.toLowerCase()}" href="${r.url}" target="_blank" rel="noopener">${ICONOS_RED[r.red] || ''}<span><b>${e(r.red)}</b><small>${e(r.usuario || '')}</small></span></a>`).join('')}</div>
+</section>`;
+// Barra de marcadores. En portada va debajo de las noticias principales; en las demás páginas, arriba.
+const tickerHTML = () => {
+  const items = juegosData.juegos
     .slice()
     .sort((a, b) => (a.estado === 'en-vivo' ? -1 : b.estado === 'en-vivo' ? 1 : b.fecha.localeCompare(a.fecha)))
     .slice(0, 12)
     .map((j) => marcador(j, true)).join('');
+  return items ? `<div class="ticker" aria-label="Marcadores">
+  <a class="ticker-tit" href="/juegos/">Juegos</a>
+  <button class="tk-nav prev" aria-label="Marcadores anteriores">‹</button>
+  <div class="ticker-row">${items}</div>
+  <button class="tk-nav next" aria-label="Más marcadores">›</button>
+</div>` : '';
+};
+
+// ---------- Layout ----------
+function layout({ titulo, descripcion, contenido, ruta = '/', clase = '', imagenOg = '' }) {
+  const t = titulo ? `${titulo} | ${site.nombre}` : `${site.nombre} · ${site.lema}`;
   const activo = (u) => (ruta.startsWith(u) ? ' class="on"' : '');
   return `<!doctype html>
 <html lang="es-MX">
@@ -271,17 +293,12 @@ ${ADS_ID ? `<meta name="google-adsense-account" content="${e(ADS_ID)}">` : ''}${
 </head>
 <body class="${clase}">
 <a class="skip" href="#contenido">Saltar al contenido</a>
-${ticker ? `<div class="ticker" aria-label="Marcadores">
-  <a class="ticker-tit" href="/juegos/">Juegos</a>
-  <button class="tk-nav prev" aria-label="Marcadores anteriores">‹</button>
-  <div class="ticker-row">${ticker}</div>
-  <button class="tk-nav next" aria-label="Más marcadores">›</button>
-</div>` : ''}
+${ruta === '/' ? '' : tickerHTML()}
 <header class="top">
   <div class="wrap top-in">
-    <a class="logo" href="/" aria-label="${e(site.nombre)}, inicio"><img class="logo-img" src="/img/marca/logo-14-blanco.png" alt="14 Segundos Sports" width="137" height="173"><span class="lt">SEGUNDOS<small>SPORTS</small></span></a>
+    <a class="logo" href="/" aria-label="${e(site.nombre)}, inicio"><img class="logo-img" src="/img/marca/logo-14-blanco.png" alt="14”" width="137" height="173"><span class="lt">NOTICIAS<small>BÁSQUETBOL</small></span></a>
     <button class="burger" aria-label="Menú" aria-expanded="false" aria-controls="menu">☰</button>
-    <nav id="menu" class="menu">${site.menu.map((m) => (m.seccion ? megaMenu(m).replace('class="mm-btn"', `class="mm-btn${ruta.startsWith(m.url) ? ' on' : ''}"`) : `<a href="${m.url}"${activo(m.url)}>${e(m.titulo)}</a>`)).join('')}${site.cta ? `<a class="cta-top" href="${site.cta.url}">${e(site.cta.titulo)}</a>` : ''}</nav>
+    <nav id="menu" class="menu">${site.menu.map((m) => (m.seccion ? megaMenu(m).replace('class="mm-btn"', `class="mm-btn${ruta.startsWith(m.url) ? ' on' : ''}"`) : `<a href="${m.url}"${activo(m.url)}>${e(m.titulo)}</a>`)).join('')}${site.cta ? `<a class="cta-top" href="${site.cta.url}">${e(site.cta.titulo)}</a>` : ''}${redesIconos()}</nav>
   </div>
 </header>
 <main id="contenido">
@@ -290,8 +307,8 @@ ${contenido}
 <footer class="pie">
   <div class="wrap">
     <div class="pie-top">
-      <a class="logo" href="/"><img class="logo-img" src="/img/marca/logo-14-blanco.png" alt="14 Segundos Sports" width="137" height="173"><span class="lt">SEGUNDOS<small>SPORTS</small></span></a>
-      <div class="redes">${site.redes.map((r) => `<a href="${r.url}" target="_blank" rel="noopener">${e(r.red)}</a>`).join('')}</div>
+      <a class="logo" href="/"><img class="logo-img" src="/img/marca/logo-14-blanco.png" alt="14”" width="137" height="173"><span class="lt">NOTICIAS<small>BÁSQUETBOL</small></span></a>
+      ${redesIconos('redes-top redes-pie')}
     </div>
     <div class="pie-cols">
       ${site.pie.map((c) => `<div><h4>${e(c.titulo)}</h4>${c.enlaces.map((l) => `<a href="${l.url}">${e(l.titulo)}</a>`).join('')}</div>`).join('')}
@@ -398,10 +415,13 @@ const fondoNota = (n, img) => {
   ${slides.length > 1 ? `<div class="dots">${slides.map((_, i) => `<button class="dot${i ? '' : ' on'}" aria-label="Nota ${i + 1}"></button>`).join('')}</div>
   <button class="car-nav prev" aria-label="Anterior">‹</button><button class="car-nav next" aria-label="Siguiente">›</button>` : ''}
 </section>
-${agencia ? franja(agencia.franja) : ''}
 
 <div class="wrap">
   ${delDia.length ? seccion('Lo más reciente', `<div class="grid3">${delDia.map((n) => tarjetaNota(n)).join('')}</div>`, '/noticias/') : ''}
+  ${redesBanda()}
+</div>
+${tickerHTML()}
+<div class="wrap">
   <section class="sec">
     <div class="barra">
       <h2 class="tit">Noticias</h2>

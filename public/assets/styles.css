@@ -872,3 +872,24 @@ tbody tr:hover { background: rgba(255,107,0,.07); }
   .slide-r { display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; }
 }
 @media (min-width: 981px) and (max-width: 1340px) { .slide-in { padding-right: 72px; } }
+
+/* Redes sociales: íconos en el menú y en el pie, banda «Síguenos» en portada */
+.redes-top { display: flex; align-items: center; gap: 4px; margin-left: 12px; }
+.redes-top a { display: grid; place-items: center; width: 34px; height: 34px; padding: 0 !important; border-radius: 50%; color: var(--negro, #111); transition: background-color .2s, color .2s; }
+.redes-top a:hover { background: var(--naranja); color: #fff; }
+.redes-top svg { width: 19px; height: 19px; }
+.redes-pie a { color: #fff; border: 1px solid rgba(255,255,255,.35); width: 40px; height: 40px; }
+@media (max-width: 1180px) { .menu .redes-top { margin: 12px 0 4px; justify-content: center; gap: 10px; } .menu .redes-top a { width: 42px; height: 42px; border: 1px solid #d4d4d8; } }
+.siguenos { text-align: left; display: grid; grid-template-columns: minmax(0,1fr) minmax(0,2fr); gap: 24px; align-items: center; margin: 36px 0 8px; padding: 26px 28px; border-radius: 14px; background: #111; color: #fff; }
+.sig-h h2 { margin: 0; font: 800 34px/1 var(--f-tit); text-transform: uppercase; letter-spacing: .02em; }
+.sig-h p { margin: 8px 0 0; color: #c9c9cf; font-size: 15px; }
+.sig-redes { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 12px; }
+.sig-redes a { display: flex; align-items: center; gap: 12px; padding: 14px 16px; border-radius: 12px; background: #1d1d21; color: #fff; border: 1px solid #2c2c31; transition: transform .2s, background-color .2s; }
+.sig-redes a:hover { transform: translateY(-2px); background: var(--naranja); color: #fff; border-color: var(--naranja); }
+.sig-redes svg { flex: none; width: 28px; height: 28px; }
+.sig-redes b { display: block; font-size: 15px; }
+.sig-redes span { min-width: 0; } .sig-redes small { display: block; overflow: hidden; text-overflow: ellipsis; color: #b9b9c0; font-size: 12.5px; }
+.sig-redes a:hover small { color: #fff; }
+@media (max-width: 900px) { .siguenos { grid-template-columns: minmax(0,1fr); padding: 22px 18px; } .sig-redes { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+@media (max-width: 420px) { .sig-redes a { padding: 12px; gap: 9px; } .sig-redes small { font-size: 11.5px; } }
+.home .ticker { margin-top: 8px; }
