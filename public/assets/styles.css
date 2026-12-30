@@ -17,8 +17,8 @@
   --rojo: #dc2626;
   --radio: 10px;
   --ancho: 1240px;
-  --f-tit: "Barlow Condensed", "Arial Narrow", Impact, sans-serif;
-  --f-txt: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --f-tit: Poppins, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --f-txt: Poppins, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
