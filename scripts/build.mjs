@@ -287,7 +287,7 @@ function layout({ titulo, descripcion, contenido, ruta = '/', clase = '', imagen
 <meta property="og:image" content="${imagenOg ? site.url + imagenOg : site.url + '/assets/apple-touch-icon.png'}">
 <meta name="twitter:card" content="${imagenOg ? 'summary_large_image' : 'summary'}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/styles.css?v=${V_CSS}">
 ${ADS_ID ? `<meta name="google-adsense-account" content="${e(ADS_ID)}">` : ''}${adsEn(ruta) ? `\n<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${e(ADS_ID)}" crossorigin="anonymous"></script>` : ''}
 </head>
