@@ -1,5 +1,5 @@
 {
-  "nombre": "14 Segundos Sports",
+  "nombre": "14” Noticias",
   "lema": "En 14 segundos todo puede cambiar",
   "url": "https://14segundosports.com.mx",
   "descripcion": "Noticias, marcadores, estadísticas, highlights y análisis de básquetbol: NBA, G League, LNBP, Euroliga y el básquetbol mexicano.",
@@ -131,15 +131,23 @@
   "redes": [
     {
       "red": "Instagram",
+      "usuario": "@14segundos_",
       "url": "https://www.instagram.com/14segundos_/"
     },
     {
+      "red": "Facebook",
+      "usuario": "14 segundos",
+      "url": "https://www.facebook.com/14segundosmasalladeljuego"
+    },
+    {
       "red": "TikTok",
-      "url": "https://www.tiktok.com/@14segundossports"
+      "usuario": "@14segundosmedia",
+      "url": "https://www.tiktok.com/@14segundosmedia"
     },
     {
       "red": "YouTube",
-      "url": "https://www.youtube.com/@14segundossports"
+      "usuario": "@14segundosmedia",
+      "url": "https://www.youtube.com/@14segundosmedia"
     }
   ],
   "secciones": {
