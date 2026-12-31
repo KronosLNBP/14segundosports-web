@@ -2424,5 +2424,34 @@
     "kicker": "NBA · Lakers vs Rockets",
     "titulo": "Doncic vuelve a lo grande",
     "pie": "Lakers 131-113 Rockets"
+  },
+  "warriors-acuerdan-traspaso-anthony-davis-vencen-a-rockets": {
+    "tipo": "vs",
+    "a": "GSW",
+    "b": "WAS",
+    "colorA": "#1D428A",
+    "colorB": "#E31837",
+    "kicker": "NBA · Traspaso",
+    "titulo": "Anthony Davis va a Golden State",
+    "pie": "Draymond Green, a Washington"
+  },
+  "celtics-13-victorias-seguidas-vencen-a-bulls": {
+    "tipo": "dato",
+    "color": "#007A33",
+    "kicker": "NBA · Celtics vs Bulls",
+    "numero": "13",
+    "etiqueta": "victorias seguidas de los Celtics",
+    "titulo": "Boston no afloja",
+    "pie": "Celtics 115-100 Bulls"
+  },
+  "booker-bridges-suns-vencen-a-76ers-sin-lebron": {
+    "tipo": "vs",
+    "a": "PHX",
+    "b": "PHI",
+    "colorA": "#1D1160",
+    "colorB": "#006BB6",
+    "kicker": "NBA · Suns vs 76ers",
+    "titulo": "Booker y Bridges suman 69",
+    "pie": "Suns 123-117 76ers"
   }
 }
