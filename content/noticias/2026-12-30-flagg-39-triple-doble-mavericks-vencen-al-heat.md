@@ -6,7 +6,6 @@ resumen: Flagg sumó 39 puntos, 11 rebotes y 10 asistencias sin pérdidas de bal
 autor: Redacción 14 Segundos
 categoria: Resultados
 destacado: true
-principal: true
 hora: "07:30"
 imagen: /img/portadas/flagg-39-triple-doble-mavericks-vencen-al-heat.png
 fuente: AP, Yahoo Sports, Field Level Media
