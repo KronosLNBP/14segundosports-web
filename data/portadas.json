@@ -2453,5 +2453,34 @@
     "kicker": "NBA · Suns vs 76ers",
     "titulo": "Booker y Bridges suman 69",
     "pie": "Suns 123-117 76ers"
+  },
+  "wembanyama-record-gervin-spurs-septima-victoria-hornets": {
+    "tipo": "dato",
+    "color": "#C4CED4",
+    "kicker": "NBA · Spurs vs Hornets",
+    "numero": "19",
+    "etiqueta": "juegos seguidos de Wembanyama con 25+ puntos",
+    "titulo": "Nuevo récord de los Spurs",
+    "pie": "Spurs 115-93 Hornets"
+  },
+  "doncic-36-reaves-33-lakers-vencen-a-pelicans": {
+    "tipo": "vs",
+    "a": "LAL",
+    "b": "NOP",
+    "colorA": "#552583",
+    "colorB": "#0C2340",
+    "kicker": "NBA · Lakers vs Pelicans",
+    "titulo": "Doncic y Reaves suman 69",
+    "pie": "Lakers 116-111 Pelicans"
+  },
+  "murray-32-nuggets-se-desquitan-de-timberwolves": {
+    "tipo": "vs",
+    "a": "DEN",
+    "b": "MIN",
+    "colorA": "#0E2240",
+    "colorB": "#236192",
+    "kicker": "NBA · Nuggets vs Timberwolves",
+    "titulo": "Murray anota 32 en la revancha",
+    "pie": "Nuggets 123-114 Timberwolves"
   }
 }
