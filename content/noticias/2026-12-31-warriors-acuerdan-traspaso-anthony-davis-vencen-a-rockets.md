@@ -6,7 +6,6 @@ resumen: Según ESPN, Golden State enviará a Green, Kristaps Porzingis, Moses M
 autor: Redacción 14 Segundos
 categoria: Movimientos
 destacado: true
-principal: true
 hora: "07:30"
 imagen: /img/portadas/warriors-acuerdan-traspaso-anthony-davis-vencen-a-rockets.png
 fuente: ESPN, CBS Sports, Yahoo Sports, Quartz, Basketball Network, Field Level Media
