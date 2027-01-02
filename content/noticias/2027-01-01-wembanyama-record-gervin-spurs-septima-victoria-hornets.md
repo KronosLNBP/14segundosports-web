@@ -6,7 +6,6 @@ resumen: Victor Wembanyama anotó 31 puntos con 13 rebotes y 4 tapones, y llegó
 autor: Redacción 14 Segundos
 categoria: Resultados
 destacado: true
-principal: true
 hora: "07:30"
 imagen: /img/portadas/wembanyama-record-gervin-spurs-septima-victoria-hornets.png
 fuente: AP, Charlotte Hornets (NBA.com), Sport News Africa

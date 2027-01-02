@@ -2482,5 +2482,34 @@
     "kicker": "NBA · Nuggets vs Timberwolves",
     "titulo": "Murray anota 32 en la revancha",
     "pie": "Nuggets 123-114 Timberwolves"
+  },
+  "lebron-triple-doble-42-anos-76ers-vencen-a-bucks": {
+    "tipo": "dato",
+    "color": "#006BB6",
+    "kicker": "NBA · 76ers vs Bucks",
+    "numero": "42",
+    "etiqueta": "años: LeBron, el más veterano con triple-doble",
+    "titulo": "LeBron rompe su propio récord",
+    "pie": "76ers 113-101 Bucks"
+  },
+  "celtics-14-victorias-seguidas-george-33-vencen-a-jazz": {
+    "tipo": "vs",
+    "a": "BOS",
+    "b": "UTA",
+    "colorA": "#007A33",
+    "colorB": "#002B5C",
+    "kicker": "NBA · Celtics vs Jazz",
+    "titulo": "Celtics llegan a 14 en fila",
+    "pie": "Celtics 121-107 Jazz"
+  },
+  "spurs-octava-victoria-harper-21-12-vencen-a-wizards": {
+    "tipo": "vs",
+    "a": "SAS",
+    "b": "WAS",
+    "colorA": "#6b6e70",
+    "colorB": "#002B5C",
+    "kicker": "NBA · Spurs vs Wizards",
+    "titulo": "Harper guía la octava seguida",
+    "pie": "Spurs 120-101 Wizards"
   }
 }
